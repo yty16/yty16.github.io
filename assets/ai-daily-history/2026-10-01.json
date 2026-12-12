@@ -1,0 +1,384 @@
+{
+  "date": "2026-10-01",
+  "updatedAt": "2026-10-01T11:27:38+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "江山壮阔万象新",
+          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E5%B1%B1%E5%A3%AE%E9%98%94%E4%B8%87%E8%B1%A1%E6%96%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "农民交公粮能否视同缴社保",
+          "url": "https://www.baidu.com/s?wd=%E5%86%9C%E6%B0%91%E4%BA%A4%E5%85%AC%E7%B2%AE%E8%83%BD%E5%90%A6%E8%A7%86%E5%90%8C%E7%BC%B4%E7%A4%BE%E4%BF%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中国男足表态：带着奖牌回家",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%94%B7%E8%B6%B3%E8%A1%A8%E6%80%81%EF%BC%9A%E5%B8%A6%E7%9D%80%E5%A5%96%E7%89%8C%E5%9B%9E%E5%AE%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "我爱你中国！庆祝新中国成立77周年",
+          "url": "https://www.baidu.com/s?wd=%E6%88%91%E7%88%B1%E4%BD%A0%E4%B8%AD%E5%9B%BD%EF%BC%81%E5%BA%86%E7%A5%9D%E6%96%B0%E4%B8%AD%E5%9B%BD%E6%88%90%E7%AB%8B77%E5%91%A8%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "美国6只熊猫 日本0只",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD6%E5%8F%AA%E7%86%8A%E7%8C%AB+%E6%97%A5%E6%9C%AC0%E5%8F%AA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中国选手0.002秒之差无缘冠军",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%80%89%E6%89%8B0.002%E7%A7%92%E4%B9%8B%E5%B7%AE%E6%97%A0%E7%BC%98%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "原央视主持人阿丘被通报",
+          "url": "https://www.baidu.com/s?wd=%E5%8E%9F%E5%A4%AE%E8%A7%86%E4%B8%BB%E6%8C%81%E4%BA%BA%E9%98%BF%E4%B8%98%E8%A2%AB%E9%80%9A%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "雷军带火的11元早餐3个月了还在排队",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%B8%A6%E7%81%AB%E7%9A%8411%E5%85%83%E6%97%A9%E9%A4%903%E4%B8%AA%E6%9C%88%E4%BA%86%E8%BF%98%E5%9C%A8%E6%8E%92%E9%98%9F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "泰山之巅万人齐聚共看升旗",
+          "url": "https://www.baidu.com/s?wd=%E6%B3%B0%E5%B1%B1%E4%B9%8B%E5%B7%85%E4%B8%87%E4%BA%BA%E9%BD%90%E8%81%9A%E5%85%B1%E7%9C%8B%E5%8D%87%E6%97%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "这就是中国排面！国旗护卫队步步铿锵",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9B%BD%E6%8E%92%E9%9D%A2%EF%BC%81%E5%9B%BD%E6%97%97%E6%8A%A4%E5%8D%AB%E9%98%9F%E6%AD%A5%E6%AD%A5%E9%93%BF%E9%94%B5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "周深人民日报撰文",
+          "url": "https://www.baidu.com/s?wd=%E5%91%A8%E6%B7%B1%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E6%92%B0%E6%96%87&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "喝无醇啤酒开车不算酒驾？不实",
+          "url": "https://www.baidu.com/s?wd=%E5%96%9D%E6%97%A0%E9%86%87%E5%95%A4%E9%85%92%E5%BC%80%E8%BD%A6%E4%B8%8D%E7%AE%97%E9%85%92%E9%A9%BE%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女子称去KTV后三台手机拍照出现紫斑",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%A7%B0%E5%8E%BBKTV%E5%90%8E%E4%B8%89%E5%8F%B0%E6%89%8B%E6%9C%BA%E6%8B%8D%E7%85%A7%E5%87%BA%E7%8E%B0%E7%B4%AB%E6%96%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "迪拜赴以客机险情：2分钟急降5000米",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%AA%E6%8B%9C%E8%B5%B4%E4%BB%A5%E5%AE%A2%E6%9C%BA%E9%99%A9%E6%83%85%EF%BC%9A2%E5%88%86%E9%92%9F%E6%80%A5%E9%99%8D5000%E7%B1%B3&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "史泰龙：我糟蹋了自己的身体",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%B2%E6%B3%B0%E9%BE%99%EF%BC%9A%E6%88%91%E7%B3%9F%E8%B9%8B%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E8%BA%AB%E4%BD%93&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“比亚迪不是特斯拉对手”应验了吗",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%AF%94%E4%BA%9A%E8%BF%AA%E4%B8%8D%E6%98%AF%E7%89%B9%E6%96%AF%E6%8B%89%E5%AF%B9%E6%89%8B%E2%80%9D%E5%BA%94%E9%AA%8C%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "劫机事件现场：机长浑身是血躺地上",
+          "url": "https://www.baidu.com/s?wd=%E5%8A%AB%E6%9C%BA%E4%BA%8B%E4%BB%B6%E7%8E%B0%E5%9C%BA%EF%BC%9A%E6%9C%BA%E9%95%BF%E6%B5%91%E8%BA%AB%E6%98%AF%E8%A1%80%E8%BA%BA%E5%9C%B0%E4%B8%8A&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "村田晃大不认罪",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%91%E7%94%B0%E6%99%83%E5%A4%A7%E4%B8%8D%E8%AE%A4%E7%BD%AA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "4人偷13吨共享单车卖废铁",
+          "url": "https://www.baidu.com/s?wd=4%E4%BA%BA%E5%81%B713%E5%90%A8%E5%85%B1%E4%BA%AB%E5%8D%95%E8%BD%A6%E5%8D%96%E5%BA%9F%E9%93%81&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "小猪佩奇大电影上映",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%8C%AA%E4%BD%A9%E5%A5%87%E5%A4%A7%E7%94%B5%E5%BD%B1%E4%B8%8A%E6%98%A0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "妈妈拿巨型碗劝2米01儿子好好吃饭",
+          "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E6%8B%BF%E5%B7%A8%E5%9E%8B%E7%A2%97%E5%8A%9D2%E7%B1%B301%E5%84%BF%E5%AD%90%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "推进辅导员与学生同吃同住同生活",
+          "url": "https://www.baidu.com/s?wd=%E6%8E%A8%E8%BF%9B%E8%BE%85%E5%AF%BC%E5%91%98%E4%B8%8E%E5%AD%A6%E7%94%9F%E5%90%8C%E5%90%83%E5%90%8C%E4%BD%8F%E5%90%8C%E7%94%9F%E6%B4%BB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "踹翻孕妇电动车当事司机发声",
+          "url": "https://www.baidu.com/s?wd=%E8%B8%B9%E7%BF%BB%E5%AD%95%E5%A6%87%E7%94%B5%E5%8A%A8%E8%BD%A6%E5%BD%93%E4%BA%8B%E5%8F%B8%E6%9C%BA%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "男子用土豆当主食半年瘦25斤",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E7%94%A8%E5%9C%9F%E8%B1%86%E5%BD%93%E4%B8%BB%E9%A3%9F%E5%8D%8A%E5%B9%B4%E7%98%A625%E6%96%A4&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "闫妮坦言一直单身：不介意相亲",
+          "url": "https://www.baidu.com/s?wd=%E9%97%AB%E5%A6%AE%E5%9D%A6%E8%A8%80%E4%B8%80%E7%9B%B4%E5%8D%95%E8%BA%AB%EF%BC%9A%E4%B8%8D%E4%BB%8B%E6%84%8F%E7%9B%B8%E4%BA%B2&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女子进矿山工作六年被亲戚羡慕",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E8%BF%9B%E7%9F%BF%E5%B1%B1%E5%B7%A5%E4%BD%9C%E5%85%AD%E5%B9%B4%E8%A2%AB%E4%BA%B2%E6%88%9A%E7%BE%A1%E6%85%95&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "外卖小哥送餐时救火 车辆复燃爆炸",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%96%E5%8D%96%E5%B0%8F%E5%93%A5%E9%80%81%E9%A4%90%E6%97%B6%E6%95%91%E7%81%AB+%E8%BD%A6%E8%BE%86%E5%A4%8D%E7%87%83%E7%88%86%E7%82%B8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "警号021544重启",
+          "url": "https://www.baidu.com/s?wd=%E8%AD%A6%E5%8F%B7021544%E9%87%8D%E5%90%AF&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "吴艳妮：结婚生子不是我的课题",
+          "url": "https://www.baidu.com/s?wd=%E5%90%B4%E8%89%B3%E5%A6%AE%EF%BC%9A%E7%BB%93%E5%A9%9A%E7%94%9F%E5%AD%90%E4%B8%8D%E6%98%AF%E6%88%91%E7%9A%84%E8%AF%BE%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "张译在人民日报撰文",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E8%AF%91%E5%9C%A8%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E6%92%B0%E6%96%87&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "天安门广场国庆升旗仪式",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E5%9B%BD%E5%BA%86%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F"
+        },
+        {
+          "title": "学以致用闪身步",
+          "url": "https://search.bilibili.com/all?keyword=%E5%AD%A6%E4%BB%A5%E8%87%B4%E7%94%A8%E9%97%AA%E8%BA%AB%E6%AD%A5"
+        },
+        {
+          "title": "Bin入围年度最佳PC选手",
+          "url": "https://search.bilibili.com/all?keyword=Bin%E5%85%A5%E5%9B%B4%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3PC%E9%80%89%E6%89%8B"
+        },
+        {
+          "title": "如何看待曼城115项指控",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%9B%BC%E5%9F%8E115%E9%A1%B9%E6%8C%87%E6%8E%A7"
+        },
+        {
+          "title": "谷歌发布Gemini 4 Argon",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83Gemini%204%20Argon"
+        },
+        {
+          "title": "山河锦绣 家国同庆",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B1%B1%E6%B2%B3%E9%94%A6%E7%BB%A3%20%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BA%86"
+        },
+        {
+          "title": "用Opus 5.5制作AI短片效果如何",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A8Opus%205.5%E5%88%B6%E4%BD%9CAI%E7%9F%AD%E7%89%87%E6%95%88%E6%9E%9C%E5%A6%82%E4%BD%95"
+        },
+        {
+          "title": "老辈子闪身步belike",
+          "url": "https://search.bilibili.com/all?keyword=%E8%80%81%E8%BE%88%E5%AD%90%E9%97%AA%E8%BA%AB%E6%AD%A5belike"
+        },
+        {
+          "title": "消失的中国古城为何在美国闻名",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B6%88%E5%A4%B1%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%9F%8E%E4%B8%BA%E4%BD%95%E5%9C%A8%E7%BE%8E%E5%9B%BD%E9%97%BB%E5%90%8D"
+        },
+        {
+          "title": "OpenAI发布会有何亮点",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%8F%91%E5%B8%83%E4%BC%9A%E6%9C%89%E4%BD%95%E4%BA%AE%E7%82%B9"
+        },
+        {
+          "title": "亚运第五人格中国夺金",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%9A%E8%BF%90%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E4%B8%AD%E5%9B%BD%E5%A4%BA%E9%87%91"
+        },
+        {
+          "title": "给阿嬷的情书",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%99%E9%98%BF%E5%AC%B7%E7%9A%84%E6%83%85%E4%B9%A6"
+        },
+        {
+          "title": "门捷列夫世界巡演",
+          "url": "https://search.bilibili.com/all?keyword=%E9%97%A8%E6%8D%B7%E5%88%97%E5%A4%AB%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94"
+        },
+        {
+          "title": "NBA球星拉塞尔加盟CBA",
+          "url": "https://search.bilibili.com/all?keyword=NBA%E7%90%83%E6%98%9F%E6%8B%89%E5%A1%9E%E5%B0%94%E5%8A%A0%E7%9B%9FCBA"
+        },
+        {
+          "title": "国内景区审美为何总被诟病",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E5%86%85%E6%99%AF%E5%8C%BA%E5%AE%A1%E7%BE%8E%E4%B8%BA%E4%BD%95%E6%80%BB%E8%A2%AB%E8%AF%9F%E7%97%85"
+        },
+        {
+          "title": "鸣潮3.7开场动画",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE3.7%E5%BC%80%E5%9C%BA%E5%8A%A8%E7%94%BB"
+        },
+        {
+          "title": "大范围降温开始",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%99%8D%E6%B8%A9%E5%BC%80%E5%A7%8B"
+        },
+        {
+          "title": "一投夺冠的严子怡是如何练成的",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E6%8A%95%E5%A4%BA%E5%86%A0%E7%9A%84%E4%B8%A5%E5%AD%90%E6%80%A1%E6%98%AF%E5%A6%82%E4%BD%95%E7%BB%83%E6%88%90%E7%9A%84"
+        },
+        {
+          "title": "潜艇伟伟迷自制新游",
+          "url": "https://search.bilibili.com/all?keyword=%E6%BD%9C%E8%89%87%E4%BC%9F%E4%BC%9F%E8%BF%B7%E8%87%AA%E5%88%B6%E6%96%B0%E6%B8%B8"
+        },
+        {
+          "title": "鸣潮性能优化后各平台表现",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E5%90%8E%E5%90%84%E5%B9%B3%E5%8F%B0%E8%A1%A8%E7%8E%B0"
+        },
+        {
+          "title": "AI时代还会有顶级IP吗",
+          "url": "https://search.bilibili.com/all?keyword=AI%E6%97%B6%E4%BB%A3%E8%BF%98%E4%BC%9A%E6%9C%89%E9%A1%B6%E7%BA%A7IP%E5%90%97"
+        },
+        {
+          "title": "如何看待C罗退出集训",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85C%E7%BD%97%E9%80%80%E5%87%BA%E9%9B%86%E8%AE%AD"
+        },
+        {
+          "title": "杜兰特来B站了",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9D%9C%E5%85%B0%E7%89%B9%E6%9D%A5B%E7%AB%99%E4%BA%86"
+        },
+        {
+          "title": "内存毛利达到历史峰值",
+          "url": "https://search.bilibili.com/all?keyword=%E5%86%85%E5%AD%98%E6%AF%9B%E5%88%A9%E8%BE%BE%E5%88%B0%E5%8E%86%E5%8F%B2%E5%B3%B0%E5%80%BC"
+        },
+        {
+          "title": "爆肝465张手绘自制EVA定格动画",
+          "url": "https://search.bilibili.com/all?keyword=%E7%88%86%E8%82%9D465%E5%BC%A0%E6%89%8B%E7%BB%98%E8%87%AA%E5%88%B6EVA%E5%AE%9A%E6%A0%BC%E5%8A%A8%E7%94%BB"
+        },
+        {
+          "title": "鸣潮心月狐角色养成攻略",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E5%BF%83%E6%9C%88%E7%8B%90%E8%A7%92%E8%89%B2%E5%85%BB%E6%88%90%E6%94%BB%E7%95%A5"
+        },
+        {
+          "title": "锤娜丽莎谈张家齐妈妈",
+          "url": "https://search.bilibili.com/all?keyword=%E9%94%A4%E5%A8%9C%E4%B8%BD%E8%8E%8E%E8%B0%88%E5%BC%A0%E5%AE%B6%E9%BD%90%E5%A6%88%E5%A6%88"
+        },
+        {
+          "title": "后室里的乌鲁鲁",
+          "url": "https://search.bilibili.com/all?keyword=%E5%90%8E%E5%AE%A4%E9%87%8C%E7%9A%84%E4%B9%8C%E9%B2%81%E9%B2%81"
+        },
+        {
+          "title": "房贷贴息释放什么信号",
+          "url": "https://search.bilibili.com/all?keyword=%E6%88%BF%E8%B4%B7%E8%B4%B4%E6%81%AF%E9%87%8A%E6%94%BE%E4%BB%80%E4%B9%88%E4%BF%A1%E5%8F%B7"
+        },
+        {
+          "title": "国庆跟UP主去义乌吃环球美食",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E5%BA%86%E8%B7%9FUP%E4%B8%BB%E5%8E%BB%E4%B9%89%E4%B9%8C%E5%90%83%E7%8E%AF%E7%90%83%E7%BE%8E%E9%A3%9F"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Gemini 4 Argon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+        },
+        {
+          "title": "I could've accessed 17T Microsoft records",
+          "url": "https://blog.faav.net/how-i-couldve-accessed-17-trillion-microsoft-records"
+        },
+        {
+          "title": "Singapore govt dating app uses Gale-Shapley stable marriage algorithm",
+          "url": "https://twitter.com/tuakdotsol/status/2105105417760391258"
+        },
+        {
+          "title": "A brief history of the Bloomberg terminal",
+          "url": "https://spectrum.ieee.org/bloomberg-terminal"
+        },
+        {
+          "title": "The last time my family was replaced by technology",
+          "url": "https://manuel.darcemont.fr/posts/the-last-time-my-family-was-replaced-by-technology/"
+        },
+        {
+          "title": "EDG C++ front-end goes public",
+          "url": "https://edgcpp.org/#transition"
+        },
+        {
+          "title": "What TLA+ can and can't check",
+          "url": "https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/"
+        },
+        {
+          "title": "The top secret URSALA, RAQUEL, and FARRAH satellites (2025)",
+          "url": "https://www.thespacereview.com/article/4951/1"
+        },
+        {
+          "title": "Surprisingly complex waves reveal the brain's inner workings",
+          "url": "https://www.quantamagazine.org/surprisingly-complex-waves-reveal-the-brains-inner-workings-20260930/"
+        },
+        {
+          "title": "Launch HN: Magnitude (YC S25) – Self-optimizing inference engine for agents",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "title": "5x faster Edge Functions: V8 isolates to Firecracker MicroVMs",
+          "url": "https://www.netlify.com/blog/edge-functions-firecracker-microvms/"
+        },
+        {
+          "title": "Why the Bronze Age Collapsed",
+          "url": "https://www.worksinprogress.news/p/why-really-caused-the-bronze-age"
+        },
+        {
+          "title": "Burning Man death rates – A short lesson in statistics",
+          "url": "https://ihavenapkinthoughts.substack.com/p/burning-man-death-rates-a-short-lesson"
+        },
+        {
+          "title": "56k.rip – the 1996 dial-up internet experience",
+          "url": "https://56k.rip/"
+        },
+        {
+          "title": "Halfspace experimental IDE for solid modeling with distance fields",
+          "url": "https://www.mattkeeter.com/projects/halfspace/"
+        },
+        {
+          "title": "Responsible Release of AI-Generated Mathematics",
+          "url": "https://agmai.org/general-sep29/"
+        },
+        {
+          "title": "Before pixels: Modular industrial dashboards",
+          "url": "https://unsung.aresluna.org/before-pixels-modular-industrial-dashboards/"
+        },
+        {
+          "title": "Doing a Machine Learning PhD While Working in Japan",
+          "url": "https://www.tokyodev.com/articles/doing-a-machine-learning-phd-while-working-in-japan"
+        },
+        {
+          "title": "CHOMPI portable sampler instrument is now open-source (hardware and software)",
+          "url": "https://www.chompiclub.com/opensource"
+        },
+        {
+          "title": "Great Dirhombicosidodecahedron (\"Miller's Monster\")",
+          "url": "https://www.software3d.com/MillersMonster.php"
+        },
+        {
+          "title": "California bans child marriage, a practice still legal in 32 US states",
+          "url": "https://www.bbc.com/news/articles/c6rm9mnn0w3eo"
+        },
+        {
+          "title": "Coltrane's Tone Circle",
+          "url": "https://jtomschroeder.com/blog/tone-circle/"
+        },
+        {
+          "title": "Show HN: Lathoa, a math app for kids where the AI is wrong on purpose",
+          "url": "https://lathoa.ai/en"
+        },
+        {
+          "title": "Functional Ultrasound Imaging (fUSI) from scratch",
+          "url": "https://www.neuroai.science/p/functional-ultrasound-imaging-from"
+        },
+        {
+          "title": "What a Massive New 728-Foot-Wide Crater Means for Future Moon Bases",
+          "url": "https://www.nytimes.com/2026/09/21/science/space/what-a-massive-new-crater-means-for-future-moon-bases.html"
+        },
+        {
+          "title": "Cities Are Forced to Funnel License Plate Data to a Federal Surveillance Program",
+          "url": "https://www.404media.co/how-cities-are-forced-to-funnel-license-plate-data-to-a-massive-federal-surveillance-program-hidta/"
+        },
+        {
+          "title": "Show HN: Yantra – an LALR(1) parser generator for C++",
+          "url": "https://github.com/TantrixAuto/yantra"
+        },
+        {
+          "title": "Jevotron: Multiple Jev integrations from the command line",
+          "url": "https://cmungall.github.io/jevotron/"
+        },
+        {
+          "title": "cmart's Hardcore Coworking",
+          "url": "https://cmart.blog/hardcore-coworking/"
+        },
+        {
+          "title": "Bild AI (YC W25) Is Hiring a Founding Product Engineer",
+          "url": "https://www.ycombinator.com/companies/bild-ai/jobs/dAbC3Gd-founding-product-engineer"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# 中国AI模型Gemini 4 Argon发布，OpenAI亮点引关注\n## AI与科技\n- **Gemini 4 Argon**：谷歌发布最新多模态大模型，性能提升显著，引发业界关注。\n- **OpenAI event**：新工具与模型更新预示AI将更深入产业应用。\n## 产业与市场\n- **Memory chip margin**：DRAM与NAND利润创新高，反映全球芯片需求回暖及涨价预期。\n- **BYD Tesla rivalry**：销量数据显示比亚迪在新能源车市场逐步缩小与特斯拉的差距，竞争格局生变。\n## 社会民生\n- **Rider fire blast**：送餐员在扑救火灾中意外遇爆炸，引发对职业安全与应急处理的关注。\n- **25 lb potato diet**：极简土豆饮食案例走红，提示低成本减肥方法的可行性与风险。\n- **Emergency descent**：中东航路客机紧急下降事件突显飞行安全监管的重要性。",
+  "en": "# Google releases Gemini 4 Argon, OpenAI event highlights draw attention\n## AI & Tech\n- **Gemini 4 Argon**：Google unveils latest multimodal large model with significant performance gains, attracting industry attention.\n- **OpenAI event**：New tools and model updates signal deeper AI integration into industry applications.\n## Industry & Market\n- **Memory chip margin**：DRAM and NAND profits hit record highs, reflecting recovering global semiconductor demand and price‑rise expectations.\n- **BYD Tesla rivalry**：Sales data show BYD narrowing the gap with Tesla in the EV market, reshaping competitive dynamics.\n## Society\n- **Rider fire blast**：A food‑delivery worker suffers an explosion while fighting a blaze, raising concerns about occupational safety and emergency response.\n- **25 lb potato diet**：An extreme potato‑only diet goes viral, highlighting the feasibility and risks of ultra‑low‑cost weight loss.\n- **Emergency descent**：A Dubai‑to‑Israel flight’s rapid 5000‑meter descent underscores the importance of flight‑safety oversight on Middle Eastern routes."
+}

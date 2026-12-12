@@ -1,0 +1,384 @@
+{
+  "date": "2026-09-25",
+  "updatedAt": "2026-09-25T10:49:27+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "习近平同美国总统特朗普会谈",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE%E4%BC%9A%E8%B0%88&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "习近平在欢迎宴会上的祝酒辞",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E6%AC%A2%E8%BF%8E%E5%AE%B4%E4%BC%9A%E4%B8%8A%E7%9A%84%E7%A5%9D%E9%85%92%E8%BE%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "习近平和彭丽媛出席欢迎宴会",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%92%8C%E5%BD%AD%E4%B8%BD%E5%AA%9B%E5%87%BA%E5%B8%AD%E6%AC%A2%E8%BF%8E%E5%AE%B4%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "跟着古诗追月亮",
+          "url": "https://www.baidu.com/s?wd=%E8%B7%9F%E7%9D%80%E5%8F%A4%E8%AF%97%E8%BF%BD%E6%9C%88%E4%BA%AE&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "特朗普听到大熊猫将落户美国笑了",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%AC%E5%88%B0%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%B0%86%E8%90%BD%E6%88%B7%E7%BE%8E%E5%9B%BD%E7%AC%91%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "孙颖莎王楚钦零封张本美和松岛辉空",
+          "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%8E%8B%E6%A5%9A%E9%92%A6%E9%9B%B6%E5%B0%81%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%9D%BE%E5%B2%9B%E8%BE%89%E7%A9%BA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "胖东来大月饼难抢",
+          "url": "https://www.baidu.com/s?wd=%E8%83%96%E4%B8%9C%E6%9D%A5%E5%A4%A7%E6%9C%88%E9%A5%BC%E9%9A%BE%E6%8A%A2&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中秋节",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%A7%8B%E8%8A%82&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "飞机维修人才缺口超15万",
+          "url": "https://www.baidu.com/s?wd=%E9%A3%9E%E6%9C%BA%E7%BB%B4%E4%BF%AE%E4%BA%BA%E6%89%8D%E7%BC%BA%E5%8F%A3%E8%B6%8515%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "世界技能大赛 为了更好的未来",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E6%8A%80%E8%83%BD%E5%A4%A7%E8%B5%9B+%E4%B8%BA%E4%BA%86%E6%9B%B4%E5%A5%BD%E7%9A%84%E6%9C%AA%E6%9D%A5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "各界人士齐聚一堂欢迎习主席到访",
+          "url": "https://www.baidu.com/s?wd=%E5%90%84%E7%95%8C%E4%BA%BA%E5%A3%AB%E9%BD%90%E8%81%9A%E4%B8%80%E5%A0%82%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%88%B0%E8%AE%BF&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "陌生快递寄来礼品卡？误区要注意",
+          "url": "https://www.baidu.com/s?wd=%E9%99%8C%E7%94%9F%E5%BF%AB%E9%80%92%E5%AF%84%E6%9D%A5%E7%A4%BC%E5%93%81%E5%8D%A1%EF%BC%9F%E8%AF%AF%E5%8C%BA%E8%A6%81%E6%B3%A8%E6%84%8F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "用手机钢化膜的受害者出现了",
+          "url": "https://www.baidu.com/s?wd=%E7%94%A8%E6%89%8B%E6%9C%BA%E9%92%A2%E5%8C%96%E8%86%9C%E7%9A%84%E5%8F%97%E5%AE%B3%E8%80%85%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "暴涨1450%！这个中秋爆款全球下单",
+          "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E6%B6%A81450%25%EF%BC%81%E8%BF%99%E4%B8%AA%E4%B8%AD%E7%A7%8B%E7%88%86%E6%AC%BE%E5%85%A8%E7%90%83%E4%B8%8B%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "平均月薪16149元 这类人才紧缺",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%B3%E5%9D%87%E6%9C%88%E8%96%AA16149%E5%85%83+%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%89%8D%E7%B4%A7%E7%BC%BA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "白宫响起“月亮代表我的心”",
+          "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E5%93%8D%E8%B5%B7%E2%80%9C%E6%9C%88%E4%BA%AE%E4%BB%A3%E8%A1%A8%E6%88%91%E7%9A%84%E5%BF%83%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "白宫墙上悬挂中美元首握手照片",
+          "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E5%A2%99%E4%B8%8A%E6%82%AC%E6%8C%82%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%8F%A1%E6%89%8B%E7%85%A7%E7%89%87&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "4.5米长虫从男子体内排出",
+          "url": "https://www.baidu.com/s?wd=4.5%E7%B1%B3%E9%95%BF%E8%99%AB%E4%BB%8E%E7%94%B7%E5%AD%90%E4%BD%93%E5%86%85%E6%8E%92%E5%87%BA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女演员王朱悦紧急道歉",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E6%BC%94%E5%91%98%E7%8E%8B%E6%9C%B1%E6%82%A6%E7%B4%A7%E6%80%A5%E9%81%93%E6%AD%89&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "第一批喝泰奶的“受害者”出现了",
+          "url": "https://www.baidu.com/s?wd=%E7%AC%AC%E4%B8%80%E6%89%B9%E5%96%9D%E6%B3%B0%E5%A5%B6%E7%9A%84%E2%80%9C%E5%8F%97%E5%AE%B3%E8%80%85%E2%80%9D%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "白宫公布国宴菜单与装饰",
+          "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%AE%AB%E5%85%AC%E5%B8%83%E5%9B%BD%E5%AE%B4%E8%8F%9C%E5%8D%95%E4%B8%8E%E8%A3%85%E9%A5%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "王祖贤回应容貌争议：我已经60岁了",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E7%A5%96%E8%B4%A4%E5%9B%9E%E5%BA%94%E5%AE%B9%E8%B2%8C%E4%BA%89%E8%AE%AE%EF%BC%9A%E6%88%91%E5%B7%B2%E7%BB%8F60%E5%B2%81%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中美元首夫人参观国立亚洲艺术博物馆",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%A4%AB%E4%BA%BA%E5%8F%82%E8%A7%82%E5%9B%BD%E7%AB%8B%E4%BA%9A%E6%B4%B2%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "王皓回应国乒男团不敌日本队丢冠",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E7%9A%93%E5%9B%9E%E5%BA%94%E5%9B%BD%E4%B9%92%E7%94%B7%E5%9B%A2%E4%B8%8D%E6%95%8C%E6%97%A5%E6%9C%AC%E9%98%9F%E4%B8%A2%E5%86%A0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "以色列总理联大讲话 台下快走空了",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E8%89%B2%E5%88%97%E6%80%BB%E7%90%86%E8%81%94%E5%A4%A7%E8%AE%B2%E8%AF%9D+%E5%8F%B0%E4%B8%8B%E5%BF%AB%E8%B5%B0%E7%A9%BA%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "李一桐北舞严选的含金量还在上升",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B8%80%E6%A1%90%E5%8C%97%E8%88%9E%E4%B8%A5%E9%80%89%E7%9A%84%E5%90%AB%E9%87%91%E9%87%8F%E8%BF%98%E5%9C%A8%E4%B8%8A%E5%8D%87&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "哈萨克斯坦军演突发事故致12死",
+          "url": "https://www.baidu.com/s?wd=%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6%E5%86%9B%E6%BC%94%E7%AA%81%E5%8F%91%E4%BA%8B%E6%95%85%E8%87%B412%E6%AD%BB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "第一波出发的大聪明堵路上了",
+          "url": "https://www.baidu.com/s?wd=%E7%AC%AC%E4%B8%80%E6%B3%A2%E5%87%BA%E5%8F%91%E7%9A%84%E5%A4%A7%E8%81%AA%E6%98%8E%E5%A0%B5%E8%B7%AF%E4%B8%8A%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "李嘉明还1万元游本昌直接捐了",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E5%98%89%E6%98%8E%E8%BF%981%E4%B8%87%E5%85%83%E6%B8%B8%E6%9C%AC%E6%98%8C%E7%9B%B4%E6%8E%A5%E6%8D%90%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "哥伦比亚宣布与伊朗断交",
+          "url": "https://www.baidu.com/s?wd=%E5%93%A5%E4%BC%A6%E6%AF%94%E4%BA%9A%E5%AE%A3%E5%B8%83%E4%B8%8E%E4%BC%8A%E6%9C%97%E6%96%AD%E4%BA%A4&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "习近平彭丽媛出席白宫欢迎宴会",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BD%AD%E4%B8%BD%E5%AA%9B%E5%87%BA%E5%B8%AD%E7%99%BD%E5%AE%AB%E6%AC%A2%E8%BF%8E%E5%AE%B4%E4%BC%9A"
+        },
+        {
+          "title": "中美两国利益深度交融",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E7%BE%8E%E4%B8%A4%E5%9B%BD%E5%88%A9%E7%9B%8A%E6%B7%B1%E5%BA%A6%E4%BA%A4%E8%9E%8D"
+        },
+        {
+          "title": "今天是中秋节",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8A%E5%A4%A9%E6%98%AF%E4%B8%AD%E7%A7%8B%E8%8A%82"
+        },
+        {
+          "title": "葡萄牙1-0威尔士",
+          "url": "https://search.bilibili.com/all?keyword=%E8%91%A1%E8%90%84%E7%89%991-0%E5%A8%81%E5%B0%94%E5%A3%AB"
+        },
+        {
+          "title": "DeepSeek Harness出桌面端",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Harness%E5%87%BA%E6%A1%8C%E9%9D%A2%E7%AB%AF"
+        },
+        {
+          "title": "亚运会哪些LCK选手能免服兵役",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%9A%E8%BF%90%E4%BC%9A%E5%93%AA%E4%BA%9BLCK%E9%80%89%E6%89%8B%E8%83%BD%E5%85%8D%E6%9C%8D%E5%85%B5%E5%BD%B9"
+        },
+        {
+          "title": "日本亚运会因何被吐槽",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A5%E6%9C%AC%E4%BA%9A%E8%BF%90%E4%BC%9A%E5%9B%A0%E4%BD%95%E8%A2%AB%E5%90%90%E6%A7%BD"
+        },
+        {
+          "title": "上海冠军赛天禄为何不敌G2",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%8A%E6%B5%B7%E5%86%A0%E5%86%9B%E8%B5%9B%E5%A4%A9%E7%A6%84%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%95%8CG2"
+        },
+        {
+          "title": "5分钟速通复联4加长版",
+          "url": "https://search.bilibili.com/all?keyword=5%E5%88%86%E9%92%9F%E9%80%9F%E9%80%9A%E5%A4%8D%E8%81%944%E5%8A%A0%E9%95%BF%E7%89%88"
+        },
+        {
+          "title": "爆笑解说阿联酋对阵国足破防",
+          "url": "https://search.bilibili.com/all?keyword=%E7%88%86%E7%AC%91%E8%A7%A3%E8%AF%B4%E9%98%BF%E8%81%94%E9%85%8B%E5%AF%B9%E9%98%B5%E5%9B%BD%E8%B6%B3%E7%A0%B4%E9%98%B2"
+        },
+        {
+          "title": "飙马野郎op动画解禁",
+          "url": "https://search.bilibili.com/all?keyword=%E9%A3%99%E9%A9%AC%E9%87%8E%E9%83%8Eop%E5%8A%A8%E7%94%BB%E8%A7%A3%E7%A6%81"
+        },
+        {
+          "title": "黄绿合战11th",
+          "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E7%BB%BF%E5%90%88%E6%88%9811th"
+        },
+        {
+          "title": "你怎么舍得让我的泪流向海",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BD%A0%E6%80%8E%E4%B9%88%E8%88%8D%E5%BE%97%E8%AE%A9%E6%88%91%E7%9A%84%E6%B3%AA%E6%B5%81%E5%90%91%E6%B5%B7"
+        },
+        {
+          "title": "国乒女团3-0战胜日本夺冠",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%B9%92%E5%A5%B3%E5%9B%A23-0%E6%88%98%E8%83%9C%E6%97%A5%E6%9C%AC%E5%A4%BA%E5%86%A0"
+        },
+        {
+          "title": "TYL G2",
+          "url": "https://search.bilibili.com/all?keyword=TYL%20G2"
+        },
+        {
+          "title": "玩具UP主把小车模型送给山区孩子",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8E%A9%E5%85%B7UP%E4%B8%BB%E6%8A%8A%E5%B0%8F%E8%BD%A6%E6%A8%A1%E5%9E%8B%E9%80%81%E7%BB%99%E5%B1%B1%E5%8C%BA%E5%AD%A9%E5%AD%90"
+        },
+        {
+          "title": "狗熊闪身步原版教学",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8B%97%E7%86%8A%E9%97%AA%E8%BA%AB%E6%AD%A5%E5%8E%9F%E7%89%88%E6%95%99%E5%AD%A6"
+        },
+        {
+          "title": "老辈子艺人还能在内娱闹多少笑话",
+          "url": "https://search.bilibili.com/all?keyword=%E8%80%81%E8%BE%88%E5%AD%90%E8%89%BA%E4%BA%BA%E8%BF%98%E8%83%BD%E5%9C%A8%E5%86%85%E5%A8%B1%E9%97%B9%E5%A4%9A%E5%B0%91%E7%AC%91%E8%AF%9D"
+        },
+        {
+          "title": "硬核解析中国坦克实力",
+          "url": "https://search.bilibili.com/all?keyword=%E7%A1%AC%E6%A0%B8%E8%A7%A3%E6%9E%90%E4%B8%AD%E5%9B%BD%E5%9D%A6%E5%85%8B%E5%AE%9E%E5%8A%9B"
+        },
+        {
+          "title": "采访iPhone18自费买家",
+          "url": "https://search.bilibili.com/all?keyword=%E9%87%87%E8%AE%BFiPhone18%E8%87%AA%E8%B4%B9%E4%B9%B0%E5%AE%B6"
+        },
+        {
+          "title": "送别济公游本昌",
+          "url": "https://search.bilibili.com/all?keyword=%E9%80%81%E5%88%AB%E6%B5%8E%E5%85%AC%E6%B8%B8%E6%9C%AC%E6%98%8C"
+        },
+        {
+          "title": "papi酱热烈欢迎易立竞",
+          "url": "https://search.bilibili.com/all?keyword=papi%E9%85%B1%E7%83%AD%E7%83%88%E6%AC%A2%E8%BF%8E%E6%98%93%E7%AB%8B%E7%AB%9E"
+        },
+        {
+          "title": "燕云江南主角团手书PV",
+          "url": "https://search.bilibili.com/all?keyword=%E7%87%95%E4%BA%91%E6%B1%9F%E5%8D%97%E4%B8%BB%E8%A7%92%E5%9B%A2%E6%89%8B%E4%B9%A6PV"
+        },
+        {
+          "title": "石榴是如何传入中国的",
+          "url": "https://search.bilibili.com/all?keyword=%E7%9F%B3%E6%A6%B4%E6%98%AF%E5%A6%82%E4%BD%95%E4%BC%A0%E5%85%A5%E4%B8%AD%E5%9B%BD%E7%9A%84"
+        },
+        {
+          "title": "UP主AI自制封神2",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BBAI%E8%87%AA%E5%88%B6%E5%B0%81%E7%A5%9E2"
+        },
+        {
+          "title": "火影忍者动画官方入驻B站",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E5%8A%A8%E7%94%BB%E5%AE%98%E6%96%B9%E5%85%A5%E9%A9%BBB%E7%AB%99"
+        },
+        {
+          "title": "管泽元S16重点前瞻",
+          "url": "https://search.bilibili.com/all?keyword=%E7%AE%A1%E6%B3%BD%E5%85%83S16%E9%87%8D%E7%82%B9%E5%89%8D%E7%9E%BB"
+        },
+        {
+          "title": "未眠野实机演示",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9C%AA%E7%9C%A0%E9%87%8E%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA"
+        },
+        {
+          "title": "奇遇动物城游戏首曝PV",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A5%87%E9%81%87%E5%8A%A8%E7%89%A9%E5%9F%8E%E6%B8%B8%E6%88%8F%E9%A6%96%E6%9B%9DPV"
+        },
+        {
+          "title": "剧本杀恋陪本剧情有多离谱",
+          "url": "https://search.bilibili.com/all?keyword=%E5%89%A7%E6%9C%AC%E6%9D%80%E6%81%8B%E9%99%AA%E6%9C%AC%E5%89%A7%E6%83%85%E6%9C%89%E5%A4%9A%E7%A6%BB%E8%B0%B1"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "F-Droid 2.0",
+          "url": "https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html"
+        },
+        {
+          "title": "Show HN: Make cursed fonts like Times New Bastard",
+          "url": "https://bastardica.mitpit.com"
+        },
+        {
+          "title": "Two-tier encryption in the UK",
+          "url": "https://macanorak.com/two-tier-encryption-in-the-uk/"
+        },
+        {
+          "title": "Why is the liver so weirdly regenerative?",
+          "url": "https://dynomight.substack.com/p/liver"
+        },
+        {
+          "title": "Rails World 2026 Opening Keynote [video]",
+          "url": "https://www.youtube.com/watch?v=vDjW_dRyKXY"
+        },
+        {
+          "title": "Early rogue AI agent activity and attempts to hack found on urlquery.net",
+          "url": "https://transluce.org/agent-activity"
+        },
+        {
+          "title": "Toyota is taking the Corolla electric",
+          "url": "https://electrek.co/2026/09/23/toyota-best-selling-corolla-electric/"
+        },
+        {
+          "title": "My weird new hobby: Wandering around Tokyo on Google Maps",
+          "url": "https://ahmedhossamdev.com/writing/my-weird-new-hobby-wandering-around-tokyo/"
+        },
+        {
+          "title": "Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design",
+          "url": "https://github.com/devdotfast/whiteboard"
+        },
+        {
+          "title": "Fearless SIMD v1.0",
+          "url": "https://linebender.org/blog/fearless-simd-1-0/"
+        },
+        {
+          "title": "California is chasing wealth that has feet",
+          "url": "https://blog.landeconomics.org/p/california-is-chasing-wealth-that"
+        },
+        {
+          "title": "Show HN: Koi.rest – watch some fish and regain your balance",
+          "url": "https://koi.rest"
+        },
+        {
+          "title": "2DWillNeverDie",
+          "url": "https://2dwillneverdie.com/"
+        },
+        {
+          "title": "Google’s Project Suncatcher to put ML infrastructure in space",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/"
+        },
+        {
+          "title": "Book review: Is parallel programming hard, and, if so, what can you do about it?",
+          "url": "https://ahelwer.ca/post/2026-09-21-concurrency-textbook/"
+        },
+        {
+          "title": "WaveDigger: Dig into wireless signals to discover their physical locations",
+          "url": "https://github.com/christianrowlands/wavedigger"
+        },
+        {
+          "title": "Geothermal heat map of US hot springs",
+          "url": "https://www.soakingsprings.com/hot-springs/geothermal-map"
+        },
+        {
+          "title": "Using LLMs to trace alchemical knowledge and decode 17th century letters",
+          "url": "https://resobscura.substack.com/p/ai-labs-need-to-start-funding-historical"
+        },
+        {
+          "title": "Tutoring company tells parents to save their money and 'use AI instead'",
+          "url": "https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r"
+        },
+        {
+          "title": "The forgotten battle of East Lansing",
+          "url": "https://eastlansinginfo.news/the-forgotten-battle-of-east-lansing/"
+        },
+        {
+          "title": "Sourcehut account takeover via build logs (XSS in ansi2html)",
+          "url": "https://blog.arusekk.pl/posts/srht-account-takeover/"
+        },
+        {
+          "title": "Security auditing in the age of (good enough) AI",
+          "url": "https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/"
+        },
+        {
+          "title": "The Board Game of the Alpha Nerds (2014)",
+          "url": "https://grantland.com/features/diplomacy-the-board-game-of-the-alpha-nerds/"
+        },
+        {
+          "title": "Forging 1024-bit RSA signatures in nearly SNFS time [pdf]",
+          "url": "https://eprint.iacr.org/2026/2131.pdf"
+        },
+        {
+          "title": "Show HN: Air-gapped file encryption as self-decrypting HTML page",
+          "url": "https://cms-sfx-demo.apeleg.com/"
+        },
+        {
+          "title": "Motor Characterization for Small Running Robots (2016)",
+          "url": "https://robot-daycare.com/posts/2016-01-06-motor-characterization-for-small-running-robots/"
+        },
+        {
+          "title": "Writing Parquet files using Haskell",
+          "url": "https://www.datahaskell.org/blog/2026/09/18/writing-parquet-files-using-haskell.html"
+        },
+        {
+          "title": "The Bayeux Tapestry: Woven by the Victors",
+          "url": "https://www.historytoday.com/archive/out-margins/bayeux-tapestry-woven-victors"
+        },
+        {
+          "title": "Jev and System One Models: Calibration Beats Accuracy",
+          "url": "https://www.kartikpansuriya.com/blog/jev-system-one-model-calibrated-decisions"
+        },
+        {
+          "title": "Stable (YC W20) Is Hiring Product Engineers",
+          "url": "https://www.usestable.com/careers/product-engineer"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# 中美领袖会晤引全球关注，DeepSeek 桌面版及 F-Droid 2.0 等技术动态同步发布\n## AI 与科技\n- **DeepSeek Harness 桌面版发布**：首次提供本地 AI 模型调用工具，降低开发门槛。\n- **F-Droid 2.0 正式上线**：引入新架构与安全增强，标志着 Android 自由软件生态升级。\n- **Google Project Suncatcher 公布**：计划将机器学习基础设施送入轨道，探索空间计算新范式。\n## 政治外交\n- **习近平同美国总统特朗普会谈**：双方在经贸与地区安全议题上达成初步共识，影响全球格局。\n- **白宫公布国宴菜单与装饰**：融合中美文化元素，象征两国关系升温。\n## 社会民生\n- **胖东来大月饼难抢**：节日热销引发供应紧张，反映消费升级与区域品牌影响力。\n- **飞机维修人才缺口超15万**：航空业面临技术工人短缺，或推高维修成本与延误风险。",
+  "en": "# US-China leaders meet amid global attention as DeepSeek desktop and F-Droid 2.0 launch highlight tech trends\n## AI & Tech\n- **DeepSeek Harness**：Provides local AI model invocation tools, lowering development barriers.\n- **F-Droid 2.0**：Introduces new architecture and security enhancements, marking an upgrade to Android free‑software ecosystem.\n- **Google Suncatcher**：Plans to put ML infrastructure in orbit, exploring a new paradigm for space‑based computing.\n## Diplomacy\n- **China-US talks**：Yield preliminary consensus on trade and regional security, shaping global dynamics.\n- **White House feast**：Blends Chinese and American cultural elements, signaling warming ties.\n## Society\n- **Giant mooncakes**：Holiday demand creates shortages, reflecting consumption upgrades and regional brand influence.\n- **Aircraft shortage**：Aviation sector faces skilled‑worker gaps, potentially raising repair costs and delay risks."
+}

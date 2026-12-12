@@ -1,0 +1,384 @@
+{
+  "date": "2026-09-15",
+  "updatedAt": "2026-09-15T10:47:24+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "勇做时代先锋 汇聚团结力量",
+          "url": "https://www.baidu.com/s?wd=%E5%8B%87%E5%81%9A%E6%97%B6%E4%BB%A3%E5%85%88%E9%94%8B+%E6%B1%87%E8%81%9A%E5%9B%A2%E7%BB%93%E5%8A%9B%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "演唱会求婚当事人称已报警",
+          "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%94%B1%E4%BC%9A%E6%B1%82%E5%A9%9A%E5%BD%93%E4%BA%8B%E4%BA%BA%E7%A7%B0%E5%B7%B2%E6%8A%A5%E8%AD%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“能看海的地铁”试乘首日挤爆了",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%83%BD%E7%9C%8B%E6%B5%B7%E7%9A%84%E5%9C%B0%E9%93%81%E2%80%9D%E8%AF%95%E4%B9%98%E9%A6%96%E6%97%A5%E6%8C%A4%E7%88%86%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "外籍游客爱上中国秋日深度游",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%B1%8D%E6%B8%B8%E5%AE%A2%E7%88%B1%E4%B8%8A%E4%B8%AD%E5%9B%BD%E7%A7%8B%E6%97%A5%E6%B7%B1%E5%BA%A6%E6%B8%B8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "浙江省委书记省长带头捐款",
+          "url": "https://www.baidu.com/s?wd=%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9C%81%E9%95%BF%E5%B8%A6%E5%A4%B4%E6%8D%90%E6%AC%BE&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "牛肉价格持续上涨",
+          "url": "https://www.baidu.com/s?wd=%E7%89%9B%E8%82%89%E4%BB%B7%E6%A0%BC%E6%8C%81%E7%BB%AD%E4%B8%8A%E6%B6%A8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "新生儿窒息死亡 月子中心：已报警",
+          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%94%9F%E5%84%BF%E7%AA%92%E6%81%AF%E6%AD%BB%E4%BA%A1+%E6%9C%88%E5%AD%90%E4%B8%AD%E5%BF%83%EF%BC%9A%E5%B7%B2%E6%8A%A5%E8%AD%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "本科生扎堆回炉读技校",
+          "url": "https://www.baidu.com/s?wd=%E6%9C%AC%E7%A7%91%E7%94%9F%E6%89%8E%E5%A0%86%E5%9B%9E%E7%82%89%E8%AF%BB%E6%8A%80%E6%A0%A1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "月饼200元以上不好卖了",
+          "url": "https://www.baidu.com/s?wd=%E6%9C%88%E9%A5%BC200%E5%85%83%E4%BB%A5%E4%B8%8A%E4%B8%8D%E5%A5%BD%E5%8D%96%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "四盒没人取的牛奶救人一命",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E7%9B%92%E6%B2%A1%E4%BA%BA%E5%8F%96%E7%9A%84%E7%89%9B%E5%A5%B6%E6%95%91%E4%BA%BA%E4%B8%80%E5%91%BD&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "山东举报文物失踪店主再被丢垃圾",
+          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%BE%E6%8A%A5%E6%96%87%E7%89%A9%E5%A4%B1%E8%B8%AA%E5%BA%97%E4%B8%BB%E5%86%8D%E8%A2%AB%E4%B8%A2%E5%9E%83%E5%9C%BE&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "每一件举报 都是共治的力量",
+          "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E4%B8%80%E4%BB%B6%E4%B8%BE%E6%8A%A5+%E9%83%BD%E6%98%AF%E5%85%B1%E6%B2%BB%E7%9A%84%E5%8A%9B%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "父亲撞死人让儿子顶包 全家串供",
+          "url": "https://www.baidu.com/s?wd=%E7%88%B6%E4%BA%B2%E6%92%9E%E6%AD%BB%E4%BA%BA%E8%AE%A9%E5%84%BF%E5%AD%90%E9%A1%B6%E5%8C%85+%E5%85%A8%E5%AE%B6%E4%B8%B2%E4%BE%9B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“喊坐下都算礼貌 要我就喊离婚”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%96%8A%E5%9D%90%E4%B8%8B%E9%83%BD%E7%AE%97%E7%A4%BC%E8%B2%8C+%E8%A6%81%E6%88%91%E5%B0%B1%E5%96%8A%E7%A6%BB%E5%A9%9A%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "演唱会求婚 别把没素质当仪式感",
+          "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%94%B1%E4%BC%9A%E6%B1%82%E5%A9%9A+%E5%88%AB%E6%8A%8A%E6%B2%A1%E7%B4%A0%E8%B4%A8%E5%BD%93%E4%BB%AA%E5%BC%8F%E6%84%9F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "A股低开",
+          "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E4%BD%8E%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "95后清华核科技女博士当村支书",
+          "url": "https://www.baidu.com/s?wd=95%E5%90%8E%E6%B8%85%E5%8D%8E%E6%A0%B8%E7%A7%91%E6%8A%80%E5%A5%B3%E5%8D%9A%E5%A3%AB%E5%BD%93%E6%9D%91%E6%94%AF%E4%B9%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "伊朗和韩国杠上了",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%92%8C%E9%9F%A9%E5%9B%BD%E6%9D%A0%E4%B8%8A%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "饮用水报告：72%成年人未达适宜摄入量",
+          "url": "https://www.baidu.com/s?wd=%E9%A5%AE%E7%94%A8%E6%B0%B4%E6%8A%A5%E5%91%8A%EF%BC%9A72%25%E6%88%90%E5%B9%B4%E4%BA%BA%E6%9C%AA%E8%BE%BE%E9%80%82%E5%AE%9C%E6%91%84%E5%85%A5%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "男子在公园钓到大鱼火速逃跑",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%9C%A8%E5%85%AC%E5%9B%AD%E9%92%93%E5%88%B0%E5%A4%A7%E9%B1%BC%E7%81%AB%E9%80%9F%E9%80%83%E8%B7%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "全球最大每周车展创始人车祸身亡",
+          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E6%AF%8F%E5%91%A8%E8%BD%A6%E5%B1%95%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%BD%A6%E7%A5%B8%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "特朗普急了 致电黄仁勋斥责AI危险论",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%A5%E4%BA%86+%E8%87%B4%E7%94%B5%E9%BB%84%E4%BB%81%E5%8B%8B%E6%96%A5%E8%B4%A3AI%E5%8D%B1%E9%99%A9%E8%AE%BA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女演员中村友理去世 年仅44岁",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E6%BC%94%E5%91%98%E4%B8%AD%E6%9D%91%E5%8F%8B%E7%90%86%E5%8E%BB%E4%B8%96+%E5%B9%B4%E4%BB%8544%E5%B2%81&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "苹果回应iPhone18Pro破发",
+          "url": "https://www.baidu.com/s?wd=%E8%8B%B9%E6%9E%9C%E5%9B%9E%E5%BA%94iPhone18Pro%E7%A0%B4%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "黑龙江三道鳞在上海身价暴涨1斤88元",
+          "url": "https://www.baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E4%B8%89%E9%81%93%E9%B3%9E%E5%9C%A8%E4%B8%8A%E6%B5%B7%E8%BA%AB%E4%BB%B7%E6%9A%B4%E6%B6%A81%E6%96%A488%E5%85%83&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "认清这5类异常表现 关键时刻能救命",
+          "url": "https://www.baidu.com/s?wd=%E8%AE%A4%E6%B8%85%E8%BF%995%E7%B1%BB%E5%BC%82%E5%B8%B8%E8%A1%A8%E7%8E%B0+%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%83%BD%E6%95%91%E5%91%BD&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "雷军现身宇树科技 王兴兴陪同",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E7%8E%B0%E8%BA%AB%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80+%E7%8E%8B%E5%85%B4%E5%85%B4%E9%99%AA%E5%90%8C&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“南北丰田”有望合并",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%97%E5%8C%97%E4%B8%B0%E7%94%B0%E2%80%9D%E6%9C%89%E6%9C%9B%E5%90%88%E5%B9%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "三地联手闹“脱英” 英首相坐不住了",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%9C%B0%E8%81%94%E6%89%8B%E9%97%B9%E2%80%9C%E8%84%B1%E8%8B%B1%E2%80%9D+%E8%8B%B1%E9%A6%96%E7%9B%B8%E5%9D%90%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "武契奇：将辞去塞尔维亚总统职务",
+          "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%EF%BC%9A%E5%B0%86%E8%BE%9E%E5%8E%BB%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E8%81%8C%E5%8A%A1&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "TES vs IG数据前瞻",
+          "url": "https://search.bilibili.com/all?keyword=TES%20vs%20IG%E6%95%B0%E6%8D%AE%E5%89%8D%E7%9E%BB"
+        },
+        {
+          "title": "大量5090显卡流入AI矿场",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E9%87%8F5090%E6%98%BE%E5%8D%A1%E6%B5%81%E5%85%A5AI%E7%9F%BF%E5%9C%BA"
+        },
+        {
+          "title": "奶龙vs肥嘟嘟版琵琶曲",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A5%B6%E9%BE%99vs%E8%82%A5%E5%98%9F%E5%98%9F%E7%89%88%E7%90%B5%E7%90%B6%E6%9B%B2"
+        },
+        {
+          "title": "漫威金刚狼游戏实况解说",
+          "url": "https://search.bilibili.com/all?keyword=%E6%BC%AB%E5%A8%81%E9%87%91%E5%88%9A%E7%8B%BC%E6%B8%B8%E6%88%8F%E5%AE%9E%E5%86%B5%E8%A7%A3%E8%AF%B4"
+        },
+        {
+          "title": "把游戏MOD网站汉化需要多少token",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E6%B8%B8%E6%88%8FMOD%E7%BD%91%E7%AB%99%E6%B1%89%E5%8C%96%E9%9C%80%E8%A6%81%E5%A4%9A%E5%B0%91token"
+        },
+        {
+          "title": "琵琶曲是什么梗",
+          "url": "https://search.bilibili.com/all?keyword=%E7%90%B5%E7%90%B6%E6%9B%B2%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+        },
+        {
+          "title": "LPL官宣S16资格赛赛程",
+          "url": "https://search.bilibili.com/all?keyword=LPL%E5%AE%98%E5%AE%A3S16%E8%B5%84%E6%A0%BC%E8%B5%9B%E8%B5%9B%E7%A8%8B"
+        },
+        {
+          "title": "军训15天后belike",
+          "url": "https://search.bilibili.com/all?keyword=%E5%86%9B%E8%AE%AD15%E5%A4%A9%E5%90%8Ebelike"
+        },
+        {
+          "title": "复盘ChinaGT事故与辟谣",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%98ChinaGT%E4%BA%8B%E6%95%85%E4%B8%8E%E8%BE%9F%E8%B0%A3"
+        },
+        {
+          "title": "亚运会王者荣耀国家队名单公布",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%9A%E8%BF%90%E4%BC%9A%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%9B%BD%E5%AE%B6%E9%98%9F%E5%90%8D%E5%8D%95%E5%85%AC%E5%B8%83"
+        },
+        {
+          "title": "当内裤是苹果的产品",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%93%E5%86%85%E8%A3%A4%E6%98%AF%E8%8B%B9%E6%9E%9C%E7%9A%84%E4%BA%A7%E5%93%81"
+        },
+        {
+          "title": "无畏契约新模式异变轮战",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6%E6%96%B0%E6%A8%A1%E5%BC%8F%E5%BC%82%E5%8F%98%E8%BD%AE%E6%88%98"
+        },
+        {
+          "title": "严文韬或将出任DeepSeek CFO",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%A5%E6%96%87%E9%9F%AC%E6%88%96%E5%B0%86%E5%87%BA%E4%BB%BBDeepSeek%20CFO"
+        },
+        {
+          "title": "开学后的家长群belike",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%80%E5%AD%A6%E5%90%8E%E7%9A%84%E5%AE%B6%E9%95%BF%E7%BE%A4belike"
+        },
+        {
+          "title": "沉浸式体验反坦克导弹实弹射击",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B2%89%E6%B5%B8%E5%BC%8F%E4%BD%93%E9%AA%8C%E5%8F%8D%E5%9D%A6%E5%85%8B%E5%AF%BC%E5%BC%B9%E5%AE%9E%E5%BC%B9%E5%B0%84%E5%87%BB"
+        },
+        {
+          "title": "刘华强世界巡演",
+          "url": "https://search.bilibili.com/all?keyword=%E5%88%98%E5%8D%8E%E5%BC%BA%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94"
+        },
+        {
+          "title": "多车队宣布永久退出China GT",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E8%BD%A6%E9%98%9F%E5%AE%A3%E5%B8%83%E6%B0%B8%E4%B9%85%E9%80%80%E5%87%BAChina%20GT"
+        },
+        {
+          "title": "中东战略崩溃意味着什么",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E4%B8%9C%E6%88%98%E7%95%A5%E5%B4%A9%E6%BA%83%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88"
+        },
+        {
+          "title": "LCK季后赛全位置数据雷达图",
+          "url": "https://search.bilibili.com/all?keyword=LCK%E5%AD%A3%E5%90%8E%E8%B5%9B%E5%85%A8%E4%BD%8D%E7%BD%AE%E6%95%B0%E6%8D%AE%E9%9B%B7%E8%BE%BE%E5%9B%BE"
+        },
+        {
+          "title": "今年最后一次长庚伴月",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E9%95%BF%E5%BA%9A%E4%BC%B4%E6%9C%88"
+        },
+        {
+          "title": "Tim和阿信对话苹果CEO",
+          "url": "https://search.bilibili.com/all?keyword=Tim%E5%92%8C%E9%98%BF%E4%BF%A1%E5%AF%B9%E8%AF%9D%E8%8B%B9%E6%9E%9CCEO"
+        },
+        {
+          "title": "有用版PVZ新植物怕死樱桃",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9C%89%E7%94%A8%E7%89%88PVZ%E6%96%B0%E6%A4%8D%E7%89%A9%E6%80%95%E6%AD%BB%E6%A8%B1%E6%A1%83"
+        },
+        {
+          "title": "iOS27有哪些亮点",
+          "url": "https://search.bilibili.com/all?keyword=iOS27%E6%9C%89%E5%93%AA%E4%BA%9B%E4%BA%AE%E7%82%B9"
+        },
+        {
+          "title": "格教练点评薄肌俱乐部",
+          "url": "https://search.bilibili.com/all?keyword=%E6%A0%BC%E6%95%99%E7%BB%83%E7%82%B9%E8%AF%84%E8%96%84%E8%82%8C%E4%BF%B1%E4%B9%90%E9%83%A8"
+        },
+        {
+          "title": "LPL总决赛AL赛事语音",
+          "url": "https://search.bilibili.com/all?keyword=LPL%E6%80%BB%E5%86%B3%E8%B5%9BAL%E8%B5%9B%E4%BA%8B%E8%AF%AD%E9%9F%B3"
+        },
+        {
+          "title": "AirPods 5全系选购指南",
+          "url": "https://search.bilibili.com/all?keyword=AirPods%205%E5%85%A8%E7%B3%BB%E9%80%89%E8%B4%AD%E6%8C%87%E5%8D%97"
+        },
+        {
+          "title": "LPL季后赛全位置数据",
+          "url": "https://search.bilibili.com/all?keyword=LPL%E5%AD%A3%E5%90%8E%E8%B5%9B%E5%85%A8%E4%BD%8D%E7%BD%AE%E6%95%B0%E6%8D%AE"
+        },
+        {
+          "title": "鲁豫郭柯宇聊再见爱人",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B2%81%E8%B1%AB%E9%83%AD%E6%9F%AF%E5%AE%87%E8%81%8A%E5%86%8D%E8%A7%81%E7%88%B1%E4%BA%BA"
+        },
+        {
+          "title": "火影手游晓北角都技能全爆料",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E6%89%8B%E6%B8%B8%E6%99%93%E5%8C%97%E8%A7%92%E9%83%BD%E6%8A%80%E8%83%BD%E5%85%A8%E7%88%86%E6%96%99"
+        },
+        {
+          "title": "全球首发三角洲二周年彩蛋解密",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E7%90%83%E9%A6%96%E5%8F%91%E4%B8%89%E8%A7%92%E6%B4%B2%E4%BA%8C%E5%91%A8%E5%B9%B4%E5%BD%A9%E8%9B%8B%E8%A7%A3%E5%AF%86"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Steam Frame starts at $1059",
+          "url": "https://store.steampowered.com/hardware/steamframe"
+        },
+        {
+          "title": "XCancel service is suspended until further notice",
+          "url": "https://xcancel.com/#"
+        },
+        {
+          "title": "iOS 27, iPadOS 27, and macOS 27",
+          "url": "https://www.apple.com/newsroom/2026/09/major-updates-for-apples-software-platforms-are-now-available/"
+        },
+        {
+          "title": "OpenAI bots knew about the RubyGems caching vulnerability",
+          "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/"
+        },
+        {
+          "title": "Dario, Please",
+          "url": "https://pop.rdi.sh/dario-please/"
+        },
+        {
+          "title": "Pion, an agent designed to run any company autonomously",
+          "url": "https://andonlabs.com/blog/why-we-built-pion"
+        },
+        {
+          "title": "Ask HN: What are you working on? (September 2026)",
+          "url": ""
+        },
+        {
+          "title": "Distributed Systems Classics (2017)",
+          "url": "https://nvartolomei.com/dist-sys-classics/"
+        },
+        {
+          "title": "Microsoft patches Windows and Excel – breaks audio, remote access, and paste",
+          "url": "https://www.theregister.com/os-platforms/2026/09/14/microsoft-patches-windows-and-excel-breaks-audio-remote-access-and-paste/5296085"
+        },
+        {
+          "title": "Amazon vs. Perplexity – U.S. Court of Appeals for the Ninth Circuit",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/26-1444/26-1444-2026-08-04.html"
+        },
+        {
+          "title": "A Beginning for Mathematics",
+          "url": "https://www.daniellitt.com/blog/2026/9/13/a-beginning-for-mathematics/"
+        },
+        {
+          "title": "Principles for Fast Tokio Applications",
+          "url": "https://dial9-rs.github.io/blog/principles-for-fast-tokio-applications/"
+        },
+        {
+          "title": "How my e-reader lost its stripes",
+          "url": "https://www.serpentine.com/posts/2026/x3-stripes/"
+        },
+        {
+          "title": "Show HN: Neobrutalism.dev – Just added Base UI support and added new color theme",
+          "url": "https://www.neobrutalism.dev/"
+        },
+        {
+          "title": "Notes on gotchas while migrating 35kb preprompts from Opus to self-hosted Ollama",
+          "url": "https://patrickmccanna.net/notes-on-migrating-large-prompts-away-from-anthropic-openai-to-self-hosted-llms/"
+        },
+        {
+          "title": "GPT-5.6 Luna vs. GPT-6 Astra: Is a $1.20 Model Good Enough for Code Review?",
+          "url": "https://entelligence.ai/blogs/gpt-5.6-luna-vs-gpt-6-astra-is-a-1.20-model-good-enough-for-code-review"
+        },
+        {
+          "title": "Charts built for Chat",
+          "url": "https://dbtcharts.com/blog/charts-built-for-chat/"
+        },
+        {
+          "title": "Why don't machine learning research agents overfit?",
+          "url": "https://www.amazon.science/blog/why-dont-machine-learning-research-agents-overfit"
+        },
+        {
+          "title": "People who can't picture anything are rewriting the science of imagination",
+          "url": "https://dailyneuron.com/aphantasia-mental-imagery-brain-network/"
+        },
+        {
+          "title": "Cloudflare AKE cuts origin HelloRetryRequests from 52% to 3.7%",
+          "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins/"
+        },
+        {
+          "title": "Compressing a Flag to 11 Bits",
+          "url": "https://read.vantezzen.io/miniflags"
+        },
+        {
+          "title": "Backprop Alternative: Augmented Lagrangian Predictive Coding",
+          "url": "https://pub.sakana.ai/pc-alm/"
+        },
+        {
+          "title": "Optimizing a Spin-Lock",
+          "url": "https://david.alvarezrosa.com/posts/optimizing-a-spin-lock/"
+        },
+        {
+          "title": "Dropping eBPF CPU Cost by About 90% with Memoization (Not AI Gen)",
+          "url": "https://nathannaveen.dev/posts/dropping-ebpf-cpu-cost-by-90/"
+        },
+        {
+          "title": "Show HN: Macros with a Behringer FCB1010 MIDI Pedalboard in macOS",
+          "url": "https://github.com/JamesRyanATX/fcbnerd"
+        },
+        {
+          "title": "Ex-FTC boss Khan: break out the handcuffs for AI CEOs, citing 1934 precedent",
+          "url": "https://www.theregister.com/ai-and-ml/2026/09/14/ex-ftc-boss-khan-urges-uncle-sam-to-break-out-the-handcuffs-for-ai-ceos-citing-1934-precedent/5296325"
+        },
+        {
+          "title": "4,400-Year-Old Tomb of Egyptian Judge Found at Saqqara with Colors on Walls",
+          "url": "https://arkeonews.net/4400-year-old-tomb-of-an-egyptian-judge-found-at-saqqara-with-colors-still-on-the-walls/"
+        },
+        {
+          "title": "Show HN: Sunk Cost – How long until a local LLM rig pays for itself?",
+          "url": "https://sunkcost.ai/"
+        },
+        {
+          "title": "The biggest dinosaurs couldn't sit on their eggs",
+          "url": "https://www.cbc.ca/news/science/titanosaur-eggs-9.7336841"
+        },
+        {
+          "title": "Cua (YC P25) Is Hiring a Founding Technical GTM Lead",
+          "url": "https://www.ycombinator.com/companies/cua/jobs/1IWEKVH-founding-technical-gtm-lead"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "...",
+  "en": "..."
+}

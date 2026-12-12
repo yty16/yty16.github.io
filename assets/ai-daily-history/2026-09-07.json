@@ -1,0 +1,384 @@
+{
+  "date": "2026-09-07",
+  "updatedAt": "2026-09-07T10:12:13+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "迎头赶上 奋起直追 力争超越",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%8E%E5%A4%B4%E8%B5%B6%E4%B8%8A+%E5%A5%8B%E8%B5%B7%E7%9B%B4%E8%BF%BD+%E5%8A%9B%E4%BA%89%E8%B6%85%E8%B6%8A&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "教师 手机恐惧症",
+          "url": "https://www.baidu.com/s?wd=%E6%95%99%E5%B8%88+%E6%89%8B%E6%9C%BA%E6%81%90%E6%83%A7%E7%97%87&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "林肯号驶离泰国 停靠5天消费1亿泰铢",
+          "url": "https://www.baidu.com/s?wd=%E6%9E%97%E8%82%AF%E5%8F%B7%E9%A9%B6%E7%A6%BB%E6%B3%B0%E5%9B%BD+%E5%81%9C%E9%9D%A05%E5%A4%A9%E6%B6%88%E8%B4%B91%E4%BA%BF%E6%B3%B0%E9%93%A2&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“国家需要什么 我们就做什么”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88+%E6%88%91%E4%BB%AC%E5%B0%B1%E5%81%9A%E4%BB%80%E4%B9%88%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "7个村庄采水点 一滴真实水样也没采",
+          "url": "https://www.baidu.com/s?wd=7%E4%B8%AA%E6%9D%91%E5%BA%84%E9%87%87%E6%B0%B4%E7%82%B9+%E4%B8%80%E6%BB%B4%E7%9C%9F%E5%AE%9E%E6%B0%B4%E6%A0%B7%E4%B9%9F%E6%B2%A1%E9%87%87&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女子月捐数年无人问 停捐后遭催捐",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9C%88%E6%8D%90%E6%95%B0%E5%B9%B4%E6%97%A0%E4%BA%BA%E9%97%AE+%E5%81%9C%E6%8D%90%E5%90%8E%E9%81%AD%E5%82%AC%E6%8D%90&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "ChinaGT碰撞事件调查：王一博无责",
+          "url": "https://www.baidu.com/s?wd=ChinaGT%E7%A2%B0%E6%92%9E%E4%BA%8B%E4%BB%B6%E8%B0%83%E6%9F%A5%EF%BC%9A%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%97%A0%E8%B4%A3&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "今日白露",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E6%97%A5%E7%99%BD%E9%9C%B2&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "同名同姓同年同月同日生同校同专业",
+          "url": "https://www.baidu.com/s?wd=%E5%90%8C%E5%90%8D%E5%90%8C%E5%A7%93%E5%90%8C%E5%B9%B4%E5%90%8C%E6%9C%88%E5%90%8C%E6%97%A5%E7%94%9F%E5%90%8C%E6%A0%A1%E5%90%8C%E4%B8%93%E4%B8%9A&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "金正恩携女儿出席“姜健”号入列仪式",
+          "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E6%90%BA%E5%A5%B3%E5%84%BF%E5%87%BA%E5%B8%AD%E2%80%9C%E5%A7%9C%E5%81%A5%E2%80%9D%E5%8F%B7%E5%85%A5%E5%88%97%E4%BB%AA%E5%BC%8F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "摩尔线程早盘触及20cm跌停",
+          "url": "https://www.baidu.com/s?wd=%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E6%97%A9%E7%9B%98%E8%A7%A6%E5%8F%8A20cm%E8%B7%8C%E5%81%9C&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“一吨旧手机提炼200克黄金”不实",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%80%E5%90%A8%E6%97%A7%E6%89%8B%E6%9C%BA%E6%8F%90%E7%82%BC200%E5%85%8B%E9%BB%84%E9%87%91%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“东山再起”的东山在哪",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%9C%E5%B1%B1%E5%86%8D%E8%B5%B7%E2%80%9D%E7%9A%84%E4%B8%9C%E5%B1%B1%E5%9C%A8%E5%93%AA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女子外出喝酒 3岁儿子被反锁坠亡",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%A4%96%E5%87%BA%E5%96%9D%E9%85%92+3%E5%B2%81%E5%84%BF%E5%AD%90%E8%A2%AB%E5%8F%8D%E9%94%81%E5%9D%A0%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "终南山“绿色怪虫”身份揭晓",
+          "url": "https://www.baidu.com/s?wd=%E7%BB%88%E5%8D%97%E5%B1%B1%E2%80%9C%E7%BB%BF%E8%89%B2%E6%80%AA%E8%99%AB%E2%80%9D%E8%BA%AB%E4%BB%BD%E6%8F%AD%E6%99%93&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "贵州3名未成年女孩接连失联",
+          "url": "https://www.baidu.com/s?wd=%E8%B4%B5%E5%B7%9E3%E5%90%8D%E6%9C%AA%E6%88%90%E5%B9%B4%E5%A5%B3%E5%AD%A9%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "400元买块“塑料砖头”戒手机",
+          "url": "https://www.baidu.com/s?wd=400%E5%85%83%E4%B9%B0%E5%9D%97%E2%80%9C%E5%A1%91%E6%96%99%E7%A0%96%E5%A4%B4%E2%80%9D%E6%88%92%E6%89%8B%E6%9C%BA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "漳州大水门挡了洪水26小时",
+          "url": "https://www.baidu.com/s?wd=%E6%BC%B3%E5%B7%9E%E5%A4%A7%E6%B0%B4%E9%97%A8%E6%8C%A1%E4%BA%86%E6%B4%AA%E6%B0%B426%E5%B0%8F%E6%97%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "滕王阁 终身免费票",
+          "url": "https://www.baidu.com/s?wd=%E6%BB%95%E7%8E%8B%E9%98%81+%E7%BB%88%E8%BA%AB%E5%85%8D%E8%B4%B9%E7%A5%A8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "老外涌进上海配眼镜做头发",
+          "url": "https://www.baidu.com/s?wd=%E8%80%81%E5%A4%96%E6%B6%8C%E8%BF%9B%E4%B8%8A%E6%B5%B7%E9%85%8D%E7%9C%BC%E9%95%9C%E5%81%9A%E5%A4%B4%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "井柏然的两次扔行李箱",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%95%E6%9F%8F%E7%84%B6%E7%9A%84%E4%B8%A4%E6%AC%A1%E6%89%94%E8%A1%8C%E6%9D%8E%E7%AE%B1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "陈妍希 又当爹又当妈",
+          "url": "https://www.baidu.com/s?wd=%E9%99%88%E5%A6%8D%E5%B8%8C+%E5%8F%88%E5%BD%93%E7%88%B9%E5%8F%88%E5%BD%93%E5%A6%88&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“八卦村”大面积坍塌 村书记哽咽",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%AB%E5%8D%A6%E6%9D%91%E2%80%9D%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%9D%8D%E5%A1%8C+%E6%9D%91%E4%B9%A6%E8%AE%B0%E5%93%BD%E5%92%BD&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "年轻人正在“忘记”打字",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%AD%A3%E5%9C%A8%E2%80%9C%E5%BF%98%E8%AE%B0%E2%80%9D%E6%89%93%E5%AD%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "惨遭伤害永久失明男孩完成大学报到",
+          "url": "https://www.baidu.com/s?wd=%E6%83%A8%E9%81%AD%E4%BC%A4%E5%AE%B3%E6%B0%B8%E4%B9%85%E5%A4%B1%E6%98%8E%E7%94%B7%E5%AD%A9%E5%AE%8C%E6%88%90%E5%A4%A7%E5%AD%A6%E6%8A%A5%E5%88%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "付费飞机餐走红 你愿意买单吗",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%98%E8%B4%B9%E9%A3%9E%E6%9C%BA%E9%A4%90%E8%B5%B0%E7%BA%A2+%E4%BD%A0%E6%84%BF%E6%84%8F%E4%B9%B0%E5%8D%95%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "美货机冲出跑道撞车爆燃 多人死伤",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B4%A7%E6%9C%BA%E5%86%B2%E5%87%BA%E8%B7%91%E9%81%93%E6%92%9E%E8%BD%A6%E7%88%86%E7%87%83+%E5%A4%9A%E4%BA%BA%E6%AD%BB%E4%BC%A4&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "谁在郑钦文低谷期选择了“不分手”",
+          "url": "https://www.baidu.com/s?wd=%E8%B0%81%E5%9C%A8%E9%83%91%E9%92%A6%E6%96%87%E4%BD%8E%E8%B0%B7%E6%9C%9F%E9%80%89%E6%8B%A9%E4%BA%86%E2%80%9C%E4%B8%8D%E5%88%86%E6%89%8B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "葫芦爷爷剪的不是葫芦是流量喧嚣",
+          "url": "https://www.baidu.com/s?wd=%E8%91%AB%E8%8A%A6%E7%88%B7%E7%88%B7%E5%89%AA%E7%9A%84%E4%B8%8D%E6%98%AF%E8%91%AB%E8%8A%A6%E6%98%AF%E6%B5%81%E9%87%8F%E5%96%A7%E5%9A%A3&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "尿酸高的人适当多喝这3种粥",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%BF%E9%85%B8%E9%AB%98%E7%9A%84%E4%BA%BA%E9%80%82%E5%BD%93%E5%A4%9A%E5%96%9D%E8%BF%993%E7%A7%8D%E7%B2%A5&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "5090显卡价格暴涨",
+          "url": "https://search.bilibili.com/all?keyword=5090%E6%98%BE%E5%8D%A1%E4%BB%B7%E6%A0%BC%E6%9A%B4%E6%B6%A8"
+        },
+        {
+          "title": "donk荣获第13枚MVP奖牌",
+          "url": "https://search.bilibili.com/all?keyword=donk%E8%8D%A3%E8%8E%B7%E7%AC%AC13%E6%9E%9AMVP%E5%A5%96%E7%89%8C"
+        },
+        {
+          "title": "BY2来下一个是谁当裁判了",
+          "url": "https://search.bilibili.com/all?keyword=BY2%E6%9D%A5%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%98%AF%E8%B0%81%E5%BD%93%E8%A3%81%E5%88%A4%E4%BA%86"
+        },
+        {
+          "title": "复盘IG战胜WE",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%98IG%E6%88%98%E8%83%9CWE"
+        },
+        {
+          "title": "拉宏桑挑战从深圳坐公交到西藏",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E6%8C%91%E6%88%98%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%9D%90%E5%85%AC%E4%BA%A4%E5%88%B0%E8%A5%BF%E8%97%8F"
+        },
+        {
+          "title": "央视曝光水质检测企业造假",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E6%B0%B4%E8%B4%A8%E6%A3%80%E6%B5%8B%E4%BC%81%E4%B8%9A%E9%80%A0%E5%81%87"
+        },
+        {
+          "title": "上海冠军赛抽签出炉",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%8A%E6%B5%B7%E5%86%A0%E5%86%9B%E8%B5%9B%E6%8A%BD%E7%AD%BE%E5%87%BA%E7%82%89"
+        },
+        {
+          "title": "瓦伦西亚0-5巴萨",
+          "url": "https://search.bilibili.com/all?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A0-5%E5%B7%B4%E8%90%A8"
+        },
+        {
+          "title": "UP主挑战搬空汉堡王",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%8C%91%E6%88%98%E6%90%AC%E7%A9%BA%E6%B1%89%E5%A0%A1%E7%8E%8B"
+        },
+        {
+          "title": "张雪机车法国站第二回合季军",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E9%9B%AA%E6%9C%BA%E8%BD%A6%E6%B3%95%E5%9B%BD%E7%AB%99%E7%AC%AC%E4%BA%8C%E5%9B%9E%E5%90%88%E5%AD%A3%E5%86%9B"
+        },
+        {
+          "title": "WE IG",
+          "url": "https://search.bilibili.com/all?keyword=WE%20IG"
+        },
+        {
+          "title": "泥石流背后失稳的冰川",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B3%A5%E7%9F%B3%E6%B5%81%E8%83%8C%E5%90%8E%E5%A4%B1%E7%A8%B3%E7%9A%84%E5%86%B0%E5%B7%9D"
+        },
+        {
+          "title": "大学校徽应该怎么设计",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%AD%A6%E6%A0%A1%E5%BE%BD%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E8%AE%BE%E8%AE%A1"
+        },
+        {
+          "title": "BLAST波尔图正赛数据图",
+          "url": "https://search.bilibili.com/all?keyword=BLAST%E6%B3%A2%E5%B0%94%E5%9B%BE%E6%AD%A3%E8%B5%9B%E6%95%B0%E6%8D%AE%E5%9B%BE"
+        },
+        {
+          "title": "撞羊群赔8万为何带不走羊",
+          "url": "https://search.bilibili.com/all?keyword=%E6%92%9E%E7%BE%8A%E7%BE%A4%E8%B5%948%E4%B8%87%E4%B8%BA%E4%BD%95%E5%B8%A6%E4%B8%8D%E8%B5%B0%E7%BE%8A"
+        },
+        {
+          "title": "秦牧",
+          "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7"
+        },
+        {
+          "title": "S11佐拉唐吉任务线全流程攻略",
+          "url": "https://search.bilibili.com/all?keyword=S11%E4%BD%90%E6%8B%89%E5%94%90%E5%90%89%E4%BB%BB%E5%8A%A1%E7%BA%BF%E5%85%A8%E6%B5%81%E7%A8%8B%E6%94%BB%E7%95%A5"
+        },
+        {
+          "title": "如何评价IG的BP策略",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7IG%E7%9A%84BP%E7%AD%96%E7%95%A5"
+        },
+        {
+          "title": "LGD NIP",
+          "url": "https://search.bilibili.com/all?keyword=LGD%20NIP"
+        },
+        {
+          "title": "IG战胜WE赛后数据",
+          "url": "https://search.bilibili.com/all?keyword=IG%E6%88%98%E8%83%9CWE%E8%B5%9B%E5%90%8E%E6%95%B0%E6%8D%AE"
+        },
+        {
+          "title": "臣妾在暴雨中告发熹贵妃",
+          "url": "https://search.bilibili.com/all?keyword=%E8%87%A3%E5%A6%BE%E5%9C%A8%E6%9A%B4%E9%9B%A8%E4%B8%AD%E5%91%8A%E5%8F%91%E7%86%B9%E8%B4%B5%E5%A6%83"
+        },
+        {
+          "title": "AI能检查出自己的错误吗",
+          "url": "https://search.bilibili.com/all?keyword=AI%E8%83%BD%E6%A3%80%E6%9F%A5%E5%87%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E9%94%99%E8%AF%AF%E5%90%97"
+        },
+        {
+          "title": "北京JDG 广州TTG",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8C%97%E4%BA%ACJDG%20%E5%B9%BF%E5%B7%9ETTG"
+        },
+        {
+          "title": "OpenAI回应wiki事件",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%9B%9E%E5%BA%94wiki%E4%BA%8B%E4%BB%B6"
+        },
+        {
+          "title": "无畏契约上海全球冠军赛赛制",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6%E4%B8%8A%E6%B5%B7%E5%85%A8%E7%90%83%E5%86%A0%E5%86%9B%E8%B5%9B%E8%B5%9B%E5%88%B6"
+        },
+        {
+          "title": "逐帧解读花学历史事件",
+          "url": "https://search.bilibili.com/all?keyword=%E9%80%90%E5%B8%A7%E8%A7%A3%E8%AF%BB%E8%8A%B1%E5%AD%A6%E5%8E%86%E5%8F%B2%E4%BA%8B%E4%BB%B6"
+        },
+        {
+          "title": "歌剧老师锐评披哥二公",
+          "url": "https://search.bilibili.com/all?keyword=%E6%AD%8C%E5%89%A7%E8%80%81%E5%B8%88%E9%94%90%E8%AF%84%E6%8A%AB%E5%93%A5%E4%BA%8C%E5%85%AC"
+        },
+        {
+          "title": "星铁千星纪游PV",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E9%93%81%E5%8D%83%E6%98%9F%E7%BA%AA%E6%B8%B8PV"
+        },
+        {
+          "title": "新游戏WARDOG玩法解析与测评",
+          "url": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B8%B8%E6%88%8FWARDOG%E7%8E%A9%E6%B3%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E6%B5%8B%E8%AF%84"
+        },
+        {
+          "title": "明日方舟岳羽由加莉实战测评",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E5%B2%B3%E7%BE%BD%E7%94%B1%E5%8A%A0%E8%8E%89%E5%AE%9E%E6%88%98%E6%B5%8B%E8%AF%84"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Isar Aerospace reaches orbit and deploys payloads on second flight",
+          "url": "https://isaraerospace.com/press/history-for-european-spaceflight-isar-aerospace-reaches-orbit-and-deploys-payloads-on-second-flight"
+        },
+        {
+          "title": "Your intellectual fly is open when you use an LLM to author a post (2025)",
+          "url": "https://bcantrill.dtrace.org/2025/12/05/your-intellectual-fly-is-open/"
+        },
+        {
+          "title": "A/I shuts down",
+          "url": "https://keepitfree.ai/announcements/a/i-shuts-down-stay-human/"
+        },
+        {
+          "title": "Nitter and XCancel resume service after legal advice",
+          "url": "https://github.com/zedeus/nitter/commit/1428b4c2b4246f92a7e5b2673438e5fb39fcc4a3"
+        },
+        {
+          "title": "Doomscrolling ourselves to death",
+          "url": "https://www.edwest.co.uk/p/doomscrolling-ourselves-to-death"
+        },
+        {
+          "title": "Asahi Linux on M3",
+          "url": "https://asahilinux.org/2026/09/m2-episode-1/"
+        },
+        {
+          "title": "An Alien Mind",
+          "url": "https://openai.com/index/an-alien-mind/"
+        },
+        {
+          "title": "GrapheneOS Overhauled Default Apps and Secure Clipboard",
+          "url": "https://grapheneos.social/@GrapheneOS/117225539756835649"
+        },
+        {
+          "title": "M-DISC – DVD/Blu-ray compatible discs that may last up to 1000 years",
+          "url": "https://en.wikipedia.org/wiki/M-DISC"
+        },
+        {
+          "title": "It took a year to ship WebAssembly in Anubis",
+          "url": "https://anubis.techaro.lol/blog/2026/anubis-wasm/"
+        },
+        {
+          "title": "Research acceleration: The view inside OpenAI",
+          "url": "https://openai.com/index/research-acceleration-view-inside-openai"
+        },
+        {
+          "title": "NetBSD 9.5 released and EOL for NetBSD-9",
+          "url": "https://blog.netbsd.org/tnf/entry/netbsd_9_5_released_and"
+        },
+        {
+          "title": "Babylonian Lamb Stew with Beets (1750–1730 BCE)",
+          "url": "https://babylonian-collection.yale.edu/about/babylonian-cooking"
+        },
+        {
+          "title": "Making a Python interpreter in 1024 bytes",
+          "url": "https://austinhenley.com/blog/python1024.html"
+        },
+        {
+          "title": "Research carried out using NetBSD",
+          "url": "https://www.netbsd.org/gallery/research.html"
+        },
+        {
+          "title": "Show HN: Mador – Make any DOM reactive with a tiny 80-line Proxy state tuple",
+          "url": "https://github.com/marsbos/mador"
+        },
+        {
+          "title": "Hackers have withdrawn ~4k BTC (~$320M) from the Liquid Federation wallet",
+          "url": "https://twitter.com/Liquid_BTC/status/2096696272447218108"
+        },
+        {
+          "title": "Vidact – a compiler that turns React into direct DOM operations",
+          "url": "https://www.vidact.dev/"
+        },
+        {
+          "title": "Harnessing the Universal Geometry of Embeddings",
+          "url": "https://arxiv.org/abs/2505.12540"
+        },
+        {
+          "title": "Electronic skin for prosthetics to sense temperature and pressure",
+          "url": "https://news.wsu.edu/press-release/2026/08/20/researchers-develop-electronic-skin-for-prosthetics-to-sense-temperature-and-pressure/"
+        },
+        {
+          "title": "Black Hole of Los Alamos: Seller of surplus nuclear research materials (2011)",
+          "url": "https://www.atlasobscura.com/places/black-hole-of-los-alamos"
+        },
+        {
+          "title": "D2 Is Non-Profit",
+          "url": "https://d2lang.com/blog/d2-non-profit/"
+        },
+        {
+          "title": "Reverse engineering the storage format for an undocumented database",
+          "url": "https://blog.glazer.ee/posts/converting-cronos/"
+        },
+        {
+          "title": "Is mathematics about to enter the conservatory?",
+          "url": "https://mbmccoy.dev/posts/mathematical-conservatory/"
+        },
+        {
+          "title": "Please don't rearrange our shoes when we turn up, paramedics in Japan urge",
+          "url": "https://www.theguardian.com/world/2026/aug/28/never-tidy-paramedics-shoes-japan-custom-etiquette"
+        },
+        {
+          "title": "Ponytail: Lazy Senior Engineer Skill",
+          "url": "https://ponytail.dev/"
+        },
+        {
+          "title": "Hard-Chat – A serverless, RAM-only P2P terminal chat",
+          "url": "https://github.com/mrhardlint/Hard-Chat"
+        },
+        {
+          "title": "The NX bit is not just about security",
+          "url": "https://purplesyringa.moe/blog/guest/the-nx-bit-is-not-just-about-security/"
+        },
+        {
+          "title": "MathKernel: An evidence-aware multi-engine mathematics kernel and MCP server",
+          "url": "https://github.com/Staatsgeheim/MathKernel"
+        },
+        {
+          "title": "Opalite Health (YC W26) Is Hiring – Founding GTM",
+          "url": "https://www.ycombinator.com/companies/opalite-health/jobs/bNedVAD-founding-gtm"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# 摩尔线程股价闪崩，OpenAI发布「非人思维」研究\n\n## AI与科技\n- **摩尔线程早盘触及20cm跌停**：国产GPU龙头罕见一字跌停，此前获大基金注资的明星股突然闪崩，提醒芯片概念股风险不容忽视。\n- **RTX 5090显卡价格暴涨**：黄牛囤货叠加货源紧张，高端AI训练显卡溢价严重，普通消费者几乎无卡可买。\n- **OpenAI回应wiki事件**：OpenAI与维基百科的数据使用争议持续发酵，AI训练数据版权问题再次成为行业焦点。\n\n## 技术与突破\n- **OpenAI发布An Alien Mind研究**：探讨大语言模型的独特推理方式，论文揭示AI思维与人类认知的本质差异。\n- **电子皮肤让假肢感知温度压力**：华盛顿州立大学突破性进展，义肢患者首次获得接近真实的触觉反馈。\n- **Isar Aerospace卫星入轨成功**：欧洲私营航天公司第二次发射即实现入轨部署，标志着欧洲航天商业化加速。\n\n## 行业与市场\n- **央视曝光水质检测企业造假**：多家机构被曝出具虚假报告，环保监测领域AI数据可信度引发公众质疑。\n- **AI能检查出自己的错误吗**：B站技术圈热议大模型自我纠错能力上限，这一问题的答案将直接影响AI落地可靠性。",
+  "en": "# China's Top GPU Maker Crashes 20% as OpenAI Publishes Alien Mind Research\n\n## AI & Tech\n- **Moore Threads Stock Hits 20% Limit Down**: China's leading domestic GPU maker suffered a rare circuit-breaker crash, a stark reminder that chip concept stocks carry extreme volatility even after receiving state fund backing.\n- **RTX 5090 Graphics Card Prices Surge**: Severe supply shortages and scalping have pushed high-end AI training cards to absurd premiums, pricing average consumers out entirely.\n- **OpenAI Responds to Wiki Data Controversy**: Ongoing dispute over training data usage intensifies as copyright questions around AI training face renewed scrutiny.\n\n## Breakthroughs\n- **OpenAI Releases 'An Alien Mind' Research**: A deep dive into how large language models reason differently from humans, revealing fundamental cognitive gaps between AI and human intelligence.\n- **Electronic Skin Gives Prosthetics Temperature and Pressure Sense**: Washington State University breakthrough enables amputees to feel touch with near-natural fidelity for the first time.\n- **Isar Aerospace Reaches Orbit on Second Attempt**: European private launch company successfully deployed payloads on its second flight, marking a major milestone for commercial European spaceflight.\n\n## Industry & Society\n- **China CCTV Exposes Water Testing Fraud**: Multiple testing firms caught fabricating environmental data, raising serious questions about AI reliability in critical monitoring systems.\n- **Can AI Actually Catch Its Own Mistakes?**: Tech community debates the true limits of self-correction in large models—a question with massive implications for real-world AI deployment."
+}

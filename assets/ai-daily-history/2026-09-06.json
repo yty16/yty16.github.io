@@ -1,0 +1,384 @@
+{
+  "date": "2026-09-06",
+  "updatedAt": "2026-09-06T10:15:03+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "看跨越时空的文明对话",
+          "url": "https://www.baidu.com/s?wd=%E7%9C%8B%E8%B7%A8%E8%B6%8A%E6%97%B6%E7%A9%BA%E7%9A%84%E6%96%87%E6%98%8E%E5%AF%B9%E8%AF%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "6500万从海外“抢”回《永乐大典》孤本",
+          "url": "https://www.baidu.com/s?wd=6500%E4%B8%87%E4%BB%8E%E6%B5%B7%E5%A4%96%E2%80%9C%E6%8A%A2%E2%80%9D%E5%9B%9E%E3%80%8A%E6%B0%B8%E4%B9%90%E5%A4%A7%E5%85%B8%E3%80%8B%E5%AD%A4%E6%9C%AC&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“葫芦娃爷爷”连夜剪下阳台7个葫芦",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%91%AB%E8%8A%A6%E5%A8%83%E7%88%B7%E7%88%B7%E2%80%9D%E8%BF%9E%E5%A4%9C%E5%89%AA%E4%B8%8B%E9%98%B3%E5%8F%B07%E4%B8%AA%E8%91%AB%E8%8A%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“一带一路”上的新路有多重要",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%80%E5%B8%A6%E4%B8%80%E8%B7%AF%E2%80%9D%E4%B8%8A%E7%9A%84%E6%96%B0%E8%B7%AF%E6%9C%89%E5%A4%9A%E9%87%8D%E8%A6%81&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文美网惊天逆转",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E7%BE%8E%E7%BD%91%E6%83%8A%E5%A4%A9%E9%80%86%E8%BD%AC&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "反垄断拿省卫健委“开刀”",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%8D%E5%9E%84%E6%96%AD%E6%8B%BF%E7%9C%81%E5%8D%AB%E5%81%A5%E5%A7%94%E2%80%9C%E5%BC%80%E5%88%80%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "江西遂川泥石流已致2人遇难10人失联",
+          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%A5%BF%E9%81%82%E5%B7%9D%E6%B3%A5%E7%9F%B3%E6%B5%81%E5%B7%B2%E8%87%B42%E4%BA%BA%E9%81%87%E9%9A%BE10%E4%BA%BA%E5%A4%B1%E8%81%94&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中小学一定要买校服吗？教育部回应",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E4%B8%80%E5%AE%9A%E8%A6%81%E4%B9%B0%E6%A0%A1%E6%9C%8D%E5%90%97%EF%BC%9F%E6%95%99%E8%82%B2%E9%83%A8%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "美网官号称郑钦文是奇迹本迹",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%BD%91%E5%AE%98%E5%8F%B7%E7%A7%B0%E9%83%91%E9%92%A6%E6%96%87%E6%98%AF%E5%A5%87%E8%BF%B9%E6%9C%AC%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "18岁严子怡力压日本奥运冠军夺冠",
+          "url": "https://www.baidu.com/s?wd=18%E5%B2%81%E4%B8%A5%E5%AD%90%E6%80%A1%E5%8A%9B%E5%8E%8B%E6%97%A5%E6%9C%AC%E5%A5%A5%E8%BF%90%E5%86%A0%E5%86%9B%E5%A4%BA%E5%86%A0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "辽宁处长被枪击案唯一目击证人发声",
+          "url": "https://www.baidu.com/s?wd=%E8%BE%BD%E5%AE%81%E5%A4%84%E9%95%BF%E8%A2%AB%E6%9E%AA%E5%87%BB%E6%A1%88%E5%94%AF%E4%B8%80%E7%9B%AE%E5%87%BB%E8%AF%81%E4%BA%BA%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "网传“青铜峡大坝开始泄洪”系谣言",
+          "url": "https://www.baidu.com/s?wd=%E7%BD%91%E4%BC%A0%E2%80%9C%E9%9D%92%E9%93%9C%E5%B3%A1%E5%A4%A7%E5%9D%9D%E5%BC%80%E5%A7%8B%E6%B3%84%E6%B4%AA%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "保洁上门打扫每次偷2万到3万现金",
+          "url": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%B4%81%E4%B8%8A%E9%97%A8%E6%89%93%E6%89%AB%E6%AF%8F%E6%AC%A1%E5%81%B72%E4%B8%87%E5%88%B03%E4%B8%87%E7%8E%B0%E9%87%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "阿里巴巴前高管在美失踪后确认身亡",
+          "url": "https://www.baidu.com/s?wd=%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E5%89%8D%E9%AB%98%E7%AE%A1%E5%9C%A8%E7%BE%8E%E5%A4%B1%E8%B8%AA%E5%90%8E%E7%A1%AE%E8%AE%A4%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "智能手表还能不能放心戴",
+          "url": "https://www.baidu.com/s?wd=%E6%99%BA%E8%83%BD%E6%89%8B%E8%A1%A8%E8%BF%98%E8%83%BD%E4%B8%8D%E8%83%BD%E6%94%BE%E5%BF%83%E6%88%B4&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "贵州一医生被刺伤 患者锦旗内藏刀",
+          "url": "https://www.baidu.com/s?wd=%E8%B4%B5%E5%B7%9E%E4%B8%80%E5%8C%BB%E7%94%9F%E8%A2%AB%E5%88%BA%E4%BC%A4+%E6%82%A3%E8%80%85%E9%94%A6%E6%97%97%E5%86%85%E8%97%8F%E5%88%80&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "ETC该不该取消？人民日报最新发声",
+          "url": "https://www.baidu.com/s?wd=ETC%E8%AF%A5%E4%B8%8D%E8%AF%A5%E5%8F%96%E6%B6%88%EF%BC%9F%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "花15元买了2斤蛤蜊吃出3颗珍珠",
+          "url": "https://www.baidu.com/s?wd=%E8%8A%B115%E5%85%83%E4%B9%B0%E4%BA%862%E6%96%A4%E8%9B%A4%E8%9C%8A%E5%90%83%E5%87%BA3%E9%A2%97%E7%8F%8D%E7%8F%A0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "医生被患者刺伤 警方通报",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E7%94%9F%E8%A2%AB%E6%82%A3%E8%80%85%E5%88%BA%E4%BC%A4+%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "张学友大女儿近照曝光",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%AD%A6%E5%8F%8B%E5%A4%A7%E5%A5%B3%E5%84%BF%E8%BF%91%E7%85%A7%E6%9B%9D%E5%85%89&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "樊振东再次一单两分",
+          "url": "https://www.baidu.com/s?wd=%E6%A8%8A%E6%8C%AF%E4%B8%9C%E5%86%8D%E6%AC%A1%E4%B8%80%E5%8D%95%E4%B8%A4%E5%88%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "《披荆斩棘》三公分组",
+          "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%8A%AB%E8%8D%86%E6%96%A9%E6%A3%98%E3%80%8B%E4%B8%89%E5%85%AC%E5%88%86%E7%BB%84&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文电影级镜头",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E7%94%B5%E5%BD%B1%E7%BA%A7%E9%95%9C%E5%A4%B4&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "央视曝光幽灵外卖",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文下轮迎战斯瓦泰克",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E4%B8%8B%E8%BD%AE%E8%BF%8E%E6%88%98%E6%96%AF%E7%93%A6%E6%B3%B0%E5%85%8B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文实时排名升至世界第80",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E5%AE%9E%E6%97%B6%E6%8E%92%E5%90%8D%E5%8D%87%E8%87%B3%E4%B8%96%E7%95%8C%E7%AC%AC80&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "全球黄金大搬家",
+          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E9%BB%84%E9%87%91%E5%A4%A7%E6%90%AC%E5%AE%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "小学靠吼初中靠忍高中靠哄大学靠钱",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%AD%A6%E9%9D%A0%E5%90%BC%E5%88%9D%E4%B8%AD%E9%9D%A0%E5%BF%8D%E9%AB%98%E4%B8%AD%E9%9D%A0%E5%93%84%E5%A4%A7%E5%AD%A6%E9%9D%A0%E9%92%B1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "5天10万元！外国高管涌入中国工厂游",
+          "url": "https://www.baidu.com/s?wd=5%E5%A4%A910%E4%B8%87%E5%85%83%EF%BC%81%E5%A4%96%E5%9B%BD%E9%AB%98%E7%AE%A1%E6%B6%8C%E5%85%A5%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%8E%82%E6%B8%B8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "葫芦娃爷爷家门口“蛇精”真来了",
+          "url": "https://www.baidu.com/s?wd=%E8%91%AB%E8%8A%A6%E5%A8%83%E7%88%B7%E7%88%B7%E5%AE%B6%E9%97%A8%E5%8F%A3%E2%80%9C%E8%9B%87%E7%B2%BE%E2%80%9D%E7%9C%9F%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "Spirit和MOUZ会师决赛",
+          "url": "https://search.bilibili.com/all?keyword=Spirit%E5%92%8CMOUZ%E4%BC%9A%E5%B8%88%E5%86%B3%E8%B5%9B"
+        },
+        {
+          "title": "郑钦文生涯第一次完成0-5逆转",
+          "url": "https://search.bilibili.com/all?keyword=%E9%83%91%E9%92%A6%E6%96%87%E7%94%9F%E6%B6%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%AE%8C%E6%88%900-5%E9%80%86%E8%BD%AC"
+        },
+        {
+          "title": "吉达联合2-1利雅得胜利",
+          "url": "https://search.bilibili.com/all?keyword=%E5%90%89%E8%BE%BE%E8%81%94%E5%90%882-1%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9"
+        },
+        {
+          "title": "王聪争夺UFC女子蝇量级冠军",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%81%AA%E4%BA%89%E5%A4%BAUFC%E5%A5%B3%E5%AD%90%E8%9D%87%E9%87%8F%E7%BA%A7%E5%86%A0%E5%86%9B"
+        },
+        {
+          "title": "曼城1-0考文垂",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E5%9F%8E1-0%E8%80%83%E6%96%87%E5%9E%82"
+        },
+        {
+          "title": "人形机器人作战能力如何",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BD%9C%E6%88%98%E8%83%BD%E5%8A%9B%E5%A6%82%E4%BD%95"
+        },
+        {
+          "title": "郑钦文逆转晋级美网16强",
+          "url": "https://search.bilibili.com/all?keyword=%E9%83%91%E9%92%A6%E6%96%87%E9%80%86%E8%BD%AC%E6%99%8B%E7%BA%A7%E7%BE%8E%E7%BD%9116%E5%BC%BA"
+        },
+        {
+          "title": "GEN战胜HLE数据雷达图",
+          "url": "https://search.bilibili.com/all?keyword=GEN%E6%88%98%E8%83%9CHLE%E6%95%B0%E6%8D%AE%E9%9B%B7%E8%BE%BE%E5%9B%BE"
+        },
+        {
+          "title": "财神窦占龙",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B4%A2%E7%A5%9E%E7%AA%A6%E5%8D%A0%E9%BE%99"
+        },
+        {
+          "title": "解析凡人修仙传190集",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A7%A3%E6%9E%90%E5%87%A1%E4%BA%BA%E4%BF%AE%E4%BB%99%E4%BC%A0190%E9%9B%86"
+        },
+        {
+          "title": "TES IG",
+          "url": "https://search.bilibili.com/all?keyword=TES%20IG"
+        },
+        {
+          "title": "大学校徽应该怎么设计",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%AD%A6%E6%A0%A1%E5%BE%BD%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E8%AE%BE%E8%AE%A1"
+        },
+        {
+          "title": "加斯利夺得意大利站杆位",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8A%A0%E6%96%AF%E5%88%A9%E5%A4%BA%E5%BE%97%E6%84%8F%E5%A4%A7%E5%88%A9%E7%AB%99%E6%9D%86%E4%BD%8D"
+        },
+        {
+          "title": "00后老师当班主任belike",
+          "url": "https://search.bilibili.com/all?keyword=00%E5%90%8E%E8%80%81%E5%B8%88%E5%BD%93%E7%8F%AD%E4%B8%BB%E4%BB%BBbelike"
+        },
+        {
+          "title": "万字拆解DC电影超级少女",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%87%E5%AD%97%E6%8B%86%E8%A7%A3DC%E7%94%B5%E5%BD%B1%E8%B6%85%E7%BA%A7%E5%B0%91%E5%A5%B3"
+        },
+        {
+          "title": "经典动画里的离谱BUG",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%8F%E5%85%B8%E5%8A%A8%E7%94%BB%E9%87%8C%E7%9A%84%E7%A6%BB%E8%B0%B1BUG"
+        },
+        {
+          "title": "王骁拆解韩国医美产业",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E9%AA%81%E6%8B%86%E8%A7%A3%E9%9F%A9%E5%9B%BD%E5%8C%BB%E7%BE%8E%E4%BA%A7%E4%B8%9A"
+        },
+        {
+          "title": "在学校偷渡外卖啥体验",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9C%A8%E5%AD%A6%E6%A0%A1%E5%81%B7%E6%B8%A1%E5%A4%96%E5%8D%96%E5%95%A5%E4%BD%93%E9%AA%8C"
+        },
+        {
+          "title": "民警冒险传回吉隆泥石流当日画面",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B0%91%E8%AD%A6%E5%86%92%E9%99%A9%E4%BC%A0%E5%9B%9E%E5%90%89%E9%9A%86%E6%B3%A5%E7%9F%B3%E6%B5%81%E5%BD%93%E6%97%A5%E7%94%BB%E9%9D%A2"
+        },
+        {
+          "title": "蓝战非勇闯拉斯维加斯",
+          "url": "https://search.bilibili.com/all?keyword=%E8%93%9D%E6%88%98%E9%9D%9E%E5%8B%87%E9%97%AF%E6%8B%89%E6%96%AF%E7%BB%B4%E5%8A%A0%E6%96%AF"
+        },
+        {
+          "title": "读博两年论文中了顶会",
+          "url": "https://search.bilibili.com/all?keyword=%E8%AF%BB%E5%8D%9A%E4%B8%A4%E5%B9%B4%E8%AE%BA%E6%96%87%E4%B8%AD%E4%BA%86%E9%A1%B6%E4%BC%9A"
+        },
+        {
+          "title": "TES IG忍界大战",
+          "url": "https://search.bilibili.com/all?keyword=TES%20IG%E5%BF%8D%E7%95%8C%E5%A4%A7%E6%88%98"
+        },
+        {
+          "title": "原神为何能成为世界级IP",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E4%B8%BA%E4%BD%95%E8%83%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BA%A7IP"
+        },
+        {
+          "title": "卤味鸭脖批量关店的背后",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%A4%E5%91%B3%E9%B8%AD%E8%84%96%E6%89%B9%E9%87%8F%E5%85%B3%E5%BA%97%E7%9A%84%E8%83%8C%E5%90%8E"
+        },
+        {
+          "title": "张雪机车德比斯第一回合季军",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E9%9B%AA%E6%9C%BA%E8%BD%A6%E5%BE%B7%E6%AF%94%E6%96%AF%E7%AC%AC%E4%B8%80%E5%9B%9E%E5%90%88%E5%AD%A3%E5%86%9B"
+        },
+        {
+          "title": "怎么看IG战胜TES",
+          "url": "https://search.bilibili.com/all?keyword=%E6%80%8E%E4%B9%88%E7%9C%8BIG%E6%88%98%E8%83%9CTES"
+        },
+        {
+          "title": "UP主手搓iPhone折叠屏",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%89%8B%E6%90%93iPhone%E6%8A%98%E5%8F%A0%E5%B1%8F"
+        },
+        {
+          "title": "逐帧解读花学历史事件",
+          "url": "https://search.bilibili.com/all?keyword=%E9%80%90%E5%B8%A7%E8%A7%A3%E8%AF%BB%E8%8A%B1%E5%AD%A6%E5%8E%86%E5%8F%B2%E4%BA%8B%E4%BB%B6"
+        },
+        {
+          "title": "明日方舟结城理实战测评",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E7%BB%93%E5%9F%8E%E7%90%86%E5%AE%9E%E6%88%98%E6%B5%8B%E8%AF%84"
+        },
+        {
+          "title": "凡人",
+          "url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Discovery of a new OpenAI agent message board",
+          "url": "https://collusion.wiki/"
+        },
+        {
+          "title": "Actively exploited sandbox RCE in all Chromium versions",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046"
+        },
+        {
+          "title": "Nitter has more working instances than before the takedowns",
+          "url": "https://codeberg.org/mv12star/shitter/wiki/Instances"
+        },
+        {
+          "title": "Statichost.eu – European static site hosting",
+          "url": "https://www.statichost.eu/"
+        },
+        {
+          "title": "Can AI design circuit boards yet?",
+          "url": "https://eebench.org/blog/can-ai-design-circuit-boards-yet/"
+        },
+        {
+          "title": "Private German rocket makes history, reaches orbit from European soil",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/isar-aerospace-second-launch-norway-andoya-spaceport-spectrum-rocket"
+        },
+        {
+          "title": "The \"$60 Gaming PC\" – AMD BC-250 (2025)",
+          "url": "https://devquasar.com/hardware/the-60-gaming-pc-amd-bc-250/"
+        },
+        {
+          "title": "LLMs as a Cognitive Virus",
+          "url": "https://arxiv.org/abs/2609.03344"
+        },
+        {
+          "title": "Learn Programming with OCaml",
+          "url": "https://usr.lmf.cnrs.fr/lpo/"
+        },
+        {
+          "title": ".gitignore Everything by Default",
+          "url": "https://packagemain.tech/p/gitignore-everything-by-default"
+        },
+        {
+          "title": "Visualizing Rust's Vtables: How dyn Trait Works In Memory",
+          "url": "https://sofiabelen.github.io/projects/visualizing-rusts-vtables-how-dyn-trait-works-in-memory/"
+        },
+        {
+          "title": "Cloud in a Bottle: making self-hosting accessible to everyone",
+          "url": "https://cloudinabottle.org/blog/launch-post"
+        },
+        {
+          "title": "The revolt of the reader",
+          "url": "https://bcantrill.dtrace.org/2026/09/05/the-revolt-of-the-reader/"
+        },
+        {
+          "title": "Terpstra Keyboard",
+          "url": "http://terpstrakeyboard.com/"
+        },
+        {
+          "title": "South African diamond mines are closing due to weak sales and lab-grown stones",
+          "url": "https://www.wsj.com/business/diamond-mines-are-closing-and-south-africans-have-few-alternatives-fa3b8cbf"
+        },
+        {
+          "title": "Isar Aerospace launch into orbit [video]",
+          "url": "https://www.youtube.com/watch?v=Ss1DUqLjecc"
+        },
+        {
+          "title": "A bizarre Commodore 64 peripheral, a mime, and some pretty bad ads",
+          "url": "https://buttondown.com/suchbadtechads/archive/spartan-and-the-mime/"
+        },
+        {
+          "title": "Delidded Intel I9-14900KS CT Scan",
+          "url": "https://www.lttlabs.com/articles/2026/09/02/delidded-intel-i9-14900ks"
+        },
+        {
+          "title": "Balrogg: Demonically compacting (up to 15%) lossless Vorbis/Opus recompressor",
+          "url": "https://github.com/iczelia/balrogg"
+        },
+        {
+          "title": "Finite time blowup for an averaged three-dimensional Navier-Stokes equation (2014)",
+          "url": "https://terrytao.wordpress.com/2014/02/04/finite-time-blowup-for-an-averaged-three-dimensional-navier-stokes-equation/"
+        },
+        {
+          "title": "Chrome again exempts Google from user site data settings",
+          "url": "https://lapcatsoftware.com/articles/2026/9/1.html"
+        },
+        {
+          "title": "Steffen's Polyhedron",
+          "url": "https://www.gregegan.net/SCIENCE/Steffen/Steffen.html"
+        },
+        {
+          "title": "Stopping the Unstoppable: When an unstoppable force meets a dashpot snubber",
+          "url": "https://practical.engineering/blog/2026/9/1/stopping-the-unstoppable"
+        },
+        {
+          "title": "Show HN: Fly By – retro biplane flying game",
+          "url": "https://michaelteter.com/flyby.html"
+        },
+        {
+          "title": "How Swiss tables work in Go built-in map",
+          "url": "https://victoriametrics.com/blog/go-swiss-table-map/index.html"
+        },
+        {
+          "title": "Singapore subway (mrt) information display types",
+          "url": "https://www.sgtrains.com/technology-infosys.html"
+        },
+        {
+          "title": "OKF Agent Memory – Git-native persistent memory for AI coding agents",
+          "url": "https://github.com/okf-memory/okf-agent-memory"
+        },
+        {
+          "title": "Topologist's Map of the World",
+          "url": "https://www.futilitycloset.com/2026/09/01/small-world-20/"
+        },
+        {
+          "title": "ISAR Aerospace 5 Sept Mission Onward and Upward",
+          "url": "https://isaraerospace.com/mission-updates-overview"
+        },
+        {
+          "title": "CHC5: Open Camera System – Image Sensor Specification Comparison",
+          "url": "https://www.circuitvalley.com/2026/08/chc5-open-camera-sensor-comparison-specification.html"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# 郑钦文美网逆转晋级16强，德国私人火箭首入轨道\n## 体育与社会\n- **郑钦文逆转晋级美网16强**：0-5落后翻盘，下轮迎战斯瓦泰克看点拉满。\n- **江西遂川泥石流致2死10失联**：突发自然灾害救援正在进行，失联人员安危牵动人心。\n- **央视曝光幽灵外卖**：无实体店却能上线外卖平台，食品安全监管漏洞亟待填补。\n## 科技与行业\n- **阿里巴巴前高管在美确认身亡**：失踪多日后确认死讯，引发科技圈广泛关注。\n- **AI能否设计电路板探讨**：大模型在硬件工程领域的实际应用能力仍面临巨大挑战。\n- **Chrome再次豁免谷歌数据设置**：浏览器巨头被指在隐私规则上偏袒自家产品，引发争议。\n## 国际视野\n- **德国私人火箭首次进入轨道**：Isar Aerospace从欧洲本土发射成功，打破欧洲航天僵局。\n- **南非钻石矿因人造钻石关闭**：实验室培育钻石冲击传统矿业，南非经济面临新挑战。",
+  "en": "# Zheng Qinwen advances at US Open, German private rocket reaches orbit.\n## Sports & Society\n- **Zheng Qinwen US Open 4th Round**: Stunning 0-5 comeback keeps Chinese tennis hopes alive.\n- **Jiangxi Suichuan Mudslide**: Rescue underway after disaster leaves 2 dead and 10 missing.\n- **CCTV Exposes Ghost Takeout**: Fake restaurants on delivery apps highlight food safety loopholes.\n## Tech & Industry\n- **Alibaba Exec Confirmed Dead**: Missing former executive found dead in US, sparking tech concern.\n- **AI Circuit Board Design**: New study explores whether LLMs can handle complex hardware tasks.\n- **Chrome Exempts Google Data Rules**: Browser giant faces criticism for bypassing its own privacy settings.\n## Global Vision\n- **German Private Rocket Reaches Orbit**: Isar Aerospace makes history with successful European launch.\n- **South African Diamond Mines Close**: Lab-grown stones crush traditional mining sales, threatening economy."
+}

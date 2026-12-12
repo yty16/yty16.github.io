@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<script>
+(function(){
+var _0x4a=[function(){return[atob('eXR5MTYuZ2l0aHViLmlv'),atob('eXR5MTYucGFnZXMuZGV2')]},function(){return location.hostname}];
+var _0x4b=_0x4a[0]();var _0x4c=_0x4a[1]();var _0x4d=false;for(var i=0;i<_0x4b.length;i++){if(_0x4c===_0x4b[i]){_0x4d=true;break;}}
+if(!_0x4d){
+window.addEventListener('DOMContentLoaded',function(){
+document.body.innerHTML='<div style="position:fixed;top:0;left:0;width:100%;height:100%;background:#f5f5f5;display:flex;align-items:center;justify-content:center;z-index:99999;font-family:sans-serif;color:#666"><div style="text-align:center"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><h2 style="margin:20px 0 10px;font-weight:500">页面加载异常</h2><p style="font-size:14px;color:#999">请访问正常渠道获取资源</p></div></div>';
+});}
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>容器搜索模拟 - 元拓域 Toolbox</title>
+<style>
+:root{--bg:#f0f2f5;--card:rgba(255,255,255,0.9);--text:#1a1a2e;--muted:#6b7280;--accent:#6366f1;--accent-hover:#4f46e5;--border:rgba(0,0,0,0.08);--shadow:0 4px 16px rgba(0,0,0,0.08);--r1:#9ca3af;--r2:#22c55e;--r3:#3b82f6;--r4:#a855f7;--r5:#f59e0b;--r6:#ef4444}
+[data-theme="dark"]{--bg:#0f0f1a;--card:rgba(30,30,50,0.9);--text:#e2e8f0;--muted:#9ca3af;--accent:#818cf8;--accent-hover:#6366f1;--border:rgba(255,255,255,0.08);--shadow:0 4px 16px rgba(0,0,0,0.3);--r1:#6b7280;--r2:#4ade80;--r3:#60a5fa;--r4:#c084fc;--r5:#fbbf24;--r6:#f87171}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;transition:background .3s,color .3s}
+.back-btn{position:fixed;top:18px;left:18px;z-index:100;display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:var(--card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:10px;color:var(--text);text-decoration:none;font-size:14px;font-weight:500;box-shadow:var(--shadow);transition:all .2s}
+.back-btn:hover{background:var(--accent);color:#fff}
+.header{text-align:center;padding:56px 16px 22px}
+.header h1{font-size:26px;font-weight:700;letter-spacing:-.5px}
+.header p{font-size:14px;color:var(--muted);margin-top:8px}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;max-width:720px;margin:0 auto 24px;padding:0 16px}
+.stat{flex:1;min-width:110px;max-width:160px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px;text-align:center;box-shadow:var(--shadow)}
+.stat .n{font-size:22px;font-weight:700;color:var(--accent)}
+.stat .l{font-size:12px;color:var(--muted);margin-top:4px}
+.container-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;max-width:1200px;margin:0 auto;padding:0 16px 60px}
+.ct-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;display:flex;flex-direction:column}
+.ct-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.ct-header{padding:12px 14px;border-bottom:1px solid var(--border);font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+.ct-body{padding:14px;flex:1;display:flex;flex-direction:column;align-items:center;gap:10px}
+.ct-img{width:64px;height:64px;object-fit:contain;background:rgba(0,0,0,0.04);border-radius:8px}
+.ct-footer{padding:10px 14px;border-top:1px solid var(--border);display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.btn{padding:7px 12px;border:none;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;transition:all .15s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-sm{background:var(--bg);color:var(--text);border:1px solid var(--border)}
+.btn-sm:hover{border-color:var(--accent);color:var(--accent)}
+
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(4px);z-index:200;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-overlay.show{display:flex}
+.modal{background:#1e2328;border:1px solid rgba(255,255,255,.1);border-radius:12px;width:100%;max-width:900px;max-height:92vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.result-modal{max-width:980px}
+.modal-header{padding:14px 16px;background:linear-gradient(90deg,rgba(120,25,30,.85),rgba(120,25,30,.35));display:flex;align-items:center;justify-content:space-between;gap:10px}
+.modal-header h3{color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px;margin:0}
+.modal-header .close{color:rgba(255,255,255,.7);background:none;border:none;font-size:22px;cursor:pointer}
+.modal-header .close:hover{color:#fff}
+.modal-body{padding:16px;overflow:auto;background:radial-gradient(900px 500px at 30% 15%,rgba(60,90,80,.2),transparent),linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.6))}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;justify-content:center}
+.mini-ct{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.mini-ct-header{padding:10px 12px;background:rgba(0,0,0,.25);border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:#fff}
+.mini-ct-header .total{color:#ffd700;font-weight:700;display:flex;align-items:center;gap:4px}
+.mini-ct-header .total::before{content:"";display:inline-block;width:12px;height:12px;background:url(./deltaforce-loot-assets/items/swat_gold_icon.webp) center/contain no-repeat}
+.mini-ct-body{padding:10px;display:flex;justify-content:center}
+.grid-frame{position:relative;display:grid;gap:2px;background:rgba(255,255,255,.06);padding:4px;border-radius:6px}
+.grid-cell{width:38px;height:38px;background:rgba(255,255,255,.04);border-radius:3px}
+.item-layer{position:absolute;inset:4px;display:grid;gap:2px;pointer-events:none}
+.item-node{position:relative;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:popIn .25s ease}
+@keyframes popIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.item-node .thumb-bg{position:absolute;inset:0;opacity:.25}
+.item-node .thumb{position:absolute;inset:3px;background-repeat:no-repeat;background-position:center;background-size:contain;z-index:1}
+.item-node .label{position:absolute;bottom:1px;left:2px;right:2px;font-size:9px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:3;text-align:center}
+.item-node .price{position:absolute;top:1px;right:2px;font-size:9px;color:#ffd700;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.9);z-index:3;display:flex;align-items:center;gap:2px}
+.item-node .price::before{content:"";display:inline-block;width:9px;height:9px;background:url(./deltaforce-loot-assets/items/swat_gold_icon.webp) center/contain no-repeat}
+.item-node.revealed.rare{box-shadow:0 0 0 2px rgba(245,158,11,.75),0 0 14px rgba(245,158,11,.5)}
+.item-node.revealed.legend{box-shadow:0 0 0 2px rgba(239,68,68,.85),0 0 18px rgba(239,68,68,.6)}
+.item-node.revealed .inner{opacity:1;transform:scale(1)}
+.item-node.revealed .cover{opacity:0;pointer-events:none}
+.item-node .cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:rgba(255,255,255,.35);background:rgba(255,255,255,.06);border-radius:4px;z-index:5;transition:opacity .2s ease}
+.item-node .inner{position:absolute;inset:0;opacity:0;transform:scale(.85);transition:all .25s ease}
+.item-node.mark-purple .cover{box-shadow:inset 0 0 0 2px rgba(168,85,247,.75)}
+.item-node.mark-gold .cover{box-shadow:inset 0 0 0 2px rgba(245,158,11,.75)}
+.item-node.mark-red .cover{box-shadow:inset 0 0 0 2px rgba(239,68,68,.75)}
+
+.controls{display:flex;gap:16px;justify-content:center;margin:0 auto 24px;padding:0 16px;flex-wrap:wrap}
+.switch-label{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14px;color:var(--text);user-select:none}
+.switch-label input{display:none}
+.switch{width:40px;height:22px;background:var(--border);border-radius:11px;position:relative;transition:.2s}
+.switch::before{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.switch-label input:checked+.switch{background:var(--accent)}
+.switch-label input:checked+.switch::before{left:20px}
+
+.summary-bar{padding:10px 16px;background:rgba(0,0,0,.35);border-top:1px solid rgba(255,255,255,.08);display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.summary-pill{font-size:13px;color:#fff;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.08);display:flex;align-items:center;gap:5px}
+.summary-pill .dot{width:8px;height:8px;border-radius:50%}
+.summary-pill.red .dot{background:var(--r6)}
+.summary-pill.gold .dot{background:var(--r5)}
+.summary-pill.purple .dot{background:var(--r4)}
+.summary-pill.blue .dot{background:var(--r3)}
+.summary-pill.green .dot{background:var(--r2)}
+
+.modal-footer{padding:12px 16px;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.modal-footer .btn{min-width:100px}
+.modal-footer .accum{font-size:12px;color:rgba(255,255,255,.6);display:flex;align-items:center;gap:4px}
+
+.fortune-content{padding:20px;color:#e2e8f0}
+.fortune-title{text-align:center;font-size:20px;font-weight:700;margin-bottom:16px;color:#5eead4}
+.fortune-level{text-align:center;font-size:32px;font-weight:800;margin-bottom:8px}
+.fortune-level.great{color:#f87171}
+.fortune-level.good{color:#fbbf24}
+.fortune-level.normal{color:#94a3b8}
+.fortune-level.bad{color:#60a5fa}
+.fortune-level.terrible{color:#a78bfa}
+.fortune-meta{font-size:13px;color:#94a3b8;text-align:center;margin-bottom:16px}
+.fortune-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.fortune-row .k{color:#94a3b8}
+.fortune-row .v{font-weight:700;color:#fff}
+.fortune-row .v.gold{color:#ffd700}
+.fortune-advice{margin-top:16px;padding:12px;background:rgba(94,234,212,.08);border-left:3px solid #5eead4;border-radius:6px;font-size:14px;line-height:1.6}
+
+@media(max-width:600px){.header h1{font-size:22px}.container-grid{grid-template-columns:1fr}.ct-footer{justify-content:center}.modal{max-height:95vh}.result-grid{grid-template-columns:1fr}}
+
+.item-node .itype{position:absolute;top:1px;left:2px;font-size:8px;line-height:1.25;color:#fff;background:rgba(0,0,0,.5);padding:0 3px;border-radius:3px;z-index:3;max-width:94%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ct-types{font-size:11px;color:var(--muted);text-align:center;margin-top:2px}
+.hint{font-size:12px;color:var(--muted);margin-top:6px}
+</style>
+</head>
+<body>
+<script>
+(function(){var s=localStorage.getItem('theme');if(s==='light'||s==='dark'){document.documentElement.setAttribute('data-theme',s)}else{var d=window.matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.setAttribute('data-theme',d?'dark':'light'}})();
+</script>
+
+<a href="./deltaforce.html" class="back-btn">← 返回</a>
+
+<div class="header">
+  <h1>📦 容器搜索模拟</h1>
+  <p>挑选容器开搜，看看能开出什么战利品 · 仅供娱乐</p>
+  <p class="hint">已按容器种类匹配产出，并自动排除绝版物品与不适配容器的物品</p>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="n" id="stSearch">0</div><div class="l">搜索次数</div></div>
+  <div class="stat"><div class="n" id="stItems">0</div><div class="l">获得物品</div></div>
+  <div class="stat"><div class="n" id="stValue">0</div><div class="l">总价值</div></div>
+  <div class="stat"><div class="n" id="stRare">0</div><div class="l">稀有及以上</div></div>
+</div>
+
+<div class="controls" id="controls">
+  <label class="switch-label"><input type="checkbox" id="fastToggle"><span class="switch"></span>快速搜索</label>
+  <label class="switch-label"><input type="checkbox" id="markToggle"><span class="switch"></span>提前标记特殊品质</label>
+</div>
+
+<div class="container-grid" id="containerGrid"></div>
+
+<div class="modal-overlay" id="resultModal">
+  <div class="modal result-modal">
+    <div class="modal-header">
+      <h3 id="resultTitle">正在搜索物资</h3>
+      <button class="close" id="resultClose">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="result-grid" id="resultGrid"></div>
+    </div>
+    <div class="summary-bar" id="summaryBar"></div>
+    <div class="modal-footer">
+      <button class="btn btn-primary" id="againBtn">再来一次</button>
+      <button class="btn btn-sm" id="fortuneBtn">今日运势</button>
+      <button class="btn btn-sm" id="closeBtn2">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="fortuneModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>今日运势 · 解签</h3>
+      <button class="close" id="fortuneClose">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="fortune-content" id="fortuneContent"></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-sm" id="fortuneCloseBtn">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+var CONTAINERS = [{"id":"bxg","name":"保险柜","pic":"./deltaforce-loot-assets/containers/bxg.webp","types":["工艺藏品","非洲之心"],"real":"3*3、2*2(普通极小概率出绿)、1*3、1*4","maybe":"2*3、3*2、1*1、1*2、2*1","none":"无","cols":4,"rows":6,"maxGrade":6},{"id":"xbxx","name":"小保险箱","pic":"./deltaforce-loot-assets/containers/xbxx.webp","types":["非洲之心","工艺藏品","电子物品"],"real":"3*3、2*2、1*3","maybe":"2*3、3*2、1*1、1*2、2*1","none":"无","cols":4,"rows":6,"maxGrade":6},{"id":"fwq","name":"服务器","pic":"./deltaforce-loot-assets/containers/fwq.webp","types":["电子物品"],"real":"4*3、3*4、3*3、2*3、1*2","maybe":"1*1","none":"2*2","cols":4,"rows":6,"maxGrade":5},{"id":"dnjx","name":"电脑机箱","pic":"./deltaforce-loot-assets/containers/dnjx.webp","types":["资料情报","电子物品"],"real":"3*3","maybe":"1*2","none":"2*2","cols":4,"rows":6,"maxGrade":5},{"id":"dwqx","name":"大武器箱","pic":"./deltaforce-loot-assets/containers/dwqx.webp","types":["高级咖啡豆","武器","配件","哈机密","工具材料","电子物品","护甲"],"real":"3*3","maybe":"2*3、3*2、2*2、1*1","none":"1*2","cols":4,"rows":6,"maxGrade":6},{"id":"dyx","name":"弹药箱","pic":"./deltaforce-loot-assets/containers/dyx.webp","types":["子弹","能源燃料","工具材料"],"real":"3*3、3*2","maybe":"2*3","none":"无","cols":4,"rows":6,"maxGrade":5},{"id":"ctg","name":"抽屉柜","pic":"./deltaforce-loot-assets/containers/ctg.webp","types":["资料情报","医疗道具","家居物品","工艺藏品"],"real":"1*4、3*3、3*2","maybe":"无","none":"无","cols":4,"rows":4,"maxGrade":5},{"id":"syf","name":"实验服","pic":"./deltaforce-loot-assets/containers/syf.webp","types":["资料情报","钥匙卡","工艺藏品","电子物品","家居物品","医疗道具"],"real":"无","maybe":"1*2、2*1、1*1","none":"无","cols":4,"rows":4,"maxGrade":5},{"id":"yf","name":"衣服","pic":"./deltaforce-loot-assets/containers/yf.webp","types":["资料情报","钥匙卡","工艺藏品","电子物品","家居物品","医疗道具"],"real":"无","maybe":"1*2、2*1、1*1","none":"无","cols":4,"rows":4,"maxGrade":5},{"id":"ylwzd","name":"医疗物资堆","pic":"./deltaforce-loot-assets/containers/ylwzd.webp","types":["药品","针剂","医疗道具"],"real":"3*3、3*2","maybe":"2*3","none":"无","cols":4,"rows":6,"maxGrade":6}];
+var ITEM_POOL = [
+  {"n": "SVCH镀铬爆发枪机", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/13420000005.webp", "p": 30776, "t": "配件", "d": 0, "exc": []},
+  {"n": "复合弓无框瞄具", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/13110000104.webp", "p": 11784, "t": "配件", "d": 0, "exc": []},
+  {"n": ".50 BMG M903 SLAP", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37300700001.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "金刚防弹衣 (破损)", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006001.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "特里克MAS2.0装甲 (破损)", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "泰坦防弹装甲 (破损)", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "金刚防弹衣 (几乎全新)", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006001.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "特里克MAS2.0装甲 (几乎全新)", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "泰坦防弹装甲 (几乎全新)", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "泰坦防弹装甲", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "特里克MAS2.0装甲", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "金刚防弹衣", "g": 6, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050006001.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "暗星燃料单元", "g": 6, "w": 4, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050196.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "“雷明顿”打字机", "g": 6, "w": 4, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050173.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "浮力补偿设备", "g": 6, "w": 4, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050144.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "火箭燃料", "g": 6, "w": 4, "h": 3, "img": "tool/deltaforce-loot-assets/items/15020010033.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "GTO重型战术包", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/11080006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "D7战术背包", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/11080006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "浓缩铀样本", "g": 6, "w": 4, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050222.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "测距仪", "g": 6, "w": 4, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050220.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "“六”级弹", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000189.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "G.T.I.勇气勋章", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000180.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "哈夫克精英勋章", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000179.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉赤忱勋章", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000178.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "G.T.I.制式勋章", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000177.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "哈夫克制式勋章", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000176.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉制式勋章", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000175.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩足球", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000185.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "马上起飞", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000152.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "马上转运", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000153.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "巨兽机甲", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000127.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "黄金鸟窝", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000123.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "DICH-9重型头盔 (破损)", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "GT5 指挥官头盔 (破损)", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "H70 夜视精英头盔 (破损)", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006007.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "DICH-9重型头盔 (几乎全新)", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "GT5 指挥官头盔 (几乎全新)", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "H70 夜视精英头盔 (几乎全新)", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006007.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "H70 夜视精英头盔", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006007.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "GT5 指挥官头盔", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "DICH-9重型头盔", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010006003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "乙巳玄武", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000034.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "G.T.I卫星通信天线", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030050013.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "烽火世界杯纪念奖杯", "g": 6, "w": 3, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000137.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "无人机", "g": 6, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000201.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手办：守夜人", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000200.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手办：盾峰", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000199.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩露小娜", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000197.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "契约之钥", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600001.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "肯小桶", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000171.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手办：劳拉（崛起）", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000170.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩乌小蛋", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000168.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "红鲤王", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000166.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手弩赤小枭", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000158.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩威小龙", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000156.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩拉小宅", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000131.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "比利狼", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000117.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩兰小登", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000115.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手办-阿米娅（近卫）", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000071.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩克小圈", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000069.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "幸运木雕", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000058.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩麦小蛋", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000049.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "高级咖啡豆", "g": 6, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050069.webp", "p": 0, "t": "高级咖啡豆", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-牌盒", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500055.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-大王", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500054.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": ".50 BMG M3 K-0", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37300600002.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": ".50 BMG M10 RAZOR", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37300600001.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "数据密钥", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050205.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "空白存储", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050204.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "勇者之证", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050197.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-1", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000144.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉极品平安果", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000143.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "炫彩鸟蛋", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000125.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "黄金鸟蛋", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000124.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "至纯源石", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000072.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "吴彦祖之镜", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000059.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "总裁室放映厅", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_82.webp", "p": 0, "t": "钥匙卡", "d": 0, "exc": []},
+  {"n": ".338 Lap Mag AP", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_4.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "7.62x54R SNB", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_3.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "7.62x51mm M61", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_2.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "6.8x51mm AP", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "赤枭重装突击背心", "g": 5, "w": 4, "h": 4, "img": "tool/deltaforce-loot-assets/items/11050005007.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "机械工蜂模型", "g": 5, "w": 2, "h": 3, "img": "tool/deltaforce-loot-assets/items/15090010040.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "高级子弹生产零件", "g": 5, "w": 2, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050025.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "便携式同位素识别仪", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050225.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "黄金足球", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000184.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "赤枭装甲防弹面具", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11010005011.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "DAR突击手胸挂", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11070005004.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "黑鹰野战胸挂", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11070005003.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "飓风战术胸挂", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/11070005001.webp", "p": 0, "t": "护甲", "d": 0, "exc": []},
+  {"n": "露小娜", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000196.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "牺牲之钥", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600004.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "勇毅之钥", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600003.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "赤诚之钥", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600002.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手办：劳拉", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000169.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "乌小蛋", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000167.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "黄金鲤", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000165.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "好运爆红烟花", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000162.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "赤小枭", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000157.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "威小龙", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000155.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "金玫瑰", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000154.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "拉小宅", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000130.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "兰小登", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000114.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "手办-阿米娅", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000070.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "克小圈", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000068.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "麦小蛋", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000048.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "哈夫克机密档案", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050063.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-小王", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500053.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "5.45x39mm BS ST+", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1473.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "好粥道-椰奶燕麦粥", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000141.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "赤枭档案", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050198.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "碳纤维散射箭矢", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37270500002.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "7.62x39mm SUB_5", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37110500002.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "幸运圆蛋", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000151.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "哈夫克端脑止疼剂", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14070000019.webp", "p": 0, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "哈夫克脑机液-“超体”", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14070000018.webp", "p": 0, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-4", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000147.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-3", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000146.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-2", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000145.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉优品平安果", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000142.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "《逆战·未来》OST光碟", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000129.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": ".50 AE AP", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1319.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": ".45 ACP Super", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1318.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "明日方舟OST-1", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000075.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "足球", "g": 4, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000183.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "电动马达", "g": 4, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050130.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "中级子弹生产零件", "g": 4, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050024.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "智慧之钥", "g": 4, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600007.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "仁悯之钥", "g": 4, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600006.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "希望之钥", "g": 4, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209600005.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "大肥鲤", "g": 4, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000164.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "特殊装备补给", "g": 4, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/14070000017.webp", "p": 0, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "渡鸦的密信", "g": 4, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15200000150.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "三角洲特种部队：黑鹰坠落（盒装版）", "g": 4, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050070.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "钛合金", "g": 4, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020050006.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "防弹陶瓷", "g": 4, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020050004.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片A", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500004.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花A", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500003.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃A", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500002.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃A", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500001.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "5.45x39mm BT ST", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1453.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "5.56x45mm M855A1 APC+", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1452.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "好粥道-黑米粥", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000140.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "划伤的B级工卡", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050209.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "磨损的B级工卡", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050208.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "断裂的A级工卡", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050207.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "磁化的A级工卡", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050206.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": ".300BLK SUB_4", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37280400002.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "7.62x39mm SUB_4", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37110500002.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "普罗透斯干扰器", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14070000016.webp", "p": 0, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-6", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000149.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-5", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000148.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉平安果", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000142.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "12 Gauge 独头 APX", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1321.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "5.45x39mm BT +P", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1320.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "奇怪的蛋", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000126.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "高级情报凭证", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000074.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "鳄鱼血样", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000061.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "高级燃料", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15020010035.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "工具箱", "g": 3, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020040001.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "燃油", "g": 3, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020010028.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "小河鲤", "g": 3, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000163.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "高分子布料", "g": 3, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020010025.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片K", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500052.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花K", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500051.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃K", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500050.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃K", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500049.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片Q", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500048.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花Q", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500047.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃Q", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500046.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃Q", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500045.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片J", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500044.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花J", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500043.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃J", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500042.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃J", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500041.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "5.56x45mm M855 APC", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_1451.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "好粥道-紫薯紫米粥", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000139.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": ".300BLK SUB_3", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/37280300002.webp", "p": 0, "t": "子弹", "d": 0, "exc": []},
+  {"n": "源石碎片", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000073.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "东楼杂货间", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/sjz_134.webp", "p": 0, "t": "钥匙卡", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片9", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500036.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花9", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500035.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃9", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500034.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃9", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500033.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片8", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500032.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花8", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500031.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃8", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500030.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃8", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500029.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片7", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500028.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花7", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500027.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃7", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500026.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃7", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500025.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片6", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500024.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花6", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500023.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃6", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500022.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃6", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500021.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片5", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500020.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花5", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500019.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃5", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500018.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃5", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500017.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片4", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500016.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花4", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500015.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃4", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500014.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃4", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500013.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片3", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500012.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花3", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500011.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃3", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500010.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃3", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500009.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片2", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500008.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花2", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500007.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃2", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500006.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃2", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500005.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-方片10", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500040.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-梅花10", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500039.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-红桃10", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500038.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉牌-黑桃10", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15209500037.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "好粥道-薏米红豆粥", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000138.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "好粥道-莲子玉米粥", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000134.webp", "p": 0, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "图腾箭矢", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050139.webp", "p": 14792, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "发条八音盒", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050137.webp", "p": 59277, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "金枝桂冠", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050138.webp", "p": 85856, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "后妃耳环", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050001.webp", "p": 15121, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "腕带", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050194.webp", "p": 10395, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "阿萨拉特色酒杯", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050015.webp", "p": 63296, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "古怪的海盗银币", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050008.webp", "p": 9775, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "荷美尔陶俑", "g": 5, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050135.webp", "p": 91550, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "功绩勋章", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050004.webp", "p": 82213, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "初级子弹生产零件", "g": 3, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050023.webp", "p": 21598, "t": "子弹", "d": 0, "exc": []},
+  {"n": "典雅咖啡杯", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050182.webp", "p": 15108, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "“起舞的女郎”挂饰", "g": 3, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050012.webp", "p": 15922, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "继电器", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15020050008.webp", "p": 11091, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "存储卡", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15070010002.webp", "p": 9961, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "电源", "g": 2, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030010011.webp", "p": 5991, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "脑机头戴设备", "g": 5, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050189.webp", "p": 207076, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "超高频读卡器", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040011.webp", "p": 2687, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "电子干扰器", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040014.webp", "p": 13025, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "盒装挂耳咖啡", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050071.webp", "p": 10091, "t": "家居物品", "d": 0, "exc": []},
+  {"n": "CPU", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040003.webp", "p": 10786, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "燃料电池", "g": 4, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020010036.webp", "p": 15853, "t": "能源燃料", "d": 0, "exc": []},
+  {"n": "瓶装直饮水", "g": 1, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15060080006.webp", "p": 264, "t": "家居物品", "d": 0, "exc": []},
+  {"n": "转接器", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15040010022.webp", "p": 4998, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "军用炸药", "g": 3, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030050019.webp", "p": 10481, "t": "工具材料", "d": 0, "exc": []},
+  {"n": "平板电脑", "g": 3, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030050007.webp", "p": 9808, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "强力胶", "g": 1, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050080.webp", "p": 1139, "t": "工具材料", "d": 0, "exc": []},
+  {"n": "阿萨拉特色酒壶", "g": 5, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050016.webp", "p": 91808, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "固态硬盘", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040005.webp", "p": 10217, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "手机", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040013.webp", "p": 3936, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "海盗弯刀", "g": 3, "w": 1, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080040002.webp", "p": 26113, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "镜头", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040001.webp", "p": 10226, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "显卡", "g": 4, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030050001.webp", "p": 15197, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "袋装咖啡豆", "g": 1, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050078.webp", "p": 1464, "t": "家居物品", "d": 0, "exc": []},
+  {"n": "特种钢", "g": 2, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15020050005.webp", "p": 5728, "t": "工具材料", "d": 0, "exc": []},
+  {"n": "电子温度计", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050039.webp", "p": 5200, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "蓄电池", "g": 3, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030010002.webp", "p": 9911, "t": "能源燃料", "d": 0, "exc": []},
+  {"n": "可编程处理器", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030050003.webp", "p": 10474, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "燃气喷灯", "g": 2, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050103.webp", "p": 5297, "t": "工具材料", "d": 0, "exc": []},
+  {"n": "激光指示器", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/13160000010.webp", "p": 10644, "t": "配件", "d": 0, "exc": []},
+  {"n": "本地特色首饰", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050082.webp", "p": 14891, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "座钟", "g": 4, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050083.webp", "p": 14528, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "电缆", "g": 2, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15040010016.webp", "p": 4866, "t": "工具材料", "d": 0, "exc": []},
+  {"n": "标准军用罐", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15040010019.webp", "p": 3862, "t": "家居物品", "d": 0, "exc": []},
+  {"n": "信号接收器", "g": 3, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050102.webp", "p": 20120, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "军用炮弹", "g": 3, "w": 1, "h": 3, "img": "tool/deltaforce-loot-assets/items/15030050017.webp", "p": 26886, "t": "武器", "d": 0, "exc": []},
+  {"n": "实木相框", "g": 2, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050018.webp", "p": 5834, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "电钻", "g": 2, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15020050002.webp", "p": 5321, "t": "工具材料", "d": 0, "exc": []},
+  {"n": "对讲机", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040012.webp", "p": 3876, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "咖啡包", "g": 1, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15060080014.webp", "p": 1848, "t": "家居物品", "d": 0, "exc": []},
+  {"n": "血压仪", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15060040002.webp", "p": 4256, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "军用无人机", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030050002.webp", "p": 551235, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "燃料电池组", "g": 4, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15020010036.webp", "p": 15561, "t": "能源燃料", "d": 0, "exc": []},
+  {"n": "惯性测量仪", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15030040010.webp", "p": 10043, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "静脉定位器", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15060040001.webp", "p": 82856, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "步战车模型", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050041.webp", "p": 1317112, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "强化碳纤维板", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15020010031.webp", "p": 2264311, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "非洲之心", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050006.webp", "p": 13141314, "t": "非洲之心", "d": 0, "exc": []},
+  {"n": "装甲车电池", "g": 6, "w": 3, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050099.webp", "p": 4136832, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "复苏呼吸机", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050097.webp", "p": 5513736, "t": "医疗道具", "d": 0, "exc": []},
+  {"n": "笔记本电脑", "g": 6, "w": 3, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030050007.webp", "p": 3123361, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "微型反应炉", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050098.webp", "p": 4058384, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "飞行记录仪", "g": 6, "w": 3, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030050014.webp", "p": 2038735, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "黄金瞪羚", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15010050001.webp", "p": 432780, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "主战坦克模型", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050040.webp", "p": 2117465, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "曼德尔超算单元", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050030.webp", "p": 2029029, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "便携军用雷达", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050031.webp", "p": 2154765, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "军用电台", "g": 6, "w": 2, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030050004.webp", "p": 1063816, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "克劳狄乌斯半身像", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15040050002.webp", "p": 1326548, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "绝密服务器", "g": 6, "w": 3, "h": 3, "img": "tool/deltaforce-loot-assets/items/15080050044.webp", "p": 2080379, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "高速磁盘阵列", "g": 6, "w": 3, "h": 2, "img": "tool/deltaforce-loot-assets/items/15030050012.webp", "p": 1559329, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "刀片服务器", "g": 6, "w": 3, "h": 4, "img": "tool/deltaforce-loot-assets/items/15030050008.webp", "p": 1440240, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "雷斯的乐谱本", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050013.webp", "p": 151645, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "高速固态硬盘", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050090.webp", "p": 75568, "t": "电子物品", "d": 0, "exc": []},
+  {"n": "万足金条", "g": 5, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/15080050010.webp", "p": 333903, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "名贵机械表", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050042.webp", "p": 212469, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "赛伊德的怀表", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050014.webp", "p": 216831, "t": "工艺藏品", "d": 0, "exc": []},
+  {"n": "军用信息终端", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050032.webp", "p": 905135, "t": "哈机密", "d": 0, "exc": []},
+  {"n": "肾上腺素", "g": 3, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14070000008.webp", "p": 6800, "t": "药品", "d": 0, "exc": []},
+  {"n": "镇痛剂", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14050000001.webp", "p": 3200, "t": "药品", "d": 0, "exc": []},
+  {"n": "抗生素", "g": 2, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14050000002.webp", "p": 2600, "t": "药品", "d": 0, "exc": []},
+  {"n": "哈夫克机密档案", "g": 5, "w": 2, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050063.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-1", "g": 6, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000144.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-2", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000145.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-3", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000146.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-4", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000147.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-5", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000148.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "渡鸦的录音数据-6", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000149.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "赤枭档案", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15080050198.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "高级情报凭证", "g": 4, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/15200000074.webp", "p": 0, "t": "资料情报", "d": 0, "exc": []},
+  {"n": "哈夫克端脑止疼剂", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14070000019.webp", "p": 0, "t": "针剂", "d": 0, "exc": []},
+  {"n": "哈夫克脑机液-\"超体\"", "g": 5, "w": 1, "h": 1, "img": "tool/deltaforce-loot-assets/items/14070000018.webp", "p": 0, "t": "针剂", "d": 0, "exc": []},
+  {"n": "特殊装备补给", "g": 4, "w": 1, "h": 2, "img": "tool/deltaforce-loot-assets/items/14070000017.webp", "p": 0, "t": "针剂", "d": 0, "exc": []}
+];
+// 品质稀有度权重：数值越大越常见；红/金品质极稀有，且与物品数量无关。
+// 抽取分两步：先按本权重决定品质，再在该品质内随机选一件。
+var GRADE_WEIGHT = {1:100,2:55,3:22,4:7,5:1.2,6:0.25};
+// 每个容器内单品质出货上限，避免一个容器同时冒出多个红色/金色品质物品
+var GRADE_CAP = {5:1,6:1};
+var GRADE_COLOR = {1:'var(--r1)',2:'var(--r2)',3:'var(--r3)',4:'var(--r4)',5:'var(--r5)',6:'var(--r6)'};
+var GRADE_NAME = {1:'普通',2:'精良',3:'稀有',4:'史诗',5:'传说·金',6:'神话·红'};
+var CATEGORY_GLYPH = {"工艺藏品": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l8 6-8 12-8-12 8-6z\"/><path d=\"M4 9h16\"/><path d=\"M12 3v18\"/><path d=\"M12 9l-4-3M12 9l4-3\"/></svg>", "哈机密": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/></svg>", "子弹": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l-3 6v11a3 3 0 0 0 6 0V9l-3-6z\"/><path d=\"M9 12h6\"/></svg>", "家居物品": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9h10v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9z\"/><path d=\"M16 11h2a2 2 0 0 1 0 4h-2\"/></svg>", "工具材料": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3.2\"/><path d=\"M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1\"/></svg>", "武器": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v15\"/><path d=\"M7 18h10\"/><path d=\"M12 18v3\"/></svg>", "电子物品": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"1.5\"/><path d=\"M10 7V4M14 7V4M10 20v-3M14 20v-3M7 10H4M7 14H4M20 10h-3M20 14h-3\"/></svg>", "能源燃料": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"8\" width=\"11\" height=\"9\" rx=\"1.5\"/><path d=\"M9 8V6h4v2\"/><path d=\"M12 11l-2 3h3l-2 3\"/></svg>", "药品": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(45 12 12)\"><rect x=\"6\" y=\"9.5\" width=\"12\" height=\"5\" rx=\"2.5\"/><path d=\"M12 9.5v5\"/></g></svg>", "配件": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M12 5v3M12 16v3M5 12h3M16 12h3\"/></svg>", "针剂": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19l9-9\"/><path d=\"M14 10l5-5\"/><path d=\"M3 21l2-2\"/><path d=\"M8 16l2 2\"/></svg>", "非洲之心": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z\"/></svg>", "高级咖啡豆": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"12\" rx=\"6\" ry=\"8\"/><path d=\"M12 5c-2 4 2 8 0 14\"/></svg>", "资料情报": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><polyline points=\"14 2 14 8 20 8\"/><line x1=\"16\" y1=\"13\" x2=\"8\" y2=\"13\"/><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\"/><polyline points=\"10 9 9 9 8 9\"/></svg>", "医疗道具": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 6h4v4h4v4h-4v4h-4v-4H6v-4h4z\"/></svg>",
+ "护甲": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z\"/><path d=\"M12 3v18\"/></svg>"}
+function glyphURI(t){var s=CATEGORY_GLYPH[t];return s?("data:image/svg+xml,"+encodeURIComponent(s)):"";}
+var stats = {search:0,items:0,value:0,rare:0};
+var currentSearch = {cid:null, count:0, c:null};
+var lastResult = null;
+
+function formatPrice(n){
+  if(!isFinite(n)||n<=0) return '0';
+  if(n<1000) return String(Math.round(n));
+  if(n<1000000) return (n/1000).toFixed(1)+'K';
+  return (n/1000000).toFixed(1)+'M';
+}
+
+function getContainer(id){
+  for(var i=0;i<CONTAINERS.length;i++){if(CONTAINERS[i].id===id) return CONTAINERS[i];}
+  return null;
+}
+
+function renderContainers(){
+  var grid = document.getElementById('containerGrid');
+  grid.innerHTML = '';
+  for(var i=0;i<CONTAINERS.length;i++){
+    var c = CONTAINERS[i];
+    var card = document.createElement('div');
+    card.className = 'ct-card';
+
+    var header = document.createElement('div');
+    header.className = 'ct-header';
+    header.textContent = c.name;
+    card.appendChild(header);
+
+    var body = document.createElement('div');
+    body.className = 'ct-body';
+    var img = document.createElement('img');
+    img.src = c.pic;
+    img.className = 'ct-img';
+    img.alt = c.name;
+    body.appendChild(img);
+
+    var ty = document.createElement('div');
+    ty.className = 'ct-types';
+    ty.textContent = (c.types||[]).join(' · ');
+    body.appendChild(ty);
+
+    card.appendChild(body);
+
+    var footer = document.createElement('div');
+    footer.className = 'ct-footer';
+    var draws = [1,6,12,30];
+    var labels = ['开搜','六连搜','十二连搜','三十连搜'];
+    for(var j=0;j<draws.length;j++){
+      var btn = document.createElement('button');
+      btn.className = j===0 ? 'btn btn-primary' : 'btn btn-sm';
+      btn.textContent = labels[j];
+      (function(cid,dcount){btn.onclick = function(){openSearch(cid,dcount);};})(c.id,draws[j]);
+      footer.appendChild(btn);
+    }
+    card.appendChild(footer);
+    grid.appendChild(card);
+  }
+}
+
+// 按容器匹配可产出物品：种类匹配 + 品质上限 + 排除绝版 + 排除个别容器
+function getPool(c){
+  var types = c.types||[];
+  var mg = c.maxGrade||6;
+  var pool = ITEM_POOL.filter(function(it){
+    if(it.d) return false;                       // 绝版物品：永不抽出
+    if(types.indexOf(it.t)<0) return false;       // 容器不适配的种类
+    if(it.g>mg) return false;                     // 超过该容器产出品质上限
+    if(it.exc && it.exc.indexOf(c.id)>=0) return false; // 个别容器无法产出
+    return true;
+  });
+  if(pool.length===0) pool = ITEM_POOL.filter(function(it){return !it.d;}); // 兜底
+  return pool;
+}
+
+function rollItem(c, capCounts){
+  var pool = getPool(c);
+  // 先按品质分组，再按稀有度权重决定品质（不受各品质物品数量影响）
+  var byGrade = {};
+  for(var i=0;i<pool.length;i++){
+    var g = pool[i].g;
+    (byGrade[g] = byGrade[g]||[]).push(pool[i]);
+  }
+  var grades = Object.keys(byGrade).map(function(x){return +x;});
+  var weights = grades.map(function(g){
+    var w = (GRADE_WEIGHT[g]!=null) ? GRADE_WEIGHT[g] : 1;
+    if(capCounts && GRADE_CAP[g]!=null && (capCounts[g]||0) >= GRADE_CAP[g]) w = 0;
+    return w;
+  });
+  var total = weights.reduce(function(a,b){return a+b;},0);
+  if(total<=0){
+    // 上限触发后无可用权重：退化为在未达上限的品质中均匀选
+    var availG = [];
+    for(var k=0;k<grades.length;k++){
+      var gk = grades[k];
+      if(!(GRADE_CAP[gk]!=null && (capCounts[gk]||0) >= GRADE_CAP[gk])) availG.push(gk);
+    }
+    if(availG.length===0) availG = grades.slice();
+    var pg = availG[Math.floor(Math.random()*availG.length)];
+    var fa = byGrade[pg];
+    return fa[Math.floor(Math.random()*fa.length)];
+  }
+  var r = Math.random()*total, acc = 0, pickG = null;
+  for(var j=0;j<grades.length;j++){
+    acc += weights[j];
+    if(r<=acc){ pickG = grades[j]; break; }
+  }
+  if(pickG==null) pickG = grades[grades.length-1];
+  var arr = byGrade[pickG];
+  return arr[Math.floor(Math.random()*arr.length)];
+}
+
+function createOccupancy(rows,cols){
+  var occ = [];
+  for(var r=0;r<rows;r++){occ.push(Array(cols).fill(false));}
+  return occ;
+}
+
+function canPlace(occ,r,c,w,h){
+  if(r+h>occ.length || c+w>occ[0].length) return false;
+  for(var rr=r;rr<r+h;rr++){
+    for(var cc=c;cc<c+w;cc++){
+      if(occ[rr][cc]) return false;
+    }
+  }
+  return true;
+}
+
+function markPlace(occ,r,c,w,h){
+  for(var rr=r;rr<r+h;rr++){
+    for(var cc=c;cc<c+w;cc++){
+      occ[rr][cc]=true;
+    }
+  }
+}
+
+function findFirstFit(occ,w,h){
+  for(var r=0;r<occ.length;r++){
+    for(var c=0;c<occ[0].length;c++){
+      if(canPlace(occ,r,c,w,h)) return {r:r,c:c};
+    }
+  }
+  return null;
+}
+
+function layoutItems(items,cols,rows){
+  var occ = createOccupancy(rows,cols);
+  var placements = [];
+  for(var i=0;i<items.length;i++){
+    var it = items[i];
+    var w = Math.max(1,it.w||1);
+    var h = Math.max(1,it.h||1);
+    var pos = findFirstFit(occ,w,h);
+    if(!pos) continue;
+    markPlace(occ,pos.r,pos.c,w,h);
+    placements.push({r:pos.r,c:pos.c,w:w,h:h,item:it});
+  }
+  placements.sort(function(a,b){return (a.r-b.r)||(a.c-b.c);});
+  return placements;
+}
+
+function searchOneContainer(c){
+  var slots = (c.cols||4)*(c.rows||4);
+  // 每个容器产出 2~6 件物品，容器越大上限越高
+  var minItems = 2;
+  var maxItems = Math.min(6, Math.max(3, Math.floor(slots/4)));
+  var count = minItems + Math.floor(Math.random()*(maxItems-minItems+1));
+  var capCounts = {};   // 本容器内各品质已出货数量（用于红/金上限）
+  var items = [];
+  for(var i=0;i<count;i++){
+    var it = rollItem(c, capCounts);
+    items.push(it);
+    capCounts[it.g] = (capCounts[it.g]||0)+1;
+  }
+  var placements = layoutItems(items,c.cols||4,c.rows||4);
+  var value = items.reduce(function(a,it){return a+(it.p||0);},0);
+  return {c:c, items:items, placements:placements, value:value};
+}
+
+function updateStats(){
+  document.getElementById('stSearch').textContent = stats.search;
+  document.getElementById('stItems').textContent = stats.items;
+  document.getElementById('stValue').textContent = formatPrice(stats.value);
+  document.getElementById('stRare').textContent = stats.rare;
+}
+
+function renderMiniContainer(result, index, options){
+  options = options || {};
+  var fast = !!options.fast;
+  var mark = !!options.mark;
+  var c = result.c;
+  var cols = c.cols||4, rows = c.rows||4;
+  var card = document.createElement('div');
+  card.className = 'mini-ct';
+
+  var header = document.createElement('div');
+  header.className = 'mini-ct-header';
+  header.innerHTML = '<span>'+c.name+'</span><span class="total">'+formatPrice(result.value)+'</span>';
+  card.appendChild(header);
+
+  var body = document.createElement('div');
+  body.className = 'mini-ct-body';
+
+  var frame = document.createElement('div');
+  frame.className = 'grid-frame';
+  frame.style.gridTemplateColumns = 'repeat('+cols+',38px)';
+  frame.style.gridTemplateRows = 'repeat('+rows+',38px)';
+
+  for(var i=0;i<cols*rows;i++){
+    var cell = document.createElement('div');
+    cell.className = 'grid-cell';
+    frame.appendChild(cell);
+  }
+
+  var layer = document.createElement('div');
+  layer.className = 'item-layer';
+  layer.style.gridTemplateColumns = 'repeat('+cols+',38px)';
+  layer.style.gridTemplateRows = 'repeat('+rows+',38px)';
+
+  var revealNodes = [];
+  for(var i=0;i<result.placements.length;i++){
+    var p = result.placements[i];
+    var it = p.item;
+    var node = document.createElement('div');
+    var rcls = it.g>=6 ? ' legend' : (it.g>=5 ? ' rare' : '');
+    node.className = 'item-node' + rcls;
+    node.style.gridColumn = (p.c+1)+' / span '+p.w;
+    node.style.gridRow = (p.r+1)+' / span '+p.h;
+
+    if(mark && it.g>=4){
+      node.classList.add(it.g>=6?'mark-red':(it.g>=5?'mark-gold':'mark-purple'));
+    }
+
+    var cover = document.createElement('div');
+    cover.className = 'cover';
+    cover.textContent = '?';
+    node.appendChild(cover);
+
+    var inner = document.createElement('div');
+    inner.className = 'inner';
+
+    var bg = document.createElement('div');
+    bg.className = 'thumb-bg';
+    bg.style.backgroundColor = GRADE_COLOR[it.g]||GRADE_COLOR[1];
+    inner.appendChild(bg);
+
+    var thumb = document.createElement('div');
+    thumb.className = 'thumb';
+    if(it.img){
+      thumb.style.backgroundImage = "url("+it.img+")";
+      (function(th,im,ty){
+        var img=new Image();img.onerror=function(){
+          var gu=glyphURI(ty);ifgu){th.style.backgroundColor="rgba(0,0,0,0.32)";th.style.backgroundImage="url("+gu+")";}
+        };img.src=im;
+      })(thumb,it.img,it.t);
+    }
+    else { var gu=glyphURI(it.t); if(gu){ thumb.style.backgroundColor="rgba(0,0,0,0.32)"; thumb.style.backgroundImage = "url("+gu+")"; } }
+    inner.appendChild(thumb);
+
+    var label = document.createElement('div');
+    label.className = 'label';
+    label.textContent = it.n;
+    inner.appendChild(label);
+
+    var itype = document.createElement('div');
+    itype.className = 'itype';
+    itype.textContent = it.t||'';
+    inner.appendChild(itype);
+
+    var price = document.createElement('div');
+    price.className = 'price';
+    price.textContent = formatPrice(it.p||0);
+    inner.appendChild(price);
+
+    node.appendChild(inner);
+    layer.appendChild(node);
+    revealNodes.push(node);
+  }
+
+  frame.appendChild(layer);
+  body.appendChild(frame);
+  card.appendChild(body);
+
+  // reveal logic
+  function revealNode(n, idx){
+    if(fast){
+      n.classList.add('revealed');
+    } else {
+      setTimeout(function(){ n.classList.add('revealed'); }, (options.baseDelay||0) + idx*80);
+    }
+  }
+  for(var i=0;i<revealNodes.length;i++){
+    revealNode(revealNodes[i], i);
+  }
+
+  return card;
+}
+
+function openSearch(cid, count){
+  var c = getContainer(cid);
+  if(!c) return;
+  currentSearch = {cid:cid, count:count, c:c};
+
+  var results = [];
+  for(var i=0;i<count;i++){
+    results.push(searchOneContainer(c));
+  }
+
+  var totalValue = 0;
+  var gradeCount = {1:0,2:0,3:0,4:0,5:0,6:0};
+  var totalItems = 0;
+  var rare = 0;
+  for(var i=0;i<results.length;i++){
+    var r = results[i];
+    totalValue += r.value;
+    totalItems += r.items.length;
+    for(var j=0;j<r.items.length;j++){
+      gradeCount[r.items[j].g] = (gradeCount[r.items[j].g]||0)+1;
+      if(r.items[j].g>=4) rare++;
+    }
+  }
+
+  stats.search += count;
+  stats.items += totalItems;
+  stats.value += totalValue;
+  stats.rare += rare;
+  updateStats();
+
+  lastResult = {c:c, count:count, results:results, totalValue:totalValue, gradeCount:gradeCount, totalItems:totalItems};
+  showResult(lastResult);
+}
+
+function showResult(data){
+  var modal = document.getElementById('resultModal');
+  var title = document.getElementById('resultTitle');
+  var grid = document.getElementById('resultGrid');
+  var summary = document.getElementById('summaryBar');
+
+  var fast = document.getElementById('fastToggle').checked;
+  var mark = document.getElementById('markToggle').checked;
+
+  title.textContent = data.c.name+' 搜索中...';
+  modal.classList.add('show');
+
+  grid.innerHTML = '';
+  for(var i=0;i<data.results.length;i++){
+    var card = renderMiniContainer(data.results[i], i, {fast:fast, mark:mark, baseDelay:i*120});
+    grid.appendChild(card);
+  }
+
+  // update title after reveal animation
+  var revealMs = fast ? 50 : (data.results.length*120 + data.results.reduce(function(a,r){return a+r.placements.length;},0)*80 + 200);
+  setTimeout(function(){ title.textContent = '模拟容器搜索（'+data.count+'连抽）'; }, revealMs);
+
+  summary.innerHTML = '';
+  var pills = [
+    {cls:'red', label:'红', g:6},
+    {cls:'gold', label:'金', g:5},
+    {cls:'purple', label:'紫', g:4},
+    {cls:'blue', label:'蓝', g:3},
+    {cls:'green', label:'绿', g:2}
+  ];
+  for(var i=0;i<pills.length;i++){
+    var p = pills[i];
+    var n = data.gradeCount[p.g]||0;
+    var el = document.createElement('div');
+    el.className = 'summary-pill '+p.cls;
+    el.innerHTML = '<span class="dot"></span><span>'+p.label+'：'+n+'</span>';
+    summary.appendChild(el);
+  }
+
+  document.getElementById('againBtn').textContent = '再来一次（累计 '+formatPrice(stats.value)+'）';
+}
+
+function closeResult(){ document.getElementById('resultModal').classList.remove('show'); }
+function closeFortune(){ document.getElementById('fortuneModal').classList.remove('show'); }
+
+function showFortune(){
+  if(!lastResult) return;
+  var data = lastResult;
+  var c = data.c;
+  var slots = (c.cols||4)*(c.rows||4);
+  // 单容器期望 = 格子数 * 12000 * (0.85~1.15)
+  var base = slots * 12000;
+  var expected = data.count * base * (0.85 + Math.random()*0.3);
+  var ratio = data.totalValue / expected;
+  var level, levelText, levelClass, advice;
+  if(ratio>=1.2){ level='大吉'; levelText='上上签'; levelClass='great'; advice='今日欧气爆棚，爆率极高，建议多开高级容器，见好就收亦可。'; }
+  else if(ratio>=1.05){ level='吉'; levelText='中上签'; levelClass='good'; advice='运势不错，收益略高于预期，适合继续搜索。'; }
+  else if(ratio>=0.95){ level='平'; levelText='中签'; levelClass='normal'; advice='运势在正常波动范围内，别指望爆，也别灰心。'; }
+  else if(ratio>=0.8){ level='小凶'; levelText='中下签'; levelClass='bad'; advice='略低于预期，可能是脸黑期，建议换个容器或休息一下。'; }
+  else { level='凶'; levelText='下下签'; levelClass='terrible'; advice='今日脸黑，建议洗把脸再来，或者换个时间开搜。'; }
+
+  var now = new Date();
+  var timeStr = now.getFullYear()+'/'+(now.getMonth()+1).toString().padStart(2,'0')+'/'+now.getDate().toString().padStart(2,'0')+' '+now.getHours().toString().padStart(2,'0')+':'+now.getMinutes().toString().padStart(2,'0')+':'+now.getSeconds().toString().padStart(2,'0');
+
+  var html = '<div class="fortune-title">'+levelText+'</div>'+
+    '<div class="fortune-level '+levelClass+'">今日运势：'+level+'</div>'+
+    '<div class="fortune-meta">时间：'+timeStr+' · 容器：'+c.name+' · 本次开箱次数：'+data.count+'</div>'+
+    '<div class="fortune-row"><span class="k">本次总收益</span><span class="v gold">'+formatPrice(data.totalValue)+'</span></div>'+
+    '<div class="fortune-row"><span class="k">期望收益（参考值）</span><span class="v">'+formatPrice(expected)+'</span></div>'+
+    '<div class="fortune-row"><span class="k">本次收益 / 期望收益</span><span class="v">'+(ratio*100).toFixed(1)+'%</span></div>'+
+    '<div class="fortune-advice"><b>解签：</b>'+advice+'</div>';
+
+  document.getElementById('fortuneContent').innerHTML = html;
+  document.getElementById('fortuneModal').classList.add('show');
+}
+
+document.getElementById('resultClose').onclick = closeResult;
+document.getElementById('closeBtn2').onclick = closeResult;
+document.getElementById('resultModal').onclick = function(e){if(e.target===this) closeResult();};
+document.getElementById('againBtn').onclick = function(){
+  if(currentSearch.cid) openSearch(currentSearch.cid, currentSearch.count);
+};
+document.getElementById('fortuneBtn').onclick = showFortune;
+
+document.getElementById('fortuneClose').onclick = closeFortune;
+document.getElementById('fortuneCloseBtn').onclick = closeFortune;
+document.getElementById('fortuneModal').onclick = function(e){if(e.target===this) closeFortune();};
+
+(function(){
+  var fastToggle = document.getElementById('fastToggle');
+  var markToggle = document.getElementById('markToggle');
+  if(!fastToggle || !markToggle) return;
+  fastToggle.checked = localStorage.getItem('deltaforce_loot_fast') === '1';
+  markToggle.checked = localStorage.getItem('deltaforce_loot_mark') === '1';
+  fastToggle.onchange = function(){ localStorage.setItem('deltaforce_loot_fast', this.checked?'1':'0'); };
+  markToggle.onchange = function(){ localStorage.setItem('deltaforce_loot_mark', this.checked?'1':'0'); };
+})();
+
+renderContainers();
+</script>
+<script src="../assets/i18n-dict.js"></script>
+<script src="../assets/i18n.js"></script>
+</body>
+</html>

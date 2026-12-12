@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T20:23:22+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "创新是引领发展的第一动力",
+          "url": "https://www.baidu.com/s?wd=%E5%88%9B%E6%96%B0%E6%98%AF%E5%BC%95%E9%A2%86%E5%8F%91%E5%B1%95%E7%9A%84%E7%AC%AC%E4%B8%80%E5%8A%A8%E5%8A%9B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中央定调：明年继续“国补”",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%EF%BC%9A%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "商务部副部长：我们想买 他们不卖",
+          "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%EF%BC%9A%E6%88%91%E4%BB%AC%E6%83%B3%E4%B9%B0+%E4%BB%96%E4%BB%AC%E4%B8%8D%E5%8D%96&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中式生活何以走红海外",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%E4%BD%95%E4%BB%A5%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "互扇巴掌老师：我无所谓 担心那个孩子",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C%E8%80%81%E5%B8%88%EF%BC%9A%E6%88%91%E6%97%A0%E6%89%80%E8%B0%93+%E6%8B%85%E5%BF%83%E9%82%A3%E4%B8%AA%E5%AD%A9%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "纽约市长道歉：未及时对梁杰财案表态",
+          "url": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E9%81%93%E6%AD%89%EF%BC%9A%E6%9C%AA%E5%8F%8A%E6%97%B6%E5%AF%B9%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E8%A1%A8%E6%80%81&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "适当提高退休人员基本养老金",
+          "url": "https://www.baidu.com/s?wd=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "夫妻长期熬夜高压工作双双患癌",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E7%86%AC%E5%A4%9C%E9%AB%98%E5%8E%8B%E5%B7%A5%E4%BD%9C%E5%8F%8C%E5%8F%8C%E6%82%A3%E7%99%8C&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女子告男友强奸后复合遇害一审开庭",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%91%8A%E7%94%B7%E5%8F%8B%E5%BC%BA%E5%A5%B8%E5%90%8E%E5%A4%8D%E5%90%88%E9%81%87%E5%AE%B3%E4%B8%80%E5%AE%A1%E5%BC%80%E5%BA%AD&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "王兴兴当选新职",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%85%B4%E5%85%B4%E5%BD%93%E9%80%89%E6%96%B0%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "张萌质问马天宇为什么向公司艺人泄密",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E8%90%8C%E8%B4%A8%E9%97%AE%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%91%E5%85%AC%E5%8F%B8%E8%89%BA%E4%BA%BA%E6%B3%84%E5%AF%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "网传“家电国补告急”不实",
+          "url": "https://www.baidu.com/s?wd=%E7%BD%91%E4%BC%A0%E2%80%9C%E5%AE%B6%E7%94%B5%E5%9B%BD%E8%A1%A5%E5%91%8A%E6%80%A5%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "云南大叔8年用废铁手搓300多辆车",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%91%E5%8D%97%E5%A4%A7%E5%8F%948%E5%B9%B4%E7%94%A8%E5%BA%9F%E9%93%81%E6%89%8B%E6%90%93300%E5%A4%9A%E8%BE%86%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "百度集团将分红1.5亿美元",
+          "url": "https://www.baidu.com/s?wd=%E7%99%BE%E5%BA%A6%E9%9B%86%E5%9B%A2%E5%B0%86%E5%88%86%E7%BA%A21.5%E4%BA%BF%E7%BE%8E%E5%85%83&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "巴西一市长晨练期间在主干道上遭枪杀",
+          "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E4%B8%80%E5%B8%82%E9%95%BF%E6%99%A8%E7%BB%83%E6%9C%9F%E9%97%B4%E5%9C%A8%E4%B8%BB%E5%B9%B2%E9%81%93%E4%B8%8A%E9%81%AD%E6%9E%AA%E6%9D%80&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "许飞质问厉娜为什么要围剿她",
+          "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E8%B4%A8%E9%97%AE%E5%8E%89%E5%A8%9C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%9B%B4%E5%89%BF%E5%A5%B9&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "高铁2分钟水下穿长江",
+          "url": "https://www.baidu.com/s?wd=%E9%AB%98%E9%93%812%E5%88%86%E9%92%9F%E6%B0%B4%E4%B8%8B%E7%A9%BF%E9%95%BF%E6%B1%9F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "烟台科技学院 师生互扇巴掌",
+          "url": "https://www.baidu.com/s?wd=%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2+%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "抢跑胖东来 郑州酒店老板们杀疯了",
+          "url": "https://www.baidu.com/s?wd=%E6%8A%A2%E8%B7%91%E8%83%96%E4%B8%9C%E6%9D%A5+%E9%83%91%E5%B7%9E%E9%85%92%E5%BA%97%E8%80%81%E6%9D%BF%E4%BB%AC%E6%9D%80%E7%96%AF%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中央定调 事关你的钱包",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83+%E4%BA%8B%E5%85%B3%E4%BD%A0%E7%9A%84%E9%92%B1%E5%8C%85&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "复联5主演来华宣传 钢铁侠现身",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%8D%E8%81%945%E4%B8%BB%E6%BC%94%E6%9D%A5%E5%8D%8E%E5%AE%A3%E4%BC%A0+%E9%92%A2%E9%93%81%E4%BE%A0%E7%8E%B0%E8%BA%AB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "国医大师许润三逝世 享年100岁",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8C%BB%E5%A4%A7%E5%B8%88%E8%AE%B8%E6%B6%A6%E4%B8%89%E9%80%9D%E4%B8%96+%E4%BA%AB%E5%B9%B4100%E5%B2%81&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "辞退互扇耳光老师舆论为何不买账",
+          "url": "https://www.baidu.com/s?wd=%E8%BE%9E%E9%80%80%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%80%81%E5%B8%88%E8%88%86%E8%AE%BA%E4%B8%BA%E4%BD%95%E4%B8%8D%E4%B9%B0%E8%B4%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "凭什么要我来证明“我的睫毛是我的”",
+          "url": "https://www.baidu.com/s?wd=%E5%87%AD%E4%BB%80%E4%B9%88%E8%A6%81%E6%88%91%E6%9D%A5%E8%AF%81%E6%98%8E%E2%80%9C%E6%88%91%E7%9A%84%E7%9D%AB%E6%AF%9B%E6%98%AF%E6%88%91%E7%9A%84%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "A股大手笔“红包雨”要来了",
+          "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E5%A4%A7%E6%89%8B%E7%AC%94%E2%80%9C%E7%BA%A2%E5%8C%85%E9%9B%A8%E2%80%9D%E8%A6%81%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“打飞的”上下班的时代要来了吗",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%89%93%E9%A3%9E%E7%9A%84%E2%80%9D%E4%B8%8A%E4%B8%8B%E7%8F%AD%E7%9A%84%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "Kindle越卖越贵 年轻人为何买单",
+          "url": "https://www.baidu.com/s?wd=Kindle%E8%B6%8A%E5%8D%96%E8%B6%8A%E8%B4%B5+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "员工工区喝奶茶罚2000 公司：为了健康",
+          "url": "https://www.baidu.com/s?wd=%E5%91%98%E5%B7%A5%E5%B7%A5%E5%8C%BA%E5%96%9D%E5%A5%B6%E8%8C%B6%E7%BD%9A2000+%E5%85%AC%E5%8F%B8%EF%BC%9A%E4%B8%BA%E4%BA%86%E5%81%A5%E5%BA%B7&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "DeepSeek计划明年2月初前提交IPO文件",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E8%AE%A1%E5%88%92%E6%98%8E%E5%B9%B42%E6%9C%88%E5%88%9D%E5%89%8D%E6%8F%90%E4%BA%A4IPO%E6%96%87%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "镇政府被指拖欠44万米面款超四年",
+          "url": "https://www.baidu.com/s?wd=%E9%95%87%E6%94%BF%E5%BA%9C%E8%A2%AB%E6%8C%87%E6%8B%96%E6%AC%A044%E4%B8%87%E7%B1%B3%E9%9D%A2%E6%AC%BE%E8%B6%85%E5%9B%9B%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "LEV TE",
+          "url": "https://search.bilibili.com/all?keyword=LEV%20TE"
+        },
+        {
+          "title": "第一视角看复联5上海见面会",
+          "url": "https://search.bilibili.com/all?keyword=%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92%E7%9C%8B%E5%A4%8D%E8%81%945%E4%B8%8A%E6%B5%B7%E8%A7%81%E9%9D%A2%E4%BC%9A"
+        },
+        {
+          "title": "外媒称DeepSeek正筹划上市",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%96%E5%AA%92%E7%A7%B0DeepSeek%E6%AD%A3%E7%AD%B9%E5%88%92%E4%B8%8A%E5%B8%82"
+        },
+        {
+          "title": "新加坡Major G2战胜NIP",
+          "url": "https://search.bilibili.com/all?keyword=%E6%96%B0%E5%8A%A0%E5%9D%A1Major%20G2%E6%88%98%E8%83%9CNIP"
+        },
+        {
+          "title": "珠海航展上的模型都是真的吗",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%B8%8A%E7%9A%84%E6%A8%A1%E5%9E%8B%E9%83%BD%E6%98%AF%E7%9C%9F%E7%9A%84%E5%90%97"
+        },
+        {
+          "title": "特朗普家族为何盯上体育生意",
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%B6%E6%97%8F%E4%B8%BA%E4%BD%95%E7%9B%AF%E4%B8%8A%E4%BD%93%E8%82%B2%E7%94%9F%E6%84%8F"
+        },
+        {
+          "title": "FUT NAVI",
+          "url": "https://search.bilibili.com/all?keyword=FUT%20NAVI"
+        },
+        {
+          "title": "四六级必考词汇预测",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9B%9B%E5%85%AD%E7%BA%A7%E5%BF%85%E8%80%83%E8%AF%8D%E6%B1%87%E9%A2%84%E6%B5%8B"
+        },
+        {
+          "title": "复联5独家片段观感符合预期吗",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E7%8B%AC%E5%AE%B6%E7%89%87%E6%AE%B5%E8%A7%82%E6%84%9F%E7%AC%A6%E5%90%88%E9%A2%84%E6%9C%9F%E5%90%97"
+        },
+        {
+          "title": "假如大肥鱼进入宝可梦世界",
+          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E5%A4%A7%E8%82%A5%E9%B1%BC%E8%BF%9B%E5%85%A5%E5%AE%9D%E5%8F%AF%E6%A2%A6%E4%B8%96%E7%95%8C"
+        },
+        {
+          "title": "原神冰之女皇角色PV",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E8%A7%92%E8%89%B2PV"
+        },
+        {
+          "title": "把年轻人的大集搬进村给老人",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8A%8A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%A4%A7%E9%9B%86%E6%90%AC%E8%BF%9B%E6%9D%91%E7%BB%99%E8%80%81%E4%BA%BA"
+        },
+        {
+          "title": "假如沈腾在霍格沃茨上课",
+          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E5%9C%A8%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8%E4%B8%8A%E8%AF%BE"
+        },
+        {
+          "title": "战术复盘张本智和险胜林昀儒",
+          "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E6%9C%AF%E5%A4%8D%E7%9B%98%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C%E9%99%A9%E8%83%9C%E6%9E%97%E6%98%80%E5%84%92"
+        },
+        {
+          "title": "影视飓风去了一趟老家",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E5%8E%BB%E4%BA%86%E4%B8%80%E8%B6%9F%E8%80%81%E5%AE%B6"
+        },
+        {
+          "title": "谷歌AI攻克数学难题展现何种能力",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B"
+        },
+        {
+          "title": "山歌版巴啦啦小魔仙",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B1%B1%E6%AD%8C%E7%89%88%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99"
+        },
+        {
+          "title": "真人手搓演绎非凡之爱",
+          "url": "https://search.bilibili.com/all?keyword=%E7%9C%9F%E4%BA%BA%E6%89%8B%E6%90%93%E6%BC%94%E7%BB%8E%E9%9D%9E%E5%87%A1%E4%B9%8B%E7%88%B1"
+        },
+        {
+          "title": "爆笑盘点2026年度十大烂片",
+          "url": "https://search.bilibili.com/all?keyword=%E7%88%86%E7%AC%91%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E7%83%82%E7%89%87"
+        },
+        {
+          "title": "真人翻跳天下第一好",
+          "url": "https://search.bilibili.com/all?keyword=%E7%9C%9F%E4%BA%BA%E7%BF%BB%E8%B7%B3%E5%A4%A9%E4%B8%8B%E7%AC%AC%E4%B8%80%E5%A5%BD"
+        },
+        {
+          "title": "陈梦回忆巴黎奥运女单决赛",
+          "url": "https://search.bilibili.com/all?keyword=%E9%99%88%E6%A2%A6%E5%9B%9E%E5%BF%86%E5%B7%B4%E9%BB%8E%E5%A5%A5%E8%BF%90%E5%A5%B3%E5%8D%95%E5%86%B3%E8%B5%9B"
+        },
+        {
+          "title": "麻枝准经典歌曲回顾",
+          "url": "https://search.bilibili.com/all?keyword=%E9%BA%BB%E6%9E%9D%E5%87%86%E7%BB%8F%E5%85%B8%E6%AD%8C%E6%9B%B2%E5%9B%9E%E9%A1%BE"
+        },
+        {
+          "title": "复仇者联盟灭建国版",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F%E7%81%AD%E5%BB%BA%E5%9B%BD%E7%89%88"
+        },
+        {
+          "title": "papi酱热烈欢迎梁咏琪",
+          "url": "https://search.bilibili.com/all?keyword=papi%E9%85%B1%E7%83%AD%E7%83%88%E6%AC%A2%E8%BF%8E%E6%A2%81%E5%92%8F%E7%90%AA"
+        },
+        {
+          "title": "鸣潮新版本情报解析",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%96%B0%E7%89%88%E6%9C%AC%E6%83%85%E6%8A%A5%E8%A7%A3%E6%9E%90"
+        },
+        {
+          "title": "原神冰之女皇详细评测",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E8%AF%A6%E7%BB%86%E8%AF%84%E6%B5%8B"
+        },
+        {
+          "title": "星布谷地沐雪季PV",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%B2%90%E9%9B%AA%E5%AD%A3PV"
+        },
+        {
+          "title": "食贫道对谈台大教授",
+          "url": "https://search.bilibili.com/all?keyword=%E9%A3%9F%E8%B4%AB%E9%81%93%E5%AF%B9%E8%B0%88%E5%8F%B0%E5%A4%A7%E6%95%99%E6%8E%88"
+        },
+        {
+          "title": "三角洲季中更新速览",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E5%AD%A3%E4%B8%AD%E6%9B%B4%E6%96%B0%E9%80%9F%E8%A7%88"
+        },
+        {
+          "title": "原神达妮卡角色PV",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E8%BE%BE%E5%A6%AE%E5%8D%A1%E8%A7%92%E8%89%B2PV"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "The internet needs new locks. Don't let NSA pick them",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+        },
+        {
+          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "url": "https://twitter.com/i/trending/2130681329087906197"
+        },
+        {
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+        },
+        {
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/"
+        },
+        {
+          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+          "url": "https://olo-desktop.com/"
+        },
+        {
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+        },
+        {
+          "title": "Run iOS 27 as an App on Android",
+          "url": "https://github.com/tiann/iDroid"
+        },
+        {
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+        },
+        {
+          "title": ".NET Framework flaw lets unauthenticated attackers run code",
+          "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+        },
+        {
+          "title": "GPUI Has Its Own Repository",
+          "url": "https://zed.dev/blog/gpui-own-repository"
+        },
+        {
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "url": "https://github.com/facebookresearch/universal-brain"
+        },
+        {
+          "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+          "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
+        },
+        {
+          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+        },
+        {
+          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+        },
+        {
+          "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+          "url": "https://maccus.fr/en/theta-danish-social-network/"
+        },
+        {
+          "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
+        },
+        {
+          "title": "Toaster – Turns whatever’s playing into live Strudel code",
+          "url": "https://toaster.locust.lol"
+        },
+        {
+          "title": "Oil Wells Hidden in Plain Sight in L.A",
+          "url": "https://lamag.com/technology/hidden-oil-wells/"
+        },
+        {
+          "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+          "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html"
+        },
+        {
+          "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+          "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work"
+        },
+        {
+          "title": "Apple tests locking iPhone apps over missed device payments",
+          "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+        },
+        {
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
+        },
+        {
+          "title": "Stolen ebike recovery, the FLIT way",
+          "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/"
+        },
+        {
+          "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+          "url": "https://github.com/apple-aiml-research/ml-simplefold"
+        },
+        {
+          "title": "A better description of LSM trees",
+          "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+        },
+        {
+          "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+          "url": "https://causisresearch.com/notes/odes-in-constant-memory/"
+        },
+        {
+          "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+          "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
+        },
+        {
+          "title": "Fighting Dinos (website for kids from the American Museum of Natural History)",
+          "url": "https://www.amnh.org/explore/ology/paleontology/fighting-dinos2"
+        },
+        {
+          "title": "Oranges (2002)",
+          "url": "https://zefrank.com/oranges/"
+        },
+        {
+          "title": "How to Cite a Fried Egg",
+          "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# 今日最值得关注：AI 独角兽冲刺 IPO、中央延续国补、巴西市长遇害等八大热点\n## AI 与科技\n- **DeepSeek 拟 2 月初提交 IPO**：中国大模型独角兽冲刺上市，将成 AI 赛道风向标。\n- **Meta 发布通用大脑模型**：单一编码器兼容五种脑机接口，推动神经科学与 AI 深度融合。\n- **Theta 基础模型权重训练**：开创“权重空间”训练范式，或大幅降低大模型训练成本。\n## 政策与经济\n- **中央定调明年继续国补**：财政持续发力稳消费，家电汽车等受惠板块利好。\n- **适当提高退休人员基本养老金**：养老金上调落地，缓解老龄化群体收入压力。\n- **A股大手笔红包雨将至**：上市公司分红潮来袭，提振市场信心。\n## 国际与安全\n- **巴西市长晨练遭枪杀**：巴西政治暴力升级，引发地区治安担忧。\n- **Cisco 邮件网关未授权 RCE 被利用**：企业级安全设备现高危漏洞，需紧急打补丁。",
+  "en": "# Top picks today: AI unicorn eyes IPO, China extends subsidies, Brazilian mayor killed, plus eight key stories\n## AI & Tech\n- **DeepSeek plans early‑Feb IPO filing**: China’s LLM unicorn heads to market, setting the tone for AI sector.\n- **Meta releases universal brain model**: One encoder supports five brain‑computer interfaces, merging neuroscience with AI.\n- **Theta foundation model trains on weights directly**: New “weight‑space” paradigm could slash large‑model training cost.\n## Policy & Economy\n- **Central govt extends subsidies into next year**: Fiscal stimulus continues, boosting appliances and auto sectors.\n- **Basic pension raised for retirees**: Pension hike eases income pressure on aging population.\n- **A‑share dividend wave approaching**: Massive payouts from listed firms lift market sentiment.\n## International & Security\n- **Brazilian mayor shot during morning jog**: Political violence spikes, raising security alarms.\n- **Cisco email gateway unauthenticated RCE exploited**: Critical flaw in enterprise gear demands immediate patching."
+}

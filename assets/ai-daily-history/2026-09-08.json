@@ -1,0 +1,384 @@
+{
+  "date": "2026-09-08",
+  "updatedAt": "2026-09-08T10:24:37+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "中国元首外交的思想启迪",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E6%80%9D%E6%83%B3%E5%90%AF%E8%BF%AA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文实现千万分之一概率事件",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E5%AE%9E%E7%8E%B0%E5%8D%83%E4%B8%87%E5%88%86%E4%B9%8B%E4%B8%80%E6%A6%82%E7%8E%87%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "网红宣称捐款百万实际只捐1元",
+          "url": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E5%AE%A3%E7%A7%B0%E6%8D%90%E6%AC%BE%E7%99%BE%E4%B8%87%E5%AE%9E%E9%99%85%E5%8F%AA%E6%8D%901%E5%85%83&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“学成了 希望你们能够回来”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%AD%A6%E6%88%90%E4%BA%86+%E5%B8%8C%E6%9C%9B%E4%BD%A0%E4%BB%AC%E8%83%BD%E5%A4%9F%E5%9B%9E%E6%9D%A5%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "人民日报谈“葫芦娃爷爷”摘下葫芦",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%B0%88%E2%80%9C%E8%91%AB%E8%8A%A6%E5%A8%83%E7%88%B7%E7%88%B7%E2%80%9D%E6%91%98%E4%B8%8B%E8%91%AB%E8%8A%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "赵一鸣致歉 承诺称错赔十倍",
+          "url": "https://www.baidu.com/s?wd=%E8%B5%B5%E4%B8%80%E9%B8%A3%E8%87%B4%E6%AD%89+%E6%89%BF%E8%AF%BA%E7%A7%B0%E9%94%99%E8%B5%94%E5%8D%81%E5%80%8D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "冯小刚《抓特务》口碑逆袭",
+          "url": "https://www.baidu.com/s?wd=%E5%86%AF%E5%B0%8F%E5%88%9A%E3%80%8A%E6%8A%93%E7%89%B9%E5%8A%A1%E3%80%8B%E5%8F%A3%E7%A2%91%E9%80%86%E8%A2%AD&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "花8200元买古驰鞋 穿不到5次就破了",
+          "url": "https://www.baidu.com/s?wd=%E8%8A%B18200%E5%85%83%E4%B9%B0%E5%8F%A4%E9%A9%B0%E9%9E%8B+%E7%A9%BF%E4%B8%8D%E5%88%B05%E6%AC%A1%E5%B0%B1%E7%A0%B4%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "物业回应禁止新能源车进地库：怕爆炸",
+          "url": "https://www.baidu.com/s?wd=%E7%89%A9%E4%B8%9A%E5%9B%9E%E5%BA%94%E7%A6%81%E6%AD%A2%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E8%BF%9B%E5%9C%B0%E5%BA%93%EF%BC%9A%E6%80%95%E7%88%86%E7%82%B8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "华为新三折叠内部结构首拆",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E6%96%B0%E4%B8%89%E6%8A%98%E5%8F%A0%E5%86%85%E9%83%A8%E7%BB%93%E6%9E%84%E9%A6%96%E6%8B%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "黄渤回应“家门口骑车锁骨骨折”",
+          "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%B8%A4%E5%9B%9E%E5%BA%94%E2%80%9C%E5%AE%B6%E9%97%A8%E5%8F%A3%E9%AA%91%E8%BD%A6%E9%94%81%E9%AA%A8%E9%AA%A8%E6%8A%98%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "江西遂川万安这些涉灾信息不实",
+          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%A5%BF%E9%81%82%E5%B7%9D%E4%B8%87%E5%AE%89%E8%BF%99%E4%BA%9B%E6%B6%89%E7%81%BE%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "小米汽车最便宜车型出炉",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E6%9C%80%E4%BE%BF%E5%AE%9C%E8%BD%A6%E5%9E%8B%E5%87%BA%E7%82%89&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "雷军展示“折叠机的坟场”",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%B1%95%E7%A4%BA%E2%80%9C%E6%8A%98%E5%8F%A0%E6%9C%BA%E7%9A%84%E5%9D%9F%E5%9C%BA%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "华为、小米、苹果对决“万元机”",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E3%80%81%E5%B0%8F%E7%B1%B3%E3%80%81%E8%8B%B9%E6%9E%9C%E5%AF%B9%E5%86%B3%E2%80%9C%E4%B8%87%E5%85%83%E6%9C%BA%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "测试卡车与收集数据车相撞致5死",
+          "url": "https://www.baidu.com/s?wd=%E6%B5%8B%E8%AF%95%E5%8D%A1%E8%BD%A6%E4%B8%8E%E6%94%B6%E9%9B%86%E6%95%B0%E6%8D%AE%E8%BD%A6%E7%9B%B8%E6%92%9E%E8%87%B45%E6%AD%BB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "偷拍未公开战机 国安部披露案件详情",
+          "url": "https://www.baidu.com/s?wd=%E5%81%B7%E6%8B%8D%E6%9C%AA%E5%85%AC%E5%BC%80%E6%88%98%E6%9C%BA+%E5%9B%BD%E5%AE%89%E9%83%A8%E6%8A%AB%E9%9C%B2%E6%A1%88%E4%BB%B6%E8%AF%A6%E6%83%85&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "女篮世界杯中国队大比分击败意大利",
+          "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%AF%AE%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%AD%E5%9B%BD%E9%98%9F%E5%A4%A7%E6%AF%94%E5%88%86%E5%87%BB%E8%B4%A5%E6%84%8F%E5%A4%A7%E5%88%A9&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "特斯拉限时降价惹怒新车主",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E9%99%90%E6%97%B6%E9%99%8D%E4%BB%B7%E6%83%B9%E6%80%92%E6%96%B0%E8%BD%A6%E4%B8%BB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "6G手机要来了",
+          "url": "https://www.baidu.com/s?wd=6G%E6%89%8B%E6%9C%BA%E8%A6%81%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "钧正平评郭德纲篡改抗战歌曲事件",
+          "url": "https://www.baidu.com/s?wd=%E9%92%A7%E6%AD%A3%E5%B9%B3%E8%AF%84%E9%83%AD%E5%BE%B7%E7%BA%B2%E7%AF%A1%E6%94%B9%E6%8A%97%E6%88%98%E6%AD%8C%E6%9B%B2%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "美军新式“军服”设计公布！舆论惊了",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%96%B0%E5%BC%8F%E2%80%9C%E5%86%9B%E6%9C%8D%E2%80%9D%E8%AE%BE%E8%AE%A1%E5%85%AC%E5%B8%83%EF%BC%81%E8%88%86%E8%AE%BA%E6%83%8A%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "偶像剧宣发 软色情",
+          "url": "https://www.baidu.com/s?wd=%E5%81%B6%E5%83%8F%E5%89%A7%E5%AE%A3%E5%8F%91+%E8%BD%AF%E8%89%B2%E6%83%85&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "曝井柏然刘雯已领证",
+          "url": "https://www.baidu.com/s?wd=%E6%9B%9D%E4%BA%95%E6%9F%8F%E7%84%B6%E5%88%98%E9%9B%AF%E5%B7%B2%E9%A2%86%E8%AF%81&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "折叠机“三国杀”大战来了",
+          "url": "https://www.baidu.com/s?wd=%E6%8A%98%E5%8F%A0%E6%9C%BA%E2%80%9C%E4%B8%89%E5%9B%BD%E6%9D%80%E2%80%9D%E5%A4%A7%E6%88%98%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "雷军“哭诉”：内存实在太贵",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E2%80%9C%E5%93%AD%E8%AF%89%E2%80%9D%EF%BC%9A%E5%86%85%E5%AD%98%E5%AE%9E%E5%9C%A8%E5%A4%AA%E8%B4%B5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文逆转震惊美网",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E9%80%86%E8%BD%AC%E9%9C%87%E6%83%8A%E7%BE%8E%E7%BD%91&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "雷军发布小米迄今最贵手机",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E5%8F%91%E5%B8%83%E5%B0%8F%E7%B1%B3%E8%BF%84%E4%BB%8A%E6%9C%80%E8%B4%B5%E6%89%8B%E6%9C%BA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文将战现役世界第2",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E5%B0%86%E6%88%98%E7%8E%B0%E5%BD%B9%E4%B8%96%E7%95%8C%E7%AC%AC2&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "郑钦文模仿蜘蛛侠庆祝",
+          "url": "https://www.baidu.com/s?wd=%E9%83%91%E9%92%A6%E6%96%87%E6%A8%A1%E4%BB%BF%E8%9C%98%E8%9B%9B%E4%BE%A0%E5%BA%86%E7%A5%9D&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "NIP官宣Hoya离队",
+          "url": "https://search.bilibili.com/all?keyword=NIP%E5%AE%98%E5%AE%A3Hoya%E7%A6%BB%E9%98%9F"
+        },
+        {
+          "title": "如何看待赴港追星被取消低保",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%B5%B4%E6%B8%AF%E8%BF%BD%E6%98%9F%E8%A2%AB%E5%8F%96%E6%B6%88%E4%BD%8E%E4%BF%9D"
+        },
+        {
+          "title": "郑钦文重返美网八强",
+          "url": "https://search.bilibili.com/all?keyword=%E9%83%91%E9%92%A6%E6%96%87%E9%87%8D%E8%BF%94%E7%BE%8E%E7%BD%91%E5%85%AB%E5%BC%BA"
+        },
+        {
+          "title": "UP主手搓黑洞大小对比",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%89%8B%E6%90%93%E9%BB%91%E6%B4%9E%E5%A4%A7%E5%B0%8F%E5%AF%B9%E6%AF%94"
+        },
+        {
+          "title": "BLAST波尔图决赛抽象合集",
+          "url": "https://search.bilibili.com/all?keyword=BLAST%E6%B3%A2%E5%B0%94%E5%9B%BE%E5%86%B3%E8%B5%9B%E6%8A%BD%E8%B1%A1%E5%90%88%E9%9B%86"
+        },
+        {
+          "title": "小米N90实车抢先深度体验",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E7%B1%B3N90%E5%AE%9E%E8%BD%A6%E6%8A%A2%E5%85%88%E6%B7%B1%E5%BA%A6%E4%BD%93%E9%AA%8C"
+        },
+        {
+          "title": "为何美国反对修改世界地图",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BD%95%E7%BE%8E%E5%9B%BD%E5%8F%8D%E5%AF%B9%E4%BF%AE%E6%94%B9%E4%B8%96%E7%95%8C%E5%9C%B0%E5%9B%BE"
+        },
+        {
+          "title": "当你来到了最差的学校",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%93%E4%BD%A0%E6%9D%A5%E5%88%B0%E4%BA%86%E6%9C%80%E5%B7%AE%E7%9A%84%E5%AD%A6%E6%A0%A1"
+        },
+        {
+          "title": "小学生开学第一课",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%AD%A6%E7%94%9F%E5%BC%80%E5%AD%A6%E7%AC%AC%E4%B8%80%E8%AF%BE"
+        },
+        {
+          "title": "淘金热为什么没让非洲富起来",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B7%98%E9%87%91%E7%83%AD%E4%B8%BA%E4%BB%80%E4%B9%88%E6%B2%A1%E8%AE%A9%E9%9D%9E%E6%B4%B2%E5%AF%8C%E8%B5%B7%E6%9D%A5"
+        },
+        {
+          "title": "张雪机车法国站第二回合季军",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%A0%E9%9B%AA%E6%9C%BA%E8%BD%A6%E6%B3%95%E5%9B%BD%E7%AB%99%E7%AC%AC%E4%BA%8C%E5%9B%9E%E5%90%88%E5%AD%A3%E5%86%9B"
+        },
+        {
+          "title": "华强买瓜但死神来了",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%8E%E5%BC%BA%E4%B9%B0%E7%93%9C%E4%BD%86%E6%AD%BB%E7%A5%9E%E6%9D%A5%E4%BA%86"
+        },
+        {
+          "title": "全球变暖如何影响你我",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E7%90%83%E5%8F%98%E6%9A%96%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91"
+        },
+        {
+          "title": "农民工UP主登上新闻报道",
+          "url": "https://search.bilibili.com/all?keyword=%E5%86%9C%E6%B0%91%E5%B7%A5UP%E4%B8%BB%E7%99%BB%E4%B8%8A%E6%96%B0%E9%97%BB%E6%8A%A5%E9%81%93"
+        },
+        {
+          "title": "UP主挑战搬空汉堡王",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%8C%91%E6%88%98%E6%90%AC%E7%A9%BA%E6%B1%89%E5%A0%A1%E7%8E%8B"
+        },
+        {
+          "title": "机械臂为啥没人要了",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9C%BA%E6%A2%B0%E8%87%82%E4%B8%BA%E5%95%A5%E6%B2%A1%E4%BA%BA%E8%A6%81%E4%BA%86"
+        },
+        {
+          "title": "AI冲击下的印度外包如何就业",
+          "url": "https://search.bilibili.com/all?keyword=AI%E5%86%B2%E5%87%BB%E4%B8%8B%E7%9A%84%E5%8D%B0%E5%BA%A6%E5%A4%96%E5%8C%85%E5%A6%82%E4%BD%95%E5%B0%B1%E4%B8%9A"
+        },
+        {
+          "title": "北方这波降温有多猛",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8C%97%E6%96%B9%E8%BF%99%E6%B3%A2%E9%99%8D%E6%B8%A9%E6%9C%89%E5%A4%9A%E7%8C%9B"
+        },
+        {
+          "title": "GPT-6通关羊了个羊",
+          "url": "https://search.bilibili.com/all?keyword=GPT-6%E9%80%9A%E5%85%B3%E7%BE%8A%E4%BA%86%E4%B8%AA%E7%BE%8A"
+        },
+        {
+          "title": "印度为何频发泄密事件",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%B0%E5%BA%A6%E4%B8%BA%E4%BD%95%E9%A2%91%E5%8F%91%E6%B3%84%E5%AF%86%E4%BA%8B%E4%BB%B6"
+        },
+        {
+          "title": "百万英镑PVZ版本",
+          "url": "https://search.bilibili.com/all?keyword=%E7%99%BE%E4%B8%87%E8%8B%B1%E9%95%91PVZ%E7%89%88%E6%9C%AC"
+        },
+        {
+          "title": "UP主和网恋奔现的美国女孩求婚",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%92%8C%E7%BD%91%E6%81%8B%E5%A5%94%E7%8E%B0%E7%9A%84%E7%BE%8E%E5%9B%BD%E5%A5%B3%E5%AD%A9%E6%B1%82%E5%A9%9A"
+        },
+        {
+          "title": "迪迦奥特曼30岁了",
+          "url": "https://search.bilibili.com/all?keyword=%E8%BF%AA%E8%BF%A6%E5%A5%A5%E7%89%B9%E6%9B%BC30%E5%B2%81%E4%BA%86"
+        },
+        {
+          "title": "F1哈贾尔继续缺席西班牙站",
+          "url": "https://search.bilibili.com/all?keyword=F1%E5%93%88%E8%B4%BE%E5%B0%94%E7%BB%A7%E7%BB%AD%E7%BC%BA%E5%B8%AD%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AB%99"
+        },
+        {
+          "title": "STN评科隆展的中国游戏",
+          "url": "https://search.bilibili.com/all?keyword=STN%E8%AF%84%E7%A7%91%E9%9A%86%E5%B1%95%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%B8%B8%E6%88%8F"
+        },
+        {
+          "title": "终末地1.5基建深度玩法",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B01.5%E5%9F%BA%E5%BB%BA%E6%B7%B1%E5%BA%A6%E7%8E%A9%E6%B3%95"
+        },
+        {
+          "title": "一张地图何以引发国际对峙",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E5%BC%A0%E5%9C%B0%E5%9B%BE%E4%BD%95%E4%BB%A5%E5%BC%95%E5%8F%91%E5%9B%BD%E9%99%85%E5%AF%B9%E5%B3%99"
+        },
+        {
+          "title": "绿龙BLAST波尔图夺冠",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%BF%E9%BE%99BLAST%E6%B3%A2%E5%B0%94%E5%9B%BE%E5%A4%BA%E5%86%A0"
+        },
+        {
+          "title": "唐国强开视频播客啦",
+          "url": "https://search.bilibili.com/all?keyword=%E5%94%90%E5%9B%BD%E5%BC%BA%E5%BC%80%E8%A7%86%E9%A2%91%E6%92%AD%E5%AE%A2%E5%95%A6"
+        },
+        {
+          "title": "三角洲鼬鼠套件93R全面解析",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%A7%92%E6%B4%B2%E9%BC%AC%E9%BC%A0%E5%A5%97%E4%BB%B693R%E5%85%A8%E9%9D%A2%E8%A7%A3%E6%9E%90"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Keep Our Servers Running",
+          "url": "https://blog.archive.org/2026/09/01/keep-our-servers-running-your-recurring-donation-goes-3x-this-september/"
+        },
+        {
+          "title": "216M Spy TVs – The LG Smart TV Problem [video]",
+          "url": "https://www.youtube.com/watch?v=6IFVTcM28KA"
+        },
+        {
+          "title": "bzip3",
+          "url": "https://github.com/iczelia/bzip3"
+        },
+        {
+          "title": "WeatherNext 3",
+          "url": "https://deepmind.google/science/weathernext/"
+        },
+        {
+          "title": "Caltech Mathathon – first hackathon ever devoted to research level mathematics",
+          "url": "https://mathathonchallenge.com/index.html"
+        },
+        {
+          "title": "Watch Los Angeles get built, one building at a time (1880–2026)",
+          "url": "https://lax-skyline.parcelscope.net/"
+        },
+        {
+          "title": "Simple Is Not Small",
+          "url": "https://jyn.dev/simple-is-not-the-same-as-small/"
+        },
+        {
+          "title": "Live map of public transport in Belgium",
+          "url": "https://openbaarvervoerbelgie.be/"
+        },
+        {
+          "title": "This Month in Ladybird – August 2026",
+          "url": "https://ladybird.org/newsletter/2026-08-31/"
+        },
+        {
+          "title": "Trusting-Trust Attack against an Entire Linux Distribution",
+          "url": "https://arxiv.org/abs/2607.24888"
+        },
+        {
+          "title": "Scientists observe Einstein's gravity in the quantum world",
+          "url": "https://www.ox.ac.uk/news/2026-08-28-scientists-observe-einsteins-gravity-in-the-quantum-world"
+        },
+        {
+          "title": "Icy Moons Are Ocean Worlds",
+          "url": "https://mceglowski.substack.com/p/icy-moons-are-ocean-worlds"
+        },
+        {
+          "title": "Decoding the NEC V20 Microcode",
+          "url": "https://martypc.blogspot.com/2026/09/decoding-nec-v20-microcode.html"
+        },
+        {
+          "title": "Show HN: Stuxnet – A reconstructed source code of the infamous cyber-weapon",
+          "url": "https://github.com/Sadpainy/Stuxnet"
+        },
+        {
+          "title": "Leaving VMware just got harder after Broadcom pulled VDDK downloads",
+          "url": "https://www.virtualizationhowto.com/2026/09/leaving-vmware-just-got-harder-after-broadcom-pulled-vddk-downloads/"
+        },
+        {
+          "title": "TALA Is Open-Source",
+          "url": "https://d2lang.com/blog/tala-is-open-source/"
+        },
+        {
+          "title": "The Dataflow Model Revisited",
+          "url": "https://www.vldb.org/pvldb/volumes/19/paper/The%20Dataflow%20Model%20Revisited"
+        },
+        {
+          "title": "I've factored the RSA keys of a Certificate Authority from the 90s",
+          "url": "https://mcpherrin.ca/2026/09/07/rsa.html"
+        },
+        {
+          "title": "Finding a bug in Dummit and Foote's Abstract Algebra",
+          "url": "https://kallus.org/blog/dummit_and_foote.html"
+        },
+        {
+          "title": "Whistle Synth Mac App",
+          "url": "https://www.jefftk.com/p/whistle-synth-mac-app"
+        },
+        {
+          "title": "Working on Economics with Fable 5",
+          "url": "https://wilsoniumite.com/2026/08/03/working-on-economics-with-fable-5/"
+        },
+        {
+          "title": "Show HN: Interactive Tree of Life",
+          "url": "https://ptree.org/"
+        },
+        {
+          "title": "Show HN: I built an aesthetically pleasing puzzle",
+          "url": "https://jigsawhaiku.com/"
+        },
+        {
+          "title": "Methods for Random Gradients (2024)",
+          "url": "https://justinjay.wang/methods-for-random-gradients/"
+        },
+        {
+          "title": "Disconnect your LG television from the internet, now",
+          "url": "https://appleinsider.com/articles/26/09/07/disconnect-your-lg-television-from-the-internet-now"
+        },
+        {
+          "title": "Macbeth and His Problems",
+          "url": "https://porticoquarterly.com/essay/macbeth-and-his-problems/"
+        },
+        {
+          "title": "She Also Found It at the Movies",
+          "url": "https://hedgehogreview.com/web-features/thr/posts/she-also-found-it-at-the-movies"
+        },
+        {
+          "title": "John Margolies' Photographs of Roadside America",
+          "url": "https://publicdomainreview.org/collection/john-margolies-photographs-of-roadside-america/"
+        },
+        {
+          "title": "Jellyfin 12.0",
+          "url": "https://jellyfin.org/posts/jellyfin-release-12.0/"
+        },
+        {
+          "title": "Colorlight 5A-75B: A dive into a popular low-cost ECP5 (FPGA) development board",
+          "url": "https://blog.yosyshq.com/p/colorlight-part-1/"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# 今日科技产品频发：华为折叠屏内部结构首曝，小米汽车亲民版上市，特斯拉降价引争议。\n## AI 与科技\n- **华为三折叠手机内部结构首拆**：揭示折叠屏技术最新突破，引发行业关注。\n- **6G手机商用前景分析**：预示下一代通信技术研发进展，影响未来手机形态。\n## 产品发布\n- **小米汽车最便宜车型发布**：亲民定价或将加速电动车普及，市场影响显著。\n- **雷军发布小米史上最贵手机**：旗舰定位提升，彰显小米向高端市场冲击。\n## 行业动向\n- **特斯拉限时降价引发车主不满**：价格策略波动凸显竞争加剧，可能影响品牌忠诚度。\n- **华为小米苹果万元机市场竞争**：三巨头在高价位段展开激烈博弈，格局值得观察。\n## 社会民生\n- **偷拍未公开战机案件详情披露**：涉及国家安全，提醒公众保密意识的重要性。\n- **测试卡车与数据车相撞致5人死亡**：暴露自动驾驶测试安全风险，监管需跟进。",
+  "en": "# Today's tech highlights: Huawei reveals triple‑fold phone internals, Xiaomi launches affordable EV, Tesla price cut sparks backlash.\n## AI & Tech\n- **Huawei triple‑fold phone internal structure teardown**: Reveals latest breakthrough in foldable screen tech, drawing industry attention.\n- **6G phone commercial prospects analysis**: Signals next‑gen communications R&D progress, shaping future handset design.\n## Product Launches\n- **Xiaomi launches most affordable car model**: Low‑price EV may accelerate mass adoption, marking significant market impact.\n- **Lei Jun unveils Xiaomi's highest‑priced smartphone**: Flagship push highlights Xiaomi's move into the premium segment.\n## Industry Trends\n- **Tesla temporary price cut sparks owner backlash**: Pricing volatility reflects intensifying competition and may affect brand loyalty.\n- **Huawei, Xiaomi, Apple battle over ten‑thousand‑yuan phones**: Three giants clash in the high‑price segment, a trend worth watching.\n## Society\n- **Undisclosed military aircraft spy case details disclosed**: Involves national security, underscoring the importance of confidentiality awareness.\n- **Test truck collides with data‑collection vehicle, five killed**: Exposes safety risks in autonomous‑vehicle testing, calling for stricter oversight."
+}

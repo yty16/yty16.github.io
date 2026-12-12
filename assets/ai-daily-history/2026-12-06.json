@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T13:09:17+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "坚定维护宪法权威和尊严",
+          "url": "https://www.baidu.com/s?wd=%E5%9D%9A%E5%AE%9A%E7%BB%B4%E6%8A%A4%E5%AE%AA%E6%B3%95%E6%9D%83%E5%A8%81%E5%92%8C%E5%B0%8A%E4%B8%A5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "物业是不是业主请来的“保姆”",
+          "url": "https://www.baidu.com/s?wd=%E7%89%A9%E4%B8%9A%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%9A%E4%B8%BB%E8%AF%B7%E6%9D%A5%E7%9A%84%E2%80%9C%E4%BF%9D%E5%A7%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "华裔男子被殴打致死 美国华人愤怒了",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB+%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "持续提升！“数”看中国经济活力",
+          "url": "https://www.baidu.com/s?wd=%E6%8C%81%E7%BB%AD%E6%8F%90%E5%8D%87%EF%BC%81%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%9B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "在泰国失联的英语老师已找到",
+          "url": "https://www.baidu.com/s?wd=%E5%9C%A8%E6%B3%B0%E5%9B%BD%E5%A4%B1%E8%81%94%E7%9A%84%E8%8B%B1%E8%AF%AD%E8%80%81%E5%B8%88%E5%B7%B2%E6%89%BE%E5%88%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "小学生手搓二年级语文课本",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%89%8B%E6%90%93%E4%BA%8C%E5%B9%B4%E7%BA%A7%E8%AF%AD%E6%96%87%E8%AF%BE%E6%9C%AC&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "1分钟了解吉坑隧道起火事故始末",
+          "url": "https://www.baidu.com/s?wd=1%E5%88%86%E9%92%9F%E4%BA%86%E8%A7%A3%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E5%A7%8B%E6%9C%AB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "北京下雪",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "张雪：世界冠军骑头驴也拿不了冠军",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%EF%BC%9A%E4%B8%96%E7%95%8C%E5%86%A0%E5%86%9B%E9%AA%91%E5%A4%B4%E9%A9%B4%E4%B9%9F%E6%8B%BF%E4%B8%8D%E4%BA%86%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "揭秘“南天门计划”未来战士",
+          "url": "https://www.baidu.com/s?wd=%E6%8F%AD%E7%A7%98%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E6%9C%AA%E6%9D%A5%E6%88%98%E5%A3%AB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "山东省考难度",
+          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83%E9%9A%BE%E5%BA%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“爷爷手写退货申请书”是剧本",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%88%B7%E7%88%B7%E6%89%8B%E5%86%99%E9%80%80%E8%B4%A7%E7%94%B3%E8%AF%B7%E4%B9%A6%E2%80%9D%E6%98%AF%E5%89%A7%E6%9C%AC&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "北方迎降雪强度最强一天",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E6%96%B9%E8%BF%8E%E9%99%8D%E9%9B%AA%E5%BC%BA%E5%BA%A6%E6%9C%80%E5%BC%BA%E4%B8%80%E5%A4%A9&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "42天1万5的月嫂被曝虐待婴儿",
+          "url": "https://www.baidu.com/s?wd=42%E5%A4%A91%E4%B8%875%E7%9A%84%E6%9C%88%E5%AB%82%E8%A2%AB%E6%9B%9D%E8%99%90%E5%BE%85%E5%A9%B4%E5%84%BF&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "薛之谦患疲劳性失聪 左耳几乎听不到",
+          "url": "https://www.baidu.com/s?wd=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%82%A3%E7%96%B2%E5%8A%B3%E6%80%A7%E5%A4%B1%E8%81%AA+%E5%B7%A6%E8%80%B3%E5%87%A0%E4%B9%8E%E5%90%AC%E4%B8%8D%E5%88%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "田曦薇李一桐 零互动",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90+%E9%9B%B6%E4%BA%92%E5%8A%A8&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "杨紫得知自己获奖满脸懵",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E7%B4%AB%E5%BE%97%E7%9F%A5%E8%87%AA%E5%B7%B1%E8%8E%B7%E5%A5%96%E6%BB%A1%E8%84%B8%E6%87%B5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "张雪深夜来新工厂声音哽咽：有家了",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%B7%B1%E5%A4%9C%E6%9D%A5%E6%96%B0%E5%B7%A5%E5%8E%82%E5%A3%B0%E9%9F%B3%E5%93%BD%E5%92%BD%EF%BC%9A%E6%9C%89%E5%AE%B6%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "阿勒泰鹅毛大雪竟然是地里长的",
+          "url": "https://www.baidu.com/s?wd=%E9%98%BF%E5%8B%92%E6%B3%B0%E9%B9%85%E6%AF%9B%E5%A4%A7%E9%9B%AA%E7%AB%9F%E7%84%B6%E6%98%AF%E5%9C%B0%E9%87%8C%E9%95%BF%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "珠海发布致全体市民的倡议书",
+          "url": "https://www.baidu.com/s?wd=%E7%8F%A0%E6%B5%B7%E5%8F%91%E5%B8%83%E8%87%B4%E5%85%A8%E4%BD%93%E5%B8%82%E6%B0%91%E7%9A%84%E5%80%A1%E8%AE%AE%E4%B9%A6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“南天门计划”新机型可原地垂直起飞",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E6%96%B0%E6%9C%BA%E5%9E%8B%E5%8F%AF%E5%8E%9F%E5%9C%B0%E5%9E%82%E7%9B%B4%E8%B5%B7%E9%A3%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "特朗普顺走台积电金铲",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E9%A1%BA%E8%B5%B0%E5%8F%B0%E7%A7%AF%E7%94%B5%E9%87%91%E9%93%B2&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "纽约万人游行为遇害华人厨师讨公道",
+          "url": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E4%B8%87%E4%BA%BA%E6%B8%B8%E8%A1%8C%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%AE%A8%E5%85%AC%E9%81%93&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "国务院安委会约谈福建泉州、山西太原",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E7%BA%A6%E8%B0%88%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E%E3%80%81%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "普京深情凝视列宁格勒号入水",
+          "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E6%B7%B1%E6%83%85%E5%87%9D%E8%A7%86%E5%88%97%E5%AE%81%E6%A0%BC%E5%8B%92%E5%8F%B7%E5%85%A5%E6%B0%B4&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "浙江省考图推 难",
+          "url": "https://www.baidu.com/s?wd=%E6%B5%99%E6%B1%9F%E7%9C%81%E8%80%83%E5%9B%BE%E6%8E%A8+%E9%9A%BE&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "吴宜泽首登斯诺克世界第一",
+          "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "腾讯为何致歉",
+          "url": "https://www.baidu.com/s?wd=%E8%85%BE%E8%AE%AF%E4%B8%BA%E4%BD%95%E8%87%B4%E6%AD%89&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "马航MH370今日重启搜寻",
+          "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "小米首家城市旗舰店一块玻璃10万",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B3%E9%A6%96%E5%AE%B6%E5%9F%8E%E5%B8%82%E6%97%97%E8%88%B0%E5%BA%97%E4%B8%80%E5%9D%97%E7%8E%BB%E7%92%8310%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "微博",
+      "items": [
+        {
+          "title": "北京下雪",
+          "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA"
+        },
+        {
+          "title": "省考",
+          "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83"
+        },
+        {
+          "title": "中国深空探测新突破",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4"
+        },
+        {
+          "title": "张凌赫跑过去和田曦薇合影",
+          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1"
+        },
+        {
+          "title": "山东省考",
+          "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83"
+        },
+        {
+          "title": "杨紫看胡歌眼神",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E7%9C%8B%E8%83%A1%E6%AD%8C%E7%9C%BC%E7%A5%9E"
+        },
+        {
+          "title": "北方大雪暴雪大暴雪来了",
+          "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E6%96%B9%E5%A4%A7%E9%9B%AA%E6%9A%B4%E9%9B%AA%E5%A4%A7%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86"
+        },
+        {
+          "title": "检察官称遭袭身亡华人厨师是自卫",
+          "url": "https://s.weibo.com/weibo?q=%E6%A3%80%E5%AF%9F%E5%AE%98%E7%A7%B0%E9%81%AD%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%98%AF%E8%87%AA%E5%8D%AB"
+        },
+        {
+          "title": "江苏省考 写不完",
+          "url": "https://s.weibo.com/weibo?q=%E6%B1%9F%E8%8B%8F%E7%9C%81%E8%80%83%20%E5%86%99%E4%B8%8D%E5%AE%8C"
+        },
+        {
+          "title": "四川省考 高分",
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E5%B7%9D%E7%9C%81%E8%80%83%20%E9%AB%98%E5%88%86"
+        },
+        {
+          "title": "郑州姑娘捐髓请假谎称生理期",
+          "url": "https://s.weibo.com/weibo?q=%E9%83%91%E5%B7%9E%E5%A7%91%E5%A8%98%E6%8D%90%E9%AB%93%E8%AF%B7%E5%81%87%E8%B0%8E%E7%A7%B0%E7%94%9F%E7%90%86%E6%9C%9F"
+        },
+        {
+          "title": "王橹杰点赞朱志鑫",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A9%B9%E6%9D%B0%E7%82%B9%E8%B5%9E%E6%9C%B1%E5%BF%97%E9%91%AB"
+        },
+        {
+          "title": "白鹿张凌赫内场擦身而过",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%86%85%E5%9C%BA%E6%93%A6%E8%BA%AB%E8%80%8C%E8%BF%87"
+        },
+        {
+          "title": "马航MH370今日重启搜寻",
+          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB"
+        },
+        {
+          "title": "美国华人枪友会持枪和平游行",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%9E%AA%E5%8F%8B%E4%BC%9A%E6%8C%81%E6%9E%AA%E5%92%8C%E5%B9%B3%E6%B8%B8%E8%A1%8C"
+        },
+        {
+          "title": "曝江疏影结婚了",
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B1%9F%E7%96%8F%E5%BD%B1%E7%BB%93%E5%A9%9A%E4%BA%86"
+        },
+        {
+          "title": "浪琴柜姐回复前代言人言论",
+          "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E6%9F%9C%E5%A7%90%E5%9B%9E%E5%A4%8D%E5%89%8D%E4%BB%A3%E8%A8%80%E4%BA%BA%E8%A8%80%E8%AE%BA"
+        },
+        {
+          "title": "王楚然丞磊抓彩带",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E6%8A%93%E5%BD%A9%E5%B8%A6"
+        },
+        {
+          "title": "白岩松谈四人在静音车厢打牌近一小时",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E5%9B%9B%E4%BA%BA%E5%9C%A8%E9%9D%99%E9%9F%B3%E8%BD%A6%E5%8E%A2%E6%89%93%E7%89%8C%E8%BF%91%E4%B8%80%E5%B0%8F%E6%97%B6"
+        },
+        {
+          "title": "花6.4万买FSD至今用不了",
+          "url": "https://s.weibo.com/weibo?q=%E8%8A%B16.4%E4%B8%87%E4%B9%B0FSD%E8%87%B3%E4%BB%8A%E7%94%A8%E4%B8%8D%E4%BA%86"
+        },
+        {
+          "title": "田曦薇李一桐 女推踢李一桐",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%20%E5%A5%B3%E6%8E%A8%E8%B8%A2%E6%9D%8E%E4%B8%80%E6%A1%90"
+        },
+        {
+          "title": "浪琴该选谁",
+          "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E8%AF%A5%E9%80%89%E8%B0%81"
+        },
+        {
+          "title": "一个苹果糖拯救了薛记",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%8B%AF%E6%95%91%E4%BA%86%E8%96%9B%E8%AE%B0"
+        },
+        {
+          "title": "特朗普顺走台积电金铲",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%A1%BA%E8%B5%B0%E5%8F%B0%E7%A7%AF%E7%94%B5%E9%87%91%E9%93%B2"
+        },
+        {
+          "title": "发现手机的开发真的没有瓶颈期",
+          "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0%E6%89%8B%E6%9C%BA%E7%9A%84%E5%BC%80%E5%8F%91%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E7%93%B6%E9%A2%88%E6%9C%9F"
+        },
+        {
+          "title": "青稚眼泪拌饭",
+          "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%9C%BC%E6%B3%AA%E6%8B%8C%E9%A5%AD"
+        },
+        {
+          "title": "纽约声援梁杰才游行现场对峙",
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E6%89%8D%E6%B8%B8%E8%A1%8C%E7%8E%B0%E5%9C%BA%E5%AF%B9%E5%B3%99"
+        },
+        {
+          "title": "唐嫣 梦想中的43岁",
+          "url": "https://s.weibo.com/weibo?q=%E5%94%90%E5%AB%A3%20%E6%A2%A6%E6%83%B3%E4%B8%AD%E7%9A%8443%E5%B2%81"
+        },
+        {
+          "title": "天津市考 比国考难",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E6%B4%A5%E5%B8%82%E8%80%83%20%E6%AF%94%E5%9B%BD%E8%80%83%E9%9A%BE"
+        },
+        {
+          "title": "尖叫之夜数据",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E6%95%B0%E6%8D%AE"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "全球首款弹链供弹机枪亮相",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE%E5%BC%B9%E9%93%BE%E4%BE%9B%E5%BC%B9%E6%9C%BA%E6%9E%AA%E4%BA%AE%E7%9B%B8"
+        },
+        {
+          "title": "绝区零制作人珍贵凹分视频2.0",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E5%88%B6%E4%BD%9C%E4%BA%BA%E7%8F%8D%E8%B4%B5%E5%87%B9%E5%88%86%E8%A7%86%E9%A2%912.0"
+        },
+        {
+          "title": "洛基",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B4%9B%E5%9F%BA"
+        },
+        {
+          "title": "秦牧",
+          "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7"
+        },
+        {
+          "title": "长江存储闪存投片量将反超海力士",
+          "url": "https://search.bilibili.com/all?keyword=%E9%95%BF%E6%B1%9F%E5%AD%98%E5%82%A8%E9%97%AA%E5%AD%98%E6%8A%95%E7%89%87%E9%87%8F%E5%B0%86%E5%8F%8D%E8%B6%85%E6%B5%B7%E5%8A%9B%E5%A3%AB"
+        },
+        {
+          "title": "解密华为MateX8屏幕黑科技",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A7%A3%E5%AF%86%E5%8D%8E%E4%B8%BAMateX8%E5%B1%8F%E5%B9%95%E9%BB%91%E7%A7%91%E6%8A%80"
+        },
+        {
+          "title": "KRX转会期幕后纪录片",
+          "url": "https://search.bilibili.com/all?keyword=KRX%E8%BD%AC%E4%BC%9A%E6%9C%9F%E5%B9%95%E5%90%8E%E7%BA%AA%E5%BD%95%E7%89%87"
+        },
+        {
+          "title": "无畏契约源能国际邀请赛成绩前瞻",
+          "url": "https://search.bilibili.com/all?keyword=%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6%E6%BA%90%E8%83%BD%E5%9B%BD%E9%99%85%E9%82%80%E8%AF%B7%E8%B5%9B%E6%88%90%E7%BB%A9%E5%89%8D%E7%9E%BB"
+        },
+        {
+          "title": "凡人天南会议藏了多少细节",
+          "url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E5%A4%A9%E5%8D%97%E4%BC%9A%E8%AE%AE%E8%97%8F%E4%BA%86%E5%A4%9A%E5%B0%91%E7%BB%86%E8%8A%82"
+        },
+        {
+          "title": "曼城1-1布伦特福德",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E5%9F%8E1-1%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
+        },
+        {
+          "title": "挑战把GTA6 NPC引到警局",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E6%8A%8AGTA6%20NPC%E5%BC%95%E5%88%B0%E8%AD%A6%E5%B1%80"
+        },
+        {
+          "title": "探秘藏在纽约的中国县城",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8E%A2%E7%A7%98%E8%97%8F%E5%9C%A8%E7%BA%BD%E7%BA%A6%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%8E%BF%E5%9F%8E"
+        },
+        {
+          "title": "韩立",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B"
+        },
+        {
+          "title": "许飞哭真是因为心疼厉娜吗",
+          "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%93%AD%E7%9C%9F%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%BF%83%E7%96%BC%E5%8E%89%E5%A8%9C%E5%90%97"
+        },
+        {
+          "title": "下一个是谁7幕后记录",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%98%AF%E8%B0%817%E5%B9%95%E5%90%8E%E8%AE%B0%E5%BD%95"
+        },
+        {
+          "title": "当灭霸觉醒了前世记忆",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%93%E7%81%AD%E9%9C%B8%E8%A7%89%E9%86%92%E4%BA%86%E5%89%8D%E4%B8%96%E8%AE%B0%E5%BF%86"
+        },
+        {
+          "title": "AI发现密码学底层数学漏洞",
+          "url": "https://search.bilibili.com/all?keyword=AI%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E5%AD%A6%E5%BA%95%E5%B1%82%E6%95%B0%E5%AD%A6%E6%BC%8F%E6%B4%9E"
+        },
+        {
+          "title": "全国首款机器虎来了",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E5%9B%BD%E9%A6%96%E6%AC%BE%E6%9C%BA%E5%99%A8%E8%99%8E%E6%9D%A5%E4%BA%86"
+        },
+        {
+          "title": "南方多地打破12月高温纪录",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%89%93%E7%A0%B412%E6%9C%88%E9%AB%98%E6%B8%A9%E7%BA%AA%E5%BD%95"
+        },
+        {
+          "title": "黑夜版百人躲猫猫",
+          "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E5%A4%9C%E7%89%88%E7%99%BE%E4%BA%BA%E8%BA%B2%E7%8C%AB%E7%8C%AB"
+        },
+        {
+          "title": "被爸爸打扮成那个年代非主流",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A2%AB%E7%88%B8%E7%88%B8%E6%89%93%E6%89%AE%E6%88%90%E9%82%A3%E4%B8%AA%E5%B9%B4%E4%BB%A3%E9%9D%9E%E4%B8%BB%E6%B5%81"
+        },
+        {
+          "title": "开兰博基尼绕地球一周挑战",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%80%E5%85%B0%E5%8D%9A%E5%9F%BA%E5%B0%BC%E7%BB%95%E5%9C%B0%E7%90%83%E4%B8%80%E5%91%A8%E6%8C%91%E6%88%98"
+        },
+        {
+          "title": "仙剑奇侠传四重制版预告pv",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%99%E5%89%91%E5%A5%87%E4%BE%A0%E4%BC%A0%E5%9B%9B%E9%87%8D%E5%88%B6%E7%89%88%E9%A2%84%E5%91%8Apv"
+        },
+        {
+          "title": "曼联3-1考文垂终结11轮不胜",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%943-1%E8%80%83%E6%96%87%E5%9E%82%E7%BB%88%E7%BB%9311%E8%BD%AE%E4%B8%8D%E8%83%9C"
+        },
+        {
+          "title": "AI突破密码学对普通人有何影响",
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%AA%81%E7%A0%B4%E5%AF%86%E7%A0%81%E5%AD%A6%E5%AF%B9%E6%99%AE%E9%80%9A%E4%BA%BA%E6%9C%89%E4%BD%95%E5%BD%B1%E5%93%8D"
+        },
+        {
+          "title": "复盘切尔西逃出生天式赢球",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E7%9B%98%E5%88%87%E5%B0%94%E8%A5%BF%E9%80%83%E5%87%BA%E7%94%9F%E5%A4%A9%E5%BC%8F%E8%B5%A2%E7%90%83"
+        },
+        {
+          "title": "欧美日多国陷入国债危机了吗",
+          "url": "https://search.bilibili.com/all?keyword=%E6%AC%A7%E7%BE%8E%E6%97%A5%E5%A4%9A%E5%9B%BD%E9%99%B7%E5%85%A5%E5%9B%BD%E5%80%BA%E5%8D%B1%E6%9C%BA%E4%BA%86%E5%90%97"
+        },
+        {
+          "title": "安东尼奥出任U21国足主帅",
+          "url": "https://search.bilibili.com/all?keyword=%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%E5%87%BA%E4%BB%BBU21%E5%9B%BD%E8%B6%B3%E4%B8%BB%E5%B8%85"
+        },
+        {
+          "title": "巴啦啦小魔仙摇滚王子",
+          "url": "https://search.bilibili.com/all?keyword=%E5%B7%B4%E5%95%A6%E5%95%A6%E5%B0%8F%E9%AD%94%E4%BB%99%E6%91%87%E6%BB%9A%E7%8E%8B%E5%AD%90"
+        },
+        {
+          "title": "黄仁勋听证会荒诞提问目的何在",
+          "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E8%8D%92%E8%AF%9E%E6%8F%90%E9%97%AE%E7%9B%AE%E7%9A%84%E4%BD%95%E5%9C%A8"
+        }
+      ]
+    },
+    {
+      "name": "知乎",
+      "items": [
+        {
+          "title": "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
+          "url": "https://www.zhihu.com/question/2111981991000274495"
+        },
+        {
+          "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
+          "url": "https://www.zhihu.com/question/2111909321026151920"
+        },
+        {
+          "title": "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
+          "url": "https://www.zhihu.com/question/2111675083508937299"
+        },
+        {
+          "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+          "url": "https://www.zhihu.com/question/2112665017787213643"
+        },
+        {
+          "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
+          "url": "https://www.zhihu.com/question/2111883353607763358"
+        },
+        {
+          "title": "为什么英语“black tea”会被中国人翻译为“红茶”？",
+          "url": "https://www.zhihu.com/question/2043466686905447828"
+        },
+        {
+          "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
+          "url": "https://www.zhihu.com/question/2112344261580670145"
+        },
+        {
+          "title": "华人厨师梁杰财遭美国未成年围殴致死，检方将申请把17 岁主嫌控罪升级为二级谋杀，目前定罪有哪些难点？",
+          "url": "https://www.zhihu.com/question/2112819994220422824"
+        },
+        {
+          "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
+          "url": "https://www.zhihu.com/question/2112618749786329326"
+        },
+        {
+          "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
+          "url": "https://www.zhihu.com/question/2111968947083948444"
+        },
+        {
+          "title": "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？",
+          "url": "https://www.zhihu.com/question/2112321945593181625"
+        },
+        {
+          "title": "鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？",
+          "url": "https://www.zhihu.com/question/2111131498166183406"
+        },
+        {
+          "title": "牛魔王只是没借一把扇子而已，为什么佛道两界派重兵围剿它？",
+          "url": "https://www.zhihu.com/question/21489218"
+        },
+        {
+          "title": "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？",
+          "url": "https://www.zhihu.com/question/2112565731204375932"
+        },
+        {
+          "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
+          "url": "https://www.zhihu.com/question/4298531159"
+        },
+        {
+          "title": "为什么户外圈爆火的纯羊毛速干衣，奥运会上的专业运动员几乎从来不穿？",
+          "url": "https://www.zhihu.com/question/1999580922870261067"
+        },
+        {
+          "title": "珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？",
+          "url": "https://www.zhihu.com/question/2108902522899515336"
+        },
+        {
+          "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？",
+          "url": "https://www.zhihu.com/question/2105914711619397604"
+        },
+        {
+          "title": "如何看曼联切尔西争抢赵松源？",
+          "url": "https://www.zhihu.com/question/2112374903441773910"
+        },
+        {
+          "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
+          "url": "https://www.zhihu.com/question/2110839680786874920"
+        },
+        {
+          "title": "比尔盖茨炮轰马斯克，双方互指「不是好人」，如何看待这场公开争执？两人有何恩怨？",
+          "url": "https://www.zhihu.com/question/2112570788415017678"
+        },
+        {
+          "title": "张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？",
+          "url": "https://www.zhihu.com/question/2111721410225894551"
+        },
+        {
+          "title": "如何评价纯法国团队出品制作的2026 新版电影《悲惨世界》？",
+          "url": "https://www.zhihu.com/question/2111781879397611228"
+        },
+        {
+          "title": "当时诸葛亮舌战群儒，江东群儒怎么才能驳倒诸葛亮？",
+          "url": "https://www.zhihu.com/question/567798515"
+        },
+        {
+          "title": "如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？",
+          "url": "https://www.zhihu.com/question/2112611460287414966"
+        },
+        {
+          "title": "比特币跌破 4.1 万美元，71个沉寂十六七年的地址被激活，合计3550枚BTC，哪些信息值得关注？",
+          "url": "https://www.zhihu.com/question/2112653176428152060"
+        },
+        {
+          "title": "如何评价明日方舟SideStory活动剧情《星星不愿入睡》?",
+          "url": "https://www.zhihu.com/question/2111768207061275984"
+        },
+        {
+          "title": "学术论文中的「填补研究空白」到底是什么意思？学生毕业论文这样写会过于夸张吗？",
+          "url": "https://www.zhihu.com/question/2104853847940322228"
+        },
+        {
+          "title": "有没有同时带有龙字和凤字的诗句？",
+          "url": "https://www.zhihu.com/question/638908385"
+        },
+        {
+          "title": "为什么是“一匹马”，却不是“一头马”？",
+          "url": "https://www.zhihu.com/question/2073102729174636341"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Your Attention Costs $100k",
+          "url": "https://tornikeo.com/your-attention-costs-100k/"
+        },
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+        },
+        {
+          "title": "Owls in Towels",
+          "url": "https://owlsintowels.org/"
+        },
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/"
+        },
+        {
+          "title": "RSS Still Works",
+          "url": "https://toolbox.rss.here.now/"
+        },
+        {
+          "title": "Yes, P-256 is probably cooked",
+          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+        },
+        {
+          "title": "Why not rewrite ESLint in Rust?",
+          "url": "https://github.com/eslint/eslint/discussions/21626"
+        },
+        {
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "url": "https://www.openbridge.no"
+        },
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        },
+        {
+          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+          "url": "https://dreamstation.systems/personal/dkimdebian.html"
+        },
+        {
+          "title": "The need for at least a third mobile OS option",
+          "url": "https://blog.ovalerio.net/archives/3359"
+        },
+        {
+          "title": "Cryptography rumors are getting more specific",
+          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+        },
+        {
+          "title": "I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
+        },
+        {
+          "title": "Science fiction for people who hate science fiction",
+          "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/"
+        },
+        {
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "url": "https://github.com/ActionRetro/nugget-linux"
+        },
+        {
+          "title": "I'm archiving the GTK bindings",
+          "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601"
+        },
+        {
+          "title": "Open Music Theory",
+          "url": "https://viva.pressbooks.pub/openmusictheory/"
+        },
+        {
+          "title": "Celestial Navigation",
+          "url": "https://calebkruse.com/10-projects/sextant/"
+        },
+        {
+          "title": "Royal Society Publishing Photography Competition Finalists 2026",
+          "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/"
+        },
+        {
+          "title": "“I know better than you”: Evaluating silent instruction overrides",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+        },
+        {
+          "title": "Secret Elliptic Curveballs",
+          "url": "https://www.netmeister.org/blog/curveballs.html"
+        },
+        {
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+        },
+        {
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        },
+        {
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "url": "https://ghollbeck.github.io/claude-coke-blog/"
+        },
+        {
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+        },
+        {
+          "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+          "url": "https://github.com/baidu/Unlimited-SVG/"
+        },
+        {
+          "title": "Practical Quantum Safe Bitcoin",
+          "url": "https://github.com/EspressoSystems/PQSB"
+        },
+        {
+          "title": "New York court bars Kalshi from offering sports bets to users under 21",
+          "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/"
+        },
+        {
+          "title": "Two-Photon Mesoscope",
+          "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# AI突破密码学、北方暴雪、华裔厨师遇害等多领域热点齐发\n## AI 与科技\n- **AI 发现 密码学 底层 数学 漏洞**：AI 自动挖掘出密码学底层数学漏洞，可能动摇现有加密体系，值得安全圈高度警惕。\n- **英伟达 推迟 10-Q 季报 内控 缺陷**：英伟达因内控缺陷推迟季报，股价大跌显示市场对芯片巨头治理的担忧。\n## 国际 视野\n- **华裔 厨师 梁杰才 美国 被袭 致死**：华裔厨师梁杰才在美国遭未成年人围殴致死，引发华人社区强烈愤怒与维权声浪。\n- **马航 MH370 重启 搜寻**：马航MH370搜寻重启，新技术与国际合作能否解开十年谜团仍是焦点。\n## 社会 民生\n- **北方 大暴雪 来袭**：北方迎来今冬最强暴雪，交通瘫痪与供暖压力考验城市应急能力。\n- **教育部 公安 护学岗 全面 设置**：教育部要求中小学幼儿园全面设公安护学岗，警力能否覆盖成为落地关键。\n## 产业 动向\n- **珠海 航展 智能 枪械 亮相**：珠海航展展出新一代智能枪械，自动锁敌击发引发军事伦理与实战价值讨论。\n- **小米 首家 城市 旗舰店 玻璃 10万**：小米首家城市旗舰店单块玻璃造价十万，折射高端零售体验与成本争议。",
+  "en": "# AI breaks crypto math, northern blizzard, Chinese chef killed in US among top stories\n## AI & Tech\n- **AI discovers cryptographic math vulnerability**: AI automatically uncovers a fundamental math flaw in cryptography, potentially shaking current encryption standards.\n- **Nvidia delays 10-Q over internal control flaw**: Nvidia postpones its 10‑Q filing due to internal control weaknesses, sparking investor concern over governance.\n## International\n- **Chinese chef Liang Jiecai killed in US attack**: Chinese chef Liang Jiecai was beaten to death by minors in the U.S., igniting outrage and calls for justice among the diaspora.\n- **MH370 search restarts**: The MH370 search resumes with new tech and international cooperation, keeping the decade‑old mystery in focus.\n## Society & Livelihood\n- **Northern heavy snowstorm hits**: Northern China faces its strongest blizzard this winter, paralyzing transport and testing city emergency response.\n- **Ministry of Education deploys police school guards**: The Ministry of Education mandates police guards at all schools, but whether manpower can meet the demand remains uncertain.\n## Industry & Business\n- **Zhuhai Airshow unveils smart gun**: Zhuhai Airshow debuts a next‑gen smart gun with auto target‑lock and fire, stirring debate on military ethics and utility.\n- **Xiaomi flagship store glass costs 100k**: Xiaomi’s first city flagship store uses a single glass panel costing 100k yuan, highlighting premium retail ambition and cost controversy."
+}

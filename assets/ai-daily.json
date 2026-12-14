@@ -1,254 +1,129 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T19:03:23+08:00",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T19:51:16+08:00",
   "sources": [
     {
       "name": "百度",
       "items": [
         {
-          "title": "习近平离京赴迈阿密出席G20峰会",
-          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A6%BB%E4%BA%AC%E8%B5%B4%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "习近平对甘肃会宁地震作出重要指示",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "南京大屠杀照片震动欧美",
-          "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "提高养老金 向待遇较低群体倾斜",
+          "url": "https://www.baidu.com/s?wd=%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91+%E5%90%91%E5%BE%85%E9%81%87%E8%BE%83%E4%BD%8E%E7%BE%A4%E4%BD%93%E5%80%BE%E6%96%9C&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "特朗普：将为G20与会政要举行晚宴",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "明年起部分消费税调整 涉及小汽车",
+          "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4+%E6%B6%89%E5%8F%8A%E5%B0%8F%E6%B1%BD%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "G20峰会看点前瞻",
-          "url": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "多支救援力量赶赴震区",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E6%94%AF%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E8%B5%B6%E8%B5%B4%E9%9C%87%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "财政部：将适当提高养老金",
-          "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "钱没到账 算哪门子“退款成功”",
+          "url": "https://www.baidu.com/s?wd=%E9%92%B1%E6%B2%A1%E5%88%B0%E8%B4%A6+%E7%AE%97%E5%93%AA%E9%97%A8%E5%AD%90%E2%80%9C%E9%80%80%E6%AC%BE%E6%88%90%E5%8A%9F%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "罕见暴雪预警！多条铁路停运景区闭园",
-          "url": "https://www.baidu.com/s?wd=%E7%BD%95%E8%A7%81%E6%9A%B4%E9%9B%AA%E9%A2%84%E8%AD%A6%EF%BC%81%E5%A4%9A%E6%9D%A1%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90%E6%99%AF%E5%8C%BA%E9%97%AD%E5%9B%AD&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "“为什么我家电视开机还有广告”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AE%B6%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E8%BF%98%E6%9C%89%E5%B9%BF%E5%91%8A%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "专家提醒：这类人最好滴酒不沾",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%EF%BC%9A%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "甘肃地震已致62人遇难",
+          "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B462%E4%BA%BA%E9%81%87%E9%9A%BE&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "刘震云：网上我的视频99.9%都是假的",
-          "url": "https://www.baidu.com/s?wd=%E5%88%98%E9%9C%87%E4%BA%91%EF%BC%9A%E7%BD%91%E4%B8%8A%E6%88%91%E7%9A%84%E8%A7%86%E9%A2%9199.9%25%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "男子捡到的狗成网红被原主起诉要收益",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%8D%A1%E5%88%B0%E7%9A%84%E7%8B%97%E6%88%90%E7%BD%91%E7%BA%A2%E8%A2%AB%E5%8E%9F%E4%B8%BB%E8%B5%B7%E8%AF%89%E8%A6%81%E6%94%B6%E7%9B%8A&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "英国首相囤大量水和狗粮备战风险",
-          "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "中央财办：关键时刻该出手时就出手",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E8%B4%A2%E5%8A%9E%EF%BC%9A%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB%E8%AF%A5%E5%87%BA%E6%89%8B%E6%97%B6%E5%B0%B1%E5%87%BA%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "一组数据看经济蓬勃新动能",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "一图了解G20",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%9B%BE%E4%BA%86%E8%A7%A3G20&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "“日本右翼围攻中使馆账号 作死！”",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E4%B8%AD%E4%BD%BF%E9%A6%86%E8%B4%A6%E5%8F%B7+%E4%BD%9C%E6%AD%BB%EF%BC%81%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "世界乒联最新排名：王楚钦男单第二",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E4%B9%92%E8%81%94%E6%9C%80%E6%96%B0%E6%8E%92%E5%90%8D%EF%BC%9A%E7%8E%8B%E6%A5%9A%E9%92%A6%E7%94%B7%E5%8D%95%E7%AC%AC%E4%BA%8C&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "“全麻一次记忆力退三年”系误区",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%A8%E9%BA%BB%E4%B8%80%E6%AC%A1%E8%AE%B0%E5%BF%86%E5%8A%9B%E9%80%80%E4%B8%89%E5%B9%B4%E2%80%9D%E7%B3%BB%E8%AF%AF%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "“铁路畅行积分12月31日清零”不实",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%8612%E6%9C%8831%E6%97%A5%E6%B8%85%E9%9B%B6%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "邓亚萍：王楚钦太累了 虽败犹荣",
-          "url": "https://www.baidu.com/s?wd=%E9%82%93%E4%BA%9A%E8%90%8D%EF%BC%9A%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%A4%AA%E7%B4%AF%E4%BA%86+%E8%99%BD%E8%B4%A5%E7%8A%B9%E8%8D%A3&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "高市早苗转着圈“鞠躬6连”",
+          "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%BD%AC%E7%9D%80%E5%9C%88%E2%80%9C%E9%9E%A0%E8%BA%AC6%E8%BF%9E%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "甲亢哥听到鞭炮响本能蹲下",
-          "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%90%AC%E5%88%B0%E9%9E%AD%E7%82%AE%E5%93%8D%E6%9C%AC%E8%83%BD%E8%B9%B2%E4%B8%8B&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "特朗普没时间与高市早苗正式会谈",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "央视曝光后 山西省召开警示教育大会",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E5%B1%B1%E8%A5%BF%E7%9C%81%E5%8F%AC%E5%BC%80%E8%AD%A6%E7%A4%BA%E6%95%99%E8%82%B2%E5%A4%A7%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "郎平发文悼念魏纪中",
+          "url": "https://www.baidu.com/s?wd=%E9%83%8E%E5%B9%B3%E5%8F%91%E6%96%87%E6%82%BC%E5%BF%B5%E9%AD%8F%E7%BA%AA%E4%B8%AD&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "国羽圣坛组合逆转战胜日本队夺冠",
-          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E7%BE%BD%E5%9C%A3%E5%9D%9B%E7%BB%84%E5%90%88%E9%80%86%E8%BD%AC%E6%88%98%E8%83%9C%E6%97%A5%E6%9C%AC%E9%98%9F%E5%A4%BA%E5%86%A0&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "长城汽车获41亿补贴引爆股价",
+          "url": "https://www.baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A6%E8%8E%B741%E4%BA%BF%E8%A1%A5%E8%B4%B4%E5%BC%95%E7%88%86%E8%82%A1%E4%BB%B7&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "河南一公司检测报告造假 3人被刑拘",
-          "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%85%AC%E5%8F%B8%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A%E9%80%A0%E5%81%87+3%E4%BA%BA%E8%A2%AB%E5%88%91%E6%8B%98&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "多家跨界车企退出造车",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E8%B7%A8%E7%95%8C%E8%BD%A6%E4%BC%81%E9%80%80%E5%87%BA%E9%80%A0%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "三星李在镕长女入职谷歌",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%89%E6%98%9F%E6%9D%8E%E5%9C%A8%E9%95%95%E9%95%BF%E5%A5%B3%E5%85%A5%E8%81%8C%E8%B0%B7%E6%AD%8C&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "最强时段到来！暴雪冻雨极端低温暴击",
+          "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%BC%BA%E6%97%B6%E6%AE%B5%E5%88%B0%E6%9D%A5%EF%BC%81%E6%9A%B4%E9%9B%AA%E5%86%BB%E9%9B%A8%E6%9E%81%E7%AB%AF%E4%BD%8E%E6%B8%A9%E6%9A%B4%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "雨果回应4比3王楚钦",
-          "url": "https://www.baidu.com/s?wd=%E9%9B%A8%E6%9E%9C%E5%9B%9E%E5%BA%944%E6%AF%943%E7%8E%8B%E6%A5%9A%E9%92%A6&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "王楚然发长文告别《现发4》",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%8F%91%E9%95%BF%E6%96%87%E5%91%8A%E5%88%AB%E3%80%8A%E7%8E%B0%E5%8F%914%E3%80%8B&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "何超琼迎宾时前夫许晋亨携李嘉欣现身",
-          "url": "https://www.baidu.com/s?wd=%E4%BD%95%E8%B6%85%E7%90%BC%E8%BF%8E%E5%AE%BE%E6%97%B6%E5%89%8D%E5%A4%AB%E8%AE%B8%E6%99%8B%E4%BA%A8%E6%90%BA%E6%9D%8E%E5%98%89%E6%AC%A3%E7%8E%B0%E8%BA%AB&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "调整消费税 跟你我有啥关系",
+          "url": "https://www.baidu.com/s?wd=%E8%B0%83%E6%95%B4%E6%B6%88%E8%B4%B9%E7%A8%8E+%E8%B7%9F%E4%BD%A0%E6%88%91%E6%9C%89%E5%95%A5%E5%85%B3%E7%B3%BB&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "“木头姐”再卖英伟达",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%A8%E5%A4%B4%E5%A7%90%E2%80%9D%E5%86%8D%E5%8D%96%E8%8B%B1%E4%BC%9F%E8%BE%BE&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "李维嘉曝王菲不开演唱会原因",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E7%BB%B4%E5%98%89%E6%9B%9D%E7%8E%8B%E8%8F%B2%E4%B8%8D%E5%BC%80%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8E%9F%E5%9B%A0&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "湖北多地紧急通知可临时停课",
-          "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "中央财办重磅发声 信息量很大",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E8%B4%A2%E5%8A%9E%E9%87%8D%E7%A3%85%E5%8F%91%E5%A3%B0+%E4%BF%A1%E6%81%AF%E9%87%8F%E5%BE%88%E5%A4%A7&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "甲亢哥被小朋友电话手表惊艳",
-          "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E5%B0%8F%E6%9C%8B%E5%8F%8B%E7%94%B5%E8%AF%9D%E6%89%8B%E8%A1%A8%E6%83%8A%E8%89%B3&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "高市仍在寻求与特朗普单独接触机会",
+          "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E4%BB%8D%E5%9C%A8%E5%AF%BB%E6%B1%82%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E5%8D%95%E7%8B%AC%E6%8E%A5%E8%A7%A6%E6%9C%BA%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "人民日报：对蛮横霸座者就该霸气出击",
-          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%AF%B9%E8%9B%AE%E6%A8%AA%E9%9C%B8%E5%BA%A7%E8%80%85%E5%B0%B1%E8%AF%A5%E9%9C%B8%E6%B0%94%E5%87%BA%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "甘肃5.8级地震为逆冲型破裂",
+          "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E9%80%86%E5%86%B2%E5%9E%8B%E7%A0%B4%E8%A3%82&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "大范围雨雪冰冻天气来袭",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E5%A4%A9%E6%B0%94%E6%9D%A5%E8%A2%AD&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "山姆399元的抗炎三件套火了",
+          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86399%E5%85%83%E7%9A%84%E6%8A%97%E7%82%8E%E4%B8%89%E4%BB%B6%E5%A5%97%E7%81%AB%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "“否认日军侵华的人 请来中国看看”",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%90%A6%E8%AE%A4%E6%97%A5%E5%86%9B%E4%BE%B5%E5%8D%8E%E7%9A%84%E4%BA%BA+%E8%AF%B7%E6%9D%A5%E4%B8%AD%E5%9B%BD%E7%9C%8B%E7%9C%8B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "双子座流星雨迎来极大之夜",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%8C%E5%AD%90%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A8%E8%BF%8E%E6%9D%A5%E6%9E%81%E5%A4%A7%E4%B9%8B%E5%A4%9C&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "三峡之巅雪后直拍太美了",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%B3%A1%E4%B9%8B%E5%B7%85%E9%9B%AA%E5%90%8E%E7%9B%B4%E6%8B%8D%E5%A4%AA%E7%BE%8E%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "B站忍不了“大肥鱼”了",
+          "url": "https://www.baidu.com/s?wd=B%E7%AB%99%E5%BF%8D%E4%B8%8D%E4%BA%86%E2%80%9C%E5%A4%A7%E8%82%A5%E9%B1%BC%E2%80%9D%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "王楚钦输球摇头苦笑 王皓笑着安慰",
-          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%BE%93%E7%90%83%E6%91%87%E5%A4%B4%E8%8B%A6%E7%AC%91+%E7%8E%8B%E7%9A%93%E7%AC%91%E7%9D%80%E5%AE%89%E6%85%B0&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "恒大汽车正式退市 公司仅剩7名员工",
+          "url": "https://www.baidu.com/s?wd=%E6%81%92%E5%A4%A7%E6%B1%BD%E8%BD%A6%E6%AD%A3%E5%BC%8F%E9%80%80%E5%B8%82+%E5%85%AC%E5%8F%B8%E4%BB%85%E5%89%A97%E5%90%8D%E5%91%98%E5%B7%A5&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "坐飞机带充电宝要求再升级",
-          "url": "https://www.baidu.com/s?wd=%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7&sa=fyb_news&rsv_dl=fyb_news"
+          "title": "短剧大洗牌",
+          "url": "https://www.baidu.com/s?wd=%E7%9F%AD%E5%89%A7%E5%A4%A7%E6%B4%97%E7%89%8C&sa=fyb_news&rsv_dl=fyb_news"
         },
         {
-          "title": "新政府刚成立以色列就闹起来了",
-          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E6%94%BF%E5%BA%9C%E5%88%9A%E6%88%90%E7%AB%8B%E4%BB%A5%E8%89%B2%E5%88%97%E5%B0%B1%E9%97%B9%E8%B5%B7%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
-        }
-      ]
-    },
-    {
-      "name": "微博",
-      "items": [
-        {
-          "title": "仅3C认证的充电宝或不能登机",
-          "url": "https://s.weibo.com/weibo?q=%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA"
-        },
-        {
-          "title": "国家公祭日南京地铁有1站只过不停",
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C"
-        },
-        {
-          "title": "多项举措推动经济持续向新向优向好",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8E%A8%E5%8A%A8%E7%BB%8F%E6%B5%8E%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%E5%90%91%E5%A5%BD"
-        },
-        {
-          "title": "医保局通报集采药支付新规",
-          "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E4%BF%9D%E5%B1%80%E9%80%9A%E6%8A%A5%E9%9B%86%E9%87%87%E8%8D%AF%E6%94%AF%E4%BB%98%E6%96%B0%E8%A7%84"
-        },
-        {
-          "title": "日右翼围攻我驻日使馆国家公祭日帖文",
-          "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E6%88%91%E9%A9%BB%E6%97%A5%E4%BD%BF%E9%A6%86%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%B8%96%E6%96%87"
-        },
-        {
-          "title": "奥迪A4L跌到19.5万",
-          "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87"
-        },
-        {
-          "title": "友且仅友",
-          "url": "https://s.weibo.com/weibo?q=%E5%8F%8B%E4%B8%94%E4%BB%85%E5%8F%8B"
-        },
-        {
-          "title": "后会友期",
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F"
-        },
-        {
-          "title": "国乒男单该警惕王楚钦单核支撑局面",
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E7%94%B7%E5%8D%95%E8%AF%A5%E8%AD%A6%E6%83%95%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%8D%95%E6%A0%B8%E6%94%AF%E6%92%91%E5%B1%80%E9%9D%A2"
-        },
-        {
-          "title": "徐直军称华为终端或遇困难",
-          "url": "https://s.weibo.com/weibo?q=%E5%BE%90%E7%9B%B4%E5%86%9B%E7%A7%B0%E5%8D%8E%E4%B8%BA%E7%BB%88%E7%AB%AF%E6%88%96%E9%81%87%E5%9B%B0%E9%9A%BE"
-        },
-        {
-          "title": "曝娜然婚纱价格一万多",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%BA%B1%E4%BB%B7%E6%A0%BC%E4%B8%80%E4%B8%87%E5%A4%9A"
-        },
-        {
-          "title": "哈尔滨龙头屠宰厂把濒死病猪洗成合格肉",
-          "url": "https://s.weibo.com/weibo?q=%E5%93%88%E5%B0%94%E6%BB%A8%E9%BE%99%E5%A4%B4%E5%B1%A0%E5%AE%B0%E5%8E%82%E6%8A%8A%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E6%B4%97%E6%88%90%E5%90%88%E6%A0%BC%E8%82%89"
-        },
-        {
-          "title": "纯稚",
-          "url": "https://s.weibo.com/weibo?q=%E7%BA%AF%E7%A8%9A"
-        },
-        {
-          "title": "王楚然说我都想为金晨辩解了",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E8%AF%B4%E6%88%91%E9%83%BD%E6%83%B3%E4%B8%BA%E9%87%91%E6%99%A8%E8%BE%A9%E8%A7%A3%E4%BA%86"
-        },
-        {
-          "title": "邓亚萍谈王楚钦3比4雨果",
-          "url": "https://s.weibo.com/weibo?q=%E9%82%93%E4%BA%9A%E8%90%8D%E8%B0%88%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C"
-        },
-        {
-          "title": "娜然叫公婆启山的爸妈",
-          "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E5%8F%AB%E5%85%AC%E5%A9%86%E5%90%AF%E5%B1%B1%E7%9A%84%E7%88%B8%E5%A6%88"
-        },
-        {
-          "title": "李沁聊张若昀唐艺昕婚礼",
-          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E6%B2%81%E8%81%8A%E5%BC%A0%E8%8B%A5%E6%98%80%E5%94%90%E8%89%BA%E6%98%95%E5%A9%9A%E7%A4%BC"
-        },
-        {
-          "title": "A股调整明起实施",
-          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E8%B0%83%E6%95%B4%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD"
-        },
-        {
-          "title": "现在就出发4大智若愚排行没有金晨",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%914%E5%A4%A7%E6%99%BA%E8%8B%A5%E6%84%9A%E6%8E%92%E8%A1%8C%E6%B2%A1%E6%9C%89%E9%87%91%E6%99%A8"
-        },
-        {
-          "title": "AI短剧编剧不想做鄙视链底端",
-          "url": "https://s.weibo.com/weibo?q=AI%E7%9F%AD%E5%89%A7%E7%BC%96%E5%89%A7%E4%B8%8D%E6%83%B3%E5%81%9A%E9%84%99%E8%A7%86%E9%93%BE%E5%BA%95%E7%AB%AF"
-        },
-        {
-          "title": "病猪 学生餐",
-          "url": "https://s.weibo.com/weibo?q=%E7%97%85%E7%8C%AA%20%E5%AD%A6%E7%94%9F%E9%A4%90"
-        },
-        {
-          "title": "发明这个烤肉吃法的人是天才",
-          "url": "https://s.weibo.com/weibo?q=%E5%8F%91%E6%98%8E%E8%BF%99%E4%B8%AA%E7%83%A4%E8%82%89%E5%90%83%E6%B3%95%E7%9A%84%E4%BA%BA%E6%98%AF%E5%A4%A9%E6%89%8D"
-        },
-        {
-          "title": "没想到郭晶晶家的厨房也这么小",
-          "url": "https://s.weibo.com/weibo?q=%E6%B2%A1%E6%83%B3%E5%88%B0%E9%83%AD%E6%99%B6%E6%99%B6%E5%AE%B6%E7%9A%84%E5%8E%A8%E6%88%BF%E4%B9%9F%E8%BF%99%E4%B9%88%E5%B0%8F"
-        },
-        {
-          "title": "病猪肉上桌为何一路绿灯",
-          "url": "https://s.weibo.com/weibo?q=%E7%97%85%E7%8C%AA%E8%82%89%E4%B8%8A%E6%A1%8C%E4%B8%BA%E4%BD%95%E4%B8%80%E8%B7%AF%E7%BB%BF%E7%81%AF"
-        },
-        {
-          "title": "友且仅友嘉宾提名",
-          "url": "https://s.weibo.com/weibo?q=%E5%8F%8B%E4%B8%94%E4%BB%85%E5%8F%8B%E5%98%89%E5%AE%BE%E6%8F%90%E5%90%8D"
-        },
-        {
-          "title": "现在就出发5",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%915"
-        },
-        {
-          "title": "王楚钦3比4雨果",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C"
-        },
-        {
-          "title": "严重怀疑四六级出题人也看刘晓艳",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%A5%E9%87%8D%E6%80%80%E7%96%91%E5%9B%9B%E5%85%AD%E7%BA%A7%E5%87%BA%E9%A2%98%E4%BA%BA%E4%B9%9F%E7%9C%8B%E5%88%98%E6%99%93%E8%89%B3"
-        },
-        {
-          "title": "甲亢哥被小朋友电话手表惊艳",
-          "url": "https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%A2%AB%E5%B0%8F%E6%9C%8B%E5%8F%8B%E7%94%B5%E8%AF%9D%E6%89%8B%E8%A1%A8%E6%83%8A%E8%89%B3"
-        },
-        {
-          "title": "多国领导人婉拒入住特朗普度假村",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%A9%89%E6%8B%92%E5%85%A5%E4%BD%8F%E7%89%B9%E6%9C%97%E6%99%AE%E5%BA%A6%E5%81%87%E6%9D%91"
+          "title": "霍启山娜然婚礼伴手礼同款茶叶售罄",
+          "url": "https://www.baidu.com/s?wd=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%A4%BC%E4%BC%B4%E6%89%8B%E7%A4%BC%E5%90%8C%E6%AC%BE%E8%8C%B6%E5%8F%B6%E5%94%AE%E7%BD%84&sa=fyb_news&rsv_dl=fyb_news"
         }
       ]
     },
@@ -256,249 +131,124 @@
       "name": "B站",
       "items": [
         {
-          "title": "南京大屠杀死难者国家公祭日",
-          "url": "https://search.bilibili.com/all?keyword=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E6%AD%BB%E9%9A%BE%E8%80%85%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5"
+          "title": "习近平对甘肃会宁地震作出重要指示",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA"
         },
         {
-          "title": "AI证明黎曼猜想的一题多解",
-          "url": "https://search.bilibili.com/all?keyword=AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E7%9A%84%E4%B8%80%E9%A2%98%E5%A4%9A%E8%A7%A3"
+          "title": "AI被断网还能赢职业棋手吗",
+          "url": "https://search.bilibili.com/all?keyword=AI%E8%A2%AB%E6%96%AD%E7%BD%91%E8%BF%98%E8%83%BD%E8%B5%A2%E8%81%8C%E4%B8%9A%E6%A3%8B%E6%89%8B%E5%90%97"
         },
         {
-          "title": "NAVI FURIA",
-          "url": "https://search.bilibili.com/all?keyword=NAVI%20FURIA"
+          "title": "曼联为什么会输给水晶宫",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E8%BE%93%E7%BB%99%E6%B0%B4%E6%99%B6%E5%AE%AB"
         },
         {
-          "title": "世界第一棉仓为什么是新疆",
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%A3%89%E4%BB%93%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E6%96%B0%E7%96%86"
+          "title": "看复联5前得补哪些剧情背景",
+          "url": "https://search.bilibili.com/all?keyword=%E7%9C%8B%E5%A4%8D%E8%81%945%E5%89%8D%E5%BE%97%E8%A1%A5%E5%93%AA%E4%BA%9B%E5%89%A7%E6%83%85%E8%83%8C%E6%99%AF"
         },
         {
-          "title": "随机抽盒3D热梗文物",
-          "url": "https://search.bilibili.com/all?keyword=%E9%9A%8F%E6%9C%BA%E6%8A%BD%E7%9B%923D%E7%83%AD%E6%A2%97%E6%96%87%E7%89%A9"
+          "title": "拆解2026国产算力与大模型变局",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8B%86%E8%A7%A32026%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%98%E5%B1%80"
         },
         {
-          "title": "GPT6.3 Astra能复刻3D大作吗",
-          "url": "https://search.bilibili.com/all?keyword=GPT6.3%20Astra%E8%83%BD%E5%A4%8D%E5%88%BB3D%E5%A4%A7%E4%BD%9C%E5%90%97"
+          "title": "各国政府如何应对全球国债危机",
+          "url": "https://search.bilibili.com/all?keyword=%E5%90%84%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%E5%85%A8%E7%90%83%E5%9B%BD%E5%80%BA%E5%8D%B1%E6%9C%BA"
         },
         {
-          "title": "G2获Major历史上首个季军",
-          "url": "https://search.bilibili.com/all?keyword=G2%E8%8E%B7Major%E5%8E%86%E5%8F%B2%E4%B8%8A%E9%A6%96%E4%B8%AA%E5%AD%A3%E5%86%9B"
+          "title": "五月天演唱会幕后的故事",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E6%BC%94%E5%94%B1%E4%BC%9A%E5%B9%95%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B"
         },
         {
-          "title": "许飞厉娜问答为何难以推进",
-          "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E9%97%AE%E7%AD%94%E4%B8%BA%E4%BD%95%E9%9A%BE%E4%BB%A5%E6%8E%A8%E8%BF%9B"
+          "title": "喜人奇妙夜算你狠RAP",
+          "url": "https://search.bilibili.com/all?keyword=%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C%E7%AE%97%E4%BD%A0%E7%8B%A0RAP"
         },
         {
-          "title": "住进监狱酒店是什么体验",
-          "url": "https://search.bilibili.com/all?keyword=%E4%BD%8F%E8%BF%9B%E7%9B%91%E7%8B%B1%E9%85%92%E5%BA%97%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C"
+          "title": "UP主探访075两栖攻击舰内部",
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%8E%A2%E8%AE%BF075%E4%B8%A4%E6%A0%96%E6%94%BB%E5%87%BB%E8%88%B0%E5%86%85%E9%83%A8"
         },
         {
-          "title": "挑战在GTA6里合法赚钱",
-          "url": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E5%9C%A8GTA6%E9%87%8C%E5%90%88%E6%B3%95%E8%B5%9A%E9%92%B1"
+          "title": "明年起部分消费税调整",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4"
         },
         {
-          "title": "TGA各奖项里谁在全程陪跑",
-          "url": "https://search.bilibili.com/all?keyword=TGA%E5%90%84%E5%A5%96%E9%A1%B9%E9%87%8C%E8%B0%81%E5%9C%A8%E5%85%A8%E7%A8%8B%E9%99%AA%E8%B7%91"
+          "title": "原神冰之女皇角色预告",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E8%A7%92%E8%89%B2%E9%A2%84%E5%91%8A"
         },
         {
-          "title": "从AI高手的Skills看核心思想",
-          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8EAI%E9%AB%98%E6%89%8B%E7%9A%84Skills%E7%9C%8B%E6%A0%B8%E5%BF%83%E6%80%9D%E6%83%B3"
+          "title": "B站热梗年度总结",
+          "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E7%83%AD%E6%A2%97%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93"
         },
         {
-          "title": "深入亚马逊爆拉140斤史前巨兽",
-          "url": "https://search.bilibili.com/all?keyword=%E6%B7%B1%E5%85%A5%E4%BA%9A%E9%A9%AC%E9%80%8A%E7%88%86%E6%8B%89140%E6%96%A4%E5%8F%B2%E5%89%8D%E5%B7%A8%E5%85%BD"
+          "title": "何同学年度梗藏品开出刀盾狗",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BD%95%E5%90%8C%E5%AD%A6%E5%B9%B4%E5%BA%A6%E6%A2%97%E8%97%8F%E5%93%81%E5%BC%80%E5%87%BA%E5%88%80%E7%9B%BE%E7%8B%97"
         },
         {
-          "title": "塞尔维亚UP主解读塞军工厂事故",
-          "url": "https://search.bilibili.com/all?keyword=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AUP%E4%B8%BB%E8%A7%A3%E8%AF%BB%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E4%BA%8B%E6%95%85"
+          "title": "molodoy创历史第三Major数据",
+          "url": "https://search.bilibili.com/all?keyword=molodoy%E5%88%9B%E5%8E%86%E5%8F%B2%E7%AC%AC%E4%B8%89Major%E6%95%B0%E6%8D%AE"
+        },
+        {
+          "title": "白银之城角色强度榜",
+          "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E8%A7%92%E8%89%B2%E5%BC%BA%E5%BA%A6%E6%A6%9C"
+        },
+        {
+          "title": "白银之城公测实况",
+          "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%AC%E6%B5%8B%E5%AE%9E%E5%86%B5"
+        },
+        {
+          "title": "白银之城收集一条龙",
+          "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E6%94%B6%E9%9B%86%E4%B8%80%E6%9D%A1%E9%BE%99"
+        },
+        {
+          "title": "F1法拉利领队瓦塞尔辞职",
+          "url": "https://search.bilibili.com/all?keyword=F1%E6%B3%95%E6%8B%89%E5%88%A9%E9%A2%86%E9%98%9F%E7%93%A6%E5%A1%9E%E5%B0%94%E8%BE%9E%E8%81%8C"
+        },
+        {
+          "title": "GPT6.3 Astra零基础使用教程",
+          "url": "https://search.bilibili.com/all?keyword=GPT6.3%20Astra%E9%9B%B6%E5%9F%BA%E7%A1%80%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B"
+        },
+        {
+          "title": "白银之城全球公测PV",
+          "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%A8%E7%90%83%E5%85%AC%E6%B5%8BPV"
         },
         {
           "title": "美国华人警察的真实处境",
           "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E8%AD%A6%E5%AF%9F%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%A4%84%E5%A2%83"
         },
         {
-          "title": "王楚钦3比4雨果输在哪里",
-          "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C%E8%BE%93%E5%9C%A8%E5%93%AA%E9%87%8C"
+          "title": "王楚淇锐评曼联输掉垫底大战",
+          "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E6%A5%9A%E6%B7%87%E9%94%90%E8%AF%84%E6%9B%BC%E8%81%94%E8%BE%93%E6%8E%89%E5%9E%AB%E5%BA%95%E5%A4%A7%E6%88%98"
         },
         {
-          "title": "爆笑吐槽2026年度十大烂剧",
-          "url": "https://search.bilibili.com/all?keyword=%E7%88%86%E7%AC%91%E5%90%90%E6%A7%BD2026%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E7%83%82%E5%89%A7"
+          "title": "详解中国无人装备实战用法",
+          "url": "https://search.bilibili.com/all?keyword=%E8%AF%A6%E8%A7%A3%E4%B8%AD%E5%9B%BD%E6%97%A0%E4%BA%BA%E8%A3%85%E5%A4%87%E5%AE%9E%E6%88%98%E7%94%A8%E6%B3%95"
         },
         {
-          "title": "G2 THE ONE",
-          "url": "https://search.bilibili.com/all?keyword=G2%20THE%20ONE"
+          "title": "雨果获WTT男单冠军",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9B%A8%E6%9E%9C%E8%8E%B7WTT%E7%94%B7%E5%8D%95%E5%86%A0%E5%86%9B"
         },
         {
-          "title": "UP主调查工厂废水排进溶洞",
-          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%B0%83%E6%9F%A5%E5%B7%A5%E5%8E%82%E5%BA%9F%E6%B0%B4%E6%8E%92%E8%BF%9B%E6%BA%B6%E6%B4%9E"
+          "title": "在异人之下游戏里当彭于晏",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9C%A8%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B%E6%B8%B8%E6%88%8F%E9%87%8C%E5%BD%93%E5%BD%AD%E4%BA%8E%E6%99%8F"
         },
         {
-          "title": "货车水果摊真是暴利生意吗",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B4%A7%E8%BD%A6%E6%B0%B4%E6%9E%9C%E6%91%8A%E7%9C%9F%E6%98%AF%E6%9A%B4%E5%88%A9%E7%94%9F%E6%84%8F%E5%90%97"
+          "title": "GPT6.3Astra能复刻莱茵生命PV",
+          "url": "https://search.bilibili.com/all?keyword=GPT6.3Astra%E8%83%BD%E5%A4%8D%E5%88%BB%E8%8E%B1%E8%8C%B5%E7%94%9F%E5%91%BDPV"
         },
         {
-          "title": "厉娜许飞餐桌对谈深度复盘",
-          "url": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E9%A4%90%E6%A1%8C%E5%AF%B9%E8%B0%88%E6%B7%B1%E5%BA%A6%E5%A4%8D%E7%9B%98"
+          "title": "1W战队Major四强 老板奖劳力士",
+          "url": "https://search.bilibili.com/all?keyword=1W%E6%88%98%E9%98%9FMajor%E5%9B%9B%E5%BC%BA%20%E8%80%81%E6%9D%BF%E5%A5%96%E5%8A%B3%E5%8A%9B%E5%A3%AB"
         },
         {
-          "title": "假如游乐王子说广西方言",
-          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B8%B8%E4%B9%90%E7%8E%8B%E5%AD%90%E8%AF%B4%E5%B9%BF%E8%A5%BF%E6%96%B9%E8%A8%80"
+          "title": "火影小众限时点券忍者上段",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%B0%8F%E4%BC%97%E9%99%90%E6%97%B6%E7%82%B9%E5%88%B8%E5%BF%8D%E8%80%85%E4%B8%8A%E6%AE%B5"
         },
         {
-          "title": "王楚钦3-4雨果止步WTT四强",
-          "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E6%A5%9A%E9%92%A63-4%E9%9B%A8%E6%9E%9C%E6%AD%A2%E6%AD%A5WTT%E5%9B%9B%E5%BC%BA"
+          "title": "OpenAI数学团队该解散吗",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%95%B0%E5%AD%A6%E5%9B%A2%E9%98%9F%E8%AF%A5%E8%A7%A3%E6%95%A3%E5%90%97"
         },
         {
-          "title": "哪些人在迷信梭哈哥成功学",
-          "url": "https://search.bilibili.com/all?keyword=%E5%93%AA%E4%BA%9B%E4%BA%BA%E5%9C%A8%E8%BF%B7%E4%BF%A1%E6%A2%AD%E5%93%88%E5%93%A5%E6%88%90%E5%8A%9F%E5%AD%A6"
-        },
-        {
-          "title": "甲亢哥体验贵州高空栈道",
-          "url": "https://search.bilibili.com/all?keyword=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BD%93%E9%AA%8C%E8%B4%B5%E5%B7%9E%E9%AB%98%E7%A9%BA%E6%A0%88%E9%81%93"
-        },
-        {
-          "title": "国产军用运输机到底有多先进",
-          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%86%9B%E7%94%A8%E8%BF%90%E8%BE%93%E6%9C%BA%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%85%88%E8%BF%9B"
-        },
-        {
-          "title": "韩立vs云露谁的胜率更高",
-          "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8Bvs%E4%BA%91%E9%9C%B2%E8%B0%81%E7%9A%84%E8%83%9C%E7%8E%87%E6%9B%B4%E9%AB%98"
-        },
-        {
-          "title": "考研政治大题抄材料拿分技巧",
-          "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB%E5%A4%A7%E9%A2%98%E6%8A%84%E6%9D%90%E6%96%99%E6%8B%BF%E5%88%86%E6%8A%80%E5%B7%A7"
-        },
-        {
-          "title": "星布谷地最高效鱼塘教程",
-          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%9C%80%E9%AB%98%E6%95%88%E9%B1%BC%E5%A1%98%E6%95%99%E7%A8%8B"
-        },
-        {
-          "title": "星铁无名太空狂想",
-          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E9%93%81%E6%97%A0%E5%90%8D%E5%A4%AA%E7%A9%BA%E7%8B%82%E6%83%B3"
-        }
-      ]
-    },
-    {
-      "name": "知乎",
-      "items": [
-        {
-          "title": "民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？",
-          "url": "https://www.zhihu.com/question/2114768718823679989"
-        },
-        {
-          "title": "匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？",
-          "url": "https://www.zhihu.com/question/2104983362112902658"
-        },
-        {
-          "title": "野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？",
-          "url": "https://www.zhihu.com/question/2104594693237498154"
-        },
-        {
-          "title": "怎么评价 Blacklight 团队发现 500 篇论文用随机数生成器伪造数据？",
-          "url": "https://www.zhihu.com/question/2115125423986295776"
-        },
-        {
-          "title": "比亚迪在德国黑五把部分车型降价近 40%，靠低价能抢下欧洲最大汽车市场吗？",
-          "url": "https://www.zhihu.com/question/2110830220714496491"
-        },
-        {
-          "title": "南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？",
-          "url": "https://www.zhihu.com/question/2115360759978972207"
-        },
-        {
-          "title": "为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？",
-          "url": "https://www.zhihu.com/question/22600905"
-        },
-        {
-          "title": "母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？",
-          "url": "https://www.zhihu.com/question/2035690099396933126"
-        },
-        {
-          "title": "王楚钦 3-4 不敌巴西选手雨果，无缘 2026 WTT 香港总决赛男单决赛，怎样评价本场比赛？",
-          "url": "https://www.zhihu.com/question/2115454265313583803"
-        },
-        {
-          "title": "金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？",
-          "url": "https://www.zhihu.com/question/2112238324408640253"
-        },
-        {
-          "title": "如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？",
-          "url": "https://www.zhihu.com/question/2111198110630295372"
-        },
-        {
-          "title": "为什么品质不错的咖啡店容易撑不下去，靠营销的店却天天排队？",
-          "url": "https://www.zhihu.com/question/2106440494200918339"
-        },
-        {
-          "title": "AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？",
-          "url": "https://www.zhihu.com/question/2104229786180645670"
-        },
-        {
-          "title": "请问先秦的蔬菜葵，是如何被取代的？是因为难吃被取代的么？",
-          "url": "https://www.zhihu.com/question/2113604821844496468"
-        },
-        {
-          "title": "一个人劝另一个人大度、控制一下情绪，但相同性质的事情发生在自己身上，为什么他就情绪失控，也不大度了？",
-          "url": "https://www.zhihu.com/question/2112323650980520335"
-        },
-        {
-          "title": "霍启山与娜然在香港举行婚礼，婚宴以私人方式举行，为何如此低调？如何看待这样的婚礼安排？",
-          "url": "https://www.zhihu.com/question/2115112120237023996"
-        },
-        {
-          "title": "徐庶的能力到底如何，他为什么不回刘备身边？",
-          "url": "https://www.zhihu.com/question/2093648436944019642"
-        },
-        {
-          "title": "OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？",
-          "url": "https://www.zhihu.com/question/2115266573271421948"
-        },
-        {
-          "title": "专家称2027年或成史上最热一年，背后的成因是什么？影响大吗？",
-          "url": "https://www.zhihu.com/question/2093812611951359950"
-        },
-        {
-          "title": "车企在发布会上有些营销话术明显就是夸大事实，为什么还有消费者去相信呢？",
-          "url": "https://www.zhihu.com/question/2111824028709172075"
-        },
-        {
-          "title": "为什么任天堂不把红帽子和绿帽子的IP授权给腾讯做手游？",
-          "url": "https://www.zhihu.com/question/527379483"
-        },
-        {
-          "title": "为什么有这么多人对星际旅行说丧气话，认为人类永远不可能走出太阳系？",
-          "url": "https://www.zhihu.com/question/2092344184061613177"
-        },
-        {
-          "title": "打人不打脸，拳击为什么就喜欢打脸呢？",
-          "url": "https://www.zhihu.com/question/2078577389785895913"
-        },
-        {
-          "title": "接送孩子路上你愿意带上别人吗？",
-          "url": "https://www.zhihu.com/question/2107358461835138861"
-        },
-        {
-          "title": "同样一颗CPU，丐版主板和高端主板玩游戏差距大吗？多花钱上好主板有没有必要？",
-          "url": "https://www.zhihu.com/question/2060162895565026116"
-        },
-        {
-          "title": "国际油价跳水，单日跌超 7%，受哪些因素影响？哪些信息值得关注？",
-          "url": "https://www.zhihu.com/question/2114861969903769230"
-        },
-        {
-          "title": "vibe coding未来1-2年会替代程序员吗？",
-          "url": "https://www.zhihu.com/question/2021874271551505738"
-        },
-        {
-          "title": "为什么劫大招拥有高达55%的增伤，而盖伦大招仅有35%增伤。为什么还有人觉得盖伦大招厉害？",
-          "url": "https://www.zhihu.com/question/2113567095480907682"
-        },
-        {
-          "title": "大家晚饭都吃了啥？",
-          "url": "https://www.zhihu.com/question/1929651829022647504"
-        },
-        {
-          "title": "你家乡的人吃辣，是真的不怕辣，还是为了掩盖食材的腥味？",
-          "url": "https://www.zhihu.com/question/2109437304225929064"
+          "title": "火影解说员这期吃爽了",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E8%A7%A3%E8%AF%B4%E5%91%98%E8%BF%99%E6%9C%9F%E5%90%83%E7%88%BD%E4%BA%86"
         }
       ]
     },
@@ -506,129 +256,129 @@
       "name": "Hacker News",
       "items": [
         {
-          "title": "How Diplomats See the World",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
         },
         {
-          "title": "The abc conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://gravitylinux.org/blog/m4-release/"
         },
         {
-          "title": "I found re-used images in Alzheimer's papers",
-          "url": "https://science.caseyhandmer.com/alzheimers/"
+          "title": "First steps on a new server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
         },
         {
-          "title": "Ask HN: What are your favorite niche books?",
+          "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+          "url": "https://vurt.org/articles/leaving-canonical/"
+        },
+        {
+          "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+        },
+        {
+          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+        },
+        {
+          "title": "Ask HN: Best podcasts of 2026?",
           "url": ""
         },
         {
-          "title": "The extended Riemann hypothesis",
-          "url": "https://math.mit.edu/~drew/erh/"
-        },
-        {
-          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
-        },
-        {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-          "url": "https://github.com/McFredward/TableTop-Beamer"
-        },
-        {
-          "title": "Cat Petting Simulator",
-          "url": "https://pet-the-cat.pages.dev/"
-        },
-        {
-          "title": "Critical security update in Home Assistant 2026.12.2",
-          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
-        },
-        {
-          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o"
-        },
-        {
-          "title": "Installing PWA just became way easier",
-          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-        },
-        {
-          "title": "Memory safe C and C++, checked at compile time",
-          "url": "https://safe-c-project.github.io/"
-        },
-        {
-          "title": "Ask HN: What are you optimistic about?",
+          "title": "Ask HN: What are you working on? (December 2026)",
           "url": ""
         },
         {
-          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-          "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+          "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
         },
         {
-          "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-          "url": "https://github.com/Pauli1Go/a12z-linux"
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
         },
         {
-          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+          "title": "Rust Needs to Decentralize",
+          "url": "https://jyn.dev/rust-needs-to-decentralize/"
         },
         {
-          "title": "BMDS – Bare Metal Do Stuff",
-          "url": "https://github.com/jthwho/bmds"
+          "title": "Opus and Sonnet keep breaking written rules in skills",
+          "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
         },
         {
-          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-          "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
         },
         {
-          "title": "Why JRR Tolkien never goes out of date",
-          "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"
+          "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+          "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
         },
         {
-          "title": "Teaching distributed SQLite to agree on what time it is",
-          "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
+          "title": "A guide through civil court for people who show up alone",
+          "url": "https://free.law/justice-initiatives/litigant-portal/"
         },
         {
-          "title": "RScode: A VSCode Clone in Rust",
-          "url": "https://github.com/rokartur/rscode"
+          "title": "Consider the Lobster (2004) [pdf]",
+          "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf"
         },
         {
-          "title": "SSH-only operating system for the Macintosh SE",
-          "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"
+          "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+          "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/"
         },
         {
-          "title": "OriDomi – fold the DOM like paper",
-          "url": "https://oridomi.dmotz.net/"
+          "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+          "url": "https://lasergrid.app/?from=rd-hn2"
         },
         {
-          "title": "Oxford Handbooks",
-          "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk"
+          "title": "Serial Diners Official Rules",
+          "url": "https://probability.ca/diners/rules.html"
         },
         {
-          "title": "An Agreement with André, and What's Next",
-          "url": "https://rubycentral.org/news/an-agreement-and-whats-next/"
+          "title": "Be sure to clean up your SPF records when moving hosts",
+          "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
         },
         {
-          "title": "Inside Nokia's 60 KB General MIDI Soundbank",
-          "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank"
+          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+          "url": "https://colo.to/vtv.html"
         },
         {
-          "title": "Ace Music V1 Flash: Local open weight text to song",
-          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+          "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+          "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html"
         },
         {
-          "title": "The CertiRocq Verified Compiler",
-          "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/"
+          "title": "Slatedb, Etcd in Rust",
+          "url": "https://github.com/slatedb/slatedb"
         },
         {
-          "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-          "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
+          "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+          "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
         },
         {
-          "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
-          "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans"
+          "title": "TortillaGit: TortoiseGit for Everyone!",
+          "url": "https://tortillagit.org"
+        },
+        {
+          "title": "Loading the Dice in SQLite",
+          "url": "https://philipotoole.com/loading-the-dice-in-sqlite/"
+        },
+        {
+          "title": "Soddy's Hexlet",
+          "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/"
+        },
+        {
+          "title": "New Written Message from Helen Keller Found in Montana",
+          "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library"
+        },
+        {
+          "title": "Advent of NT4",
+          "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html"
+        },
+        {
+          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+          "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036"
         }
       ]
     }
   ],
   "note": "",
-  "zh": "# G20、AI 突破与民生新规成今日焦点\n## AI 与科技\n- **OpenAI 发布 12 篇数学猜想论文**：OpenAI 一次性抛出含 ABC 猜想在内的 12 篇重磅手稿，直接挑战数学界最难问题，显示大模型向严谨推理迈进。\n- **MediaTek AP 驱动曝严重安全漏洞**：WPA2/WPA3 认证绕过、SAE 密钥恢复及预认证 DoS 同时存在，影响数亿安卓设备，厂商需尽快推补丁。\n## 国际政治\n- **习近平赴迈阿密出席 G20 峰会**：中美欧领导人齐聚，地缘博弈与气候、贸易议程交织，会议成果将定调明年全球经济走向。\n- **多国领导人拒住特朗普度假村**：外交礼仪与利益避嫌并存，折射出国际社会对特朗普个人品牌的谨慎态度。\n## 社会民生\n- **民航局拟禁飞机使用充电宝**：仅 3C 认证也不行，出行便利与安全平衡再收紧，旅客需提前规划电源方案。\n- **哈尔滨屠宰厂病猪流入学生餐**：濒死病猪经清洗冒充合格肉进校园，监管链条断裂引发食品安全恐慌。\n## 产业动向\n- **比亚迪德国黑五大幅降价**：部分车型直降近 40%，以价换量冲击欧洲最大车市，传统车企面临更大定价压力。\n- **三星李在镕长女入职谷歌**：三星掌门人长女跨界加入 AI 巨头，折射韩美科技人才流动与家族传承新动向。",
-  "en": "# G20, AI breakthroughs and new livelihood rules dominate today\n## AI & Tech\n- **OpenAI releases 12 math conjecture papers**: OpenAI drops 12 heavyweight preprints including the ABC conjecture, signaling LLMs moving toward rigorous mathematical reasoning.\n- **MediaTek AP driver critical vulnerabilities**: WPA2/WPA3 bypass, SAE key recovery and pre‑auth DoS affect hundreds of millions of Android devices; vendors must patch fast.\n## Geopolitics\n- **Xi Jinping attends G20 summit in Miami**: Leaders of China, US, EU gather; geopolitical rivalry, climate and trade agendas intertwine, outcomes will shape 2025 global economy.\n- **World leaders decline Trump resort stay**: Diplomatic caution and conflict‑of‑interest avoidance reveal international wariness of Trump's personal brand.\n## Society & Livelihood\n- **Civil Aviation Authority proposes power bank ban on flights**: Even 3C‑certified packs prohibited, tightening safety vs convenience; travelers must plan power alternatives.\n- **Harbin slaughterhouse sells diseased pork to schools**: Moribund pigs washed and passed as qualified meat enter campus canteens, exposing a broken regulatory chain.\n## Industry & Business\n- **BYD slashes prices 40% in Germany Black Friday**: Aggressive discounting aims to seize Europe's largest auto market, pressuring legacy automakers on pricing.\n- **Samsung heir's daughter joins Google**: Lee Jae‑yong's eldest daughter crosses into AI giant, highlighting Korea‑US talent flow and chaebol succession dynamics."
+  "zh": "# 甘肃地震致62死、中央财办定调、消费税调整、车企补贴、AI破解HDCP、M4跑Linux、全球债务危机、特朗普拒会高市\n## 社会民生\n- **甘肃会宁地震致62死**：6.2级地震造成重大人员伤亡，全国救援力量火速驰援，凸显防灾减灾体系承压。\n- **中央财办重磅发声 强调关键时刻出手**：释放宏观政策将果断发力的强烈信号，市场预期随之升温。\n## 行业动向\n- **明年起消费税调整波及小汽车**：乘用车消费税上调将直接推高购车成本，车企与消费者需提前筹划。\n- **长城汽车获41亿补贴股价暴涨**：巨额财政补贴瞬间点燃资本热情，新能源赛道竞争再升级。\n## AI 与科技\n- **AI破解HDMI HDCP 2.x加密**：利用303款显示器密钥训练智能体，展示AI在硬件级版权保护攻防新高度。\n- **M4 Mac原生Linux支持Vulkan 1.4**：苹果自研芯片首次完整跑通桌面级图形栈，开发者跨平台迁移门槛大幅降低。\n## 国际视野\n- **各国政府应对全球国债危机**：主权债务规模创新高，财政协调与货币政策博弈成为全球焦点。\n- **特朗普无暇会见日本高市早苗**：美日高层互动受阻，地缘战略信任度面临考验。",
+  "en": "# Gansu quake kills 62, Central Financial Office signals action, auto tax hike, Great Wall subsidy, AI breaks HDCP, M4 runs Linux, global debt crisis, Trump snubs Takaichi\n## Society & Livelihood\n- **Gansu Huining earthquake kills 62**: The 6.2‑magnitude quake caused heavy casualties, prompting nationwide rescue and highlighting pressure on disaster response.\n- **Central Financial Office vows decisive action at key moments**: The statement signals aggressive macro policy easing, lifting market sentiment.\n## Industry Trends\n- **Consumption tax hike from 2025 hits passenger cars**: Higher auto consumption tax will raise purchase costs, forcing automakers and buyers to plan ahead.\n- **Great Wall Motors gets 4.1 billion yuan subsidy, shares surge**: Massive fiscal support ignites investor enthusiasm, intensifying NEV competition.\n## AI & Tech\n- **AI cracks HDMI HDCP 2.x encryption**: An agent trained on keys from 303 monitors breaks the copy‑protection scheme, showing AI’s growing hardware‑security prowess.\n- **M4 Mac runs native Linux with Vulkan 1.4**: Apple’s silicon now fully supports a desktop‑grade graphics stack, lowering cross‑platform development barriers.\n## Global Affairs\n- **Governments scramble to tackle global sovereign debt crisis**: Record debt levels push fiscal coordination and monetary policy into the spotlight worldwide.\n- **Trump declines formal meeting with Japan’s Sanae Takaichi**: Stalled high‑level dialogue tests the resilience of the U.S.–Japan alliance."
 }

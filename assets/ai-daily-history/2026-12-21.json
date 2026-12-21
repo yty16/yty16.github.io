@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-21T11:26:37+08:00",
+  "sources": [
+    {
+      "name": "百度",
+      "items": [
+        {
+          "title": "一个负责任大国自信站在世界舞台中央",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "广东交警：非必要尽量不要驾车北上",
+          "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E4%BA%A4%E8%AD%A6%EF%BC%9A%E9%9D%9E%E5%BF%85%E8%A6%81%E5%B0%BD%E9%87%8F%E4%B8%8D%E8%A6%81%E9%A9%BE%E8%BD%A6%E5%8C%97%E4%B8%8A&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "上海清退几万辆网约车？官方回应",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E6%B8%85%E9%80%80%E5%87%A0%E4%B8%87%E8%BE%86%E7%BD%91%E7%BA%A6%E8%BD%A6%EF%BC%9F%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "既是“超级卖家”也是“超级买家”",
+          "url": "https://www.baidu.com/s?wd=%E6%97%A2%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E5%8D%96%E5%AE%B6%E2%80%9D%E4%B9%9F%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E4%B9%B0%E5%AE%B6%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中国不打第一枪也绝不让日本打第二枪",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“80后死亡人数”刷屏 背后谁是推手",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C80%E5%90%8E%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E2%80%9D%E5%88%B7%E5%B1%8F+%E8%83%8C%E5%90%8E%E8%B0%81%E6%98%AF%E6%8E%A8%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "脑瘫女孩怀孕 医生：脑瘫可以要孩子",
+          "url": "https://www.baidu.com/s?wd=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E6%80%80%E5%AD%95+%E5%8C%BB%E7%94%9F%EF%BC%9A%E8%84%91%E7%98%AB%E5%8F%AF%E4%BB%A5%E8%A6%81%E5%AD%A9%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "“大睡理论”火到国外",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E2%80%9D%E7%81%AB%E5%88%B0%E5%9B%BD%E5%A4%96&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "央视曝光后 江苏昆山通报：立案调查",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E6%B1%9F%E8%8B%8F%E6%98%86%E5%B1%B1%E9%80%9A%E6%8A%A5%EF%BC%9A%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "上海网约车司机称不加5块钱不接",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E4%B8%8D%E5%8A%A05%E5%9D%97%E9%92%B1%E4%B8%8D%E6%8E%A5&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "上海出租车新规施行 市民发声",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E6%96%B0%E8%A7%84%E6%96%BD%E8%A1%8C+%E5%B8%82%E6%B0%91%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "岁末谣言扎堆！多类不实信息需警惕",
+          "url": "https://www.baidu.com/s?wd=%E5%B2%81%E6%9C%AB%E8%B0%A3%E8%A8%80%E6%89%8E%E5%A0%86%EF%BC%81%E5%A4%9A%E7%B1%BB%E4%B8%8D%E5%AE%9E%E4%BF%A1%E6%81%AF%E9%9C%80%E8%AD%A6%E6%83%95&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "上海出租车司机称流水翻倍",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%B5%81%E6%B0%B4%E7%BF%BB%E5%80%8D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "上海市交通委：清退8万人、8万辆车不实",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%A4%E9%80%9A%E5%A7%94%EF%BC%9A%E6%B8%85%E9%80%808%E4%B8%87%E4%BA%BA%E3%80%818%E4%B8%87%E8%BE%86%E8%BD%A6%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "钟丽缇回应-8℃暴雪天穿抹胸走红毯",
+          "url": "https://www.baidu.com/s?wd=%E9%92%9F%E4%B8%BD%E7%BC%87%E5%9B%9E%E5%BA%94-8%E2%84%83%E6%9A%B4%E9%9B%AA%E5%A4%A9%E7%A9%BF%E6%8A%B9%E8%83%B8%E8%B5%B0%E7%BA%A2%E6%AF%AF&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "商场里的新能源车快只剩华为和小米了",
+          "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%9C%BA%E9%87%8C%E7%9A%84%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E5%BF%AB%E5%8F%AA%E5%89%A9%E5%8D%8E%E4%B8%BA%E5%92%8C%E5%B0%8F%E7%B1%B3%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "以总理警告内塔尼亚胡",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E6%80%BB%E7%90%86%E8%AD%A6%E5%91%8A%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "爬山偶遇发小墓地被质疑 当事人回应",
+          "url": "https://www.baidu.com/s?wd=%E7%88%AC%E5%B1%B1%E5%81%B6%E9%81%87%E5%8F%91%E5%B0%8F%E5%A2%93%E5%9C%B0%E8%A2%AB%E8%B4%A8%E7%96%91+%E5%BD%93%E4%BA%8B%E4%BA%BA%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中国“小四轮” 掏空老外钱包",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E5%B0%8F%E5%9B%9B%E8%BD%AE%E2%80%9D+%E6%8E%8F%E7%A9%BA%E8%80%81%E5%A4%96%E9%92%B1%E5%8C%85&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "人民日报谈濒死猪肉事件",
+          "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%B0%88%E6%BF%92%E6%AD%BB%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "《沙丘3》风波 炸出一堆“鬼”",
+          "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%99%E4%B8%983%E3%80%8B%E9%A3%8E%E6%B3%A2+%E7%82%B8%E5%87%BA%E4%B8%80%E5%A0%86%E2%80%9C%E9%AC%BC%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "直接或推动返还群众财物3132.1亿元",
+          "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E6%8E%A5%E6%88%96%E6%8E%A8%E5%8A%A8%E8%BF%94%E8%BF%98%E7%BE%A4%E4%BC%97%E8%B4%A2%E7%89%A93132.1%E4%BA%BF%E5%85%83&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "中国足球走向转折了吗",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%B6%B3%E7%90%83%E8%B5%B0%E5%90%91%E8%BD%AC%E6%8A%98%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "谁制造了上交大“本质哥”",
+          "url": "https://www.baidu.com/s?wd=%E8%B0%81%E5%88%B6%E9%80%A0%E4%BA%86%E4%B8%8A%E4%BA%A4%E5%A4%A7%E2%80%9C%E6%9C%AC%E8%B4%A8%E5%93%A5%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "87版红楼梦晴雯饰演者安雯去世",
+          "url": "https://www.baidu.com/s?wd=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "安雯曾9年替夫偿还千万债务",
+          "url": "https://www.baidu.com/s?wd=%E5%AE%89%E9%9B%AF%E6%9B%BE9%E5%B9%B4%E6%9B%BF%E5%A4%AB%E5%81%BF%E8%BF%98%E5%8D%83%E4%B8%87%E5%80%BA%E5%8A%A1&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "江淮汽车开盘跌超7%",
+          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E5%BC%80%E7%9B%98%E8%B7%8C%E8%B6%857%25&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "全球爆单！“脆皮捏捏乐”火到国外",
+          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95%EF%BC%81%E2%80%9C%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E4%B9%90%E2%80%9D%E7%81%AB%E5%88%B0%E5%9B%BD%E5%A4%96&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "黄景瑜问沈腾李宛妲是胡先煦女友吗",
+          "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%99%AF%E7%91%9C%E9%97%AE%E6%B2%88%E8%85%BE%E6%9D%8E%E5%AE%9B%E5%A6%B2%E6%98%AF%E8%83%A1%E5%85%88%E7%85%A6%E5%A5%B3%E5%8F%8B%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+        },
+        {
+          "title": "陈奕迅曾联系王菲想重录《因为爱情》",
+          "url": "https://www.baidu.com/s?wd=%E9%99%88%E5%A5%95%E8%BF%85%E6%9B%BE%E8%81%94%E7%B3%BB%E7%8E%8B%E8%8F%B2%E6%83%B3%E9%87%8D%E5%BD%95%E3%80%8A%E5%9B%A0%E4%B8%BA%E7%88%B1%E6%83%85%E3%80%8B&sa=fyb_news&rsv_dl=fyb_news"
+        }
+      ]
+    },
+    {
+      "name": "B站",
+      "items": [
+        {
+          "title": "来看年度挚爱想对你说的话",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9D%A5%E7%9C%8B%E5%B9%B4%E5%BA%A6%E6%8C%9A%E7%88%B1%E6%83%B3%E5%AF%B9%E4%BD%A0%E8%AF%B4%E7%9A%84%E8%AF%9D"
+        },
+        {
+          "title": "JEE与Zero赛后相拥落泪",
+          "url": "https://search.bilibili.com/all?keyword=JEE%E4%B8%8EZero%E8%B5%9B%E5%90%8E%E7%9B%B8%E6%8B%A5%E8%90%BD%E6%B3%AA"
+        },
+        {
+          "title": "Anthropic限AI研究引众怒",
+          "url": "https://search.bilibili.com/all?keyword=Anthropic%E9%99%90AI%E7%A0%94%E7%A9%B6%E5%BC%95%E4%BC%97%E6%80%92"
+        },
+        {
+          "title": "当哨兵和雷神一起对付毁灭博士",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%93%E5%93%A8%E5%85%B5%E5%92%8C%E9%9B%B7%E7%A5%9E%E4%B8%80%E8%B5%B7%E5%AF%B9%E4%BB%98%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB"
+        },
+        {
+          "title": "曼联跌至英超垫底",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E8%B7%8C%E8%87%B3%E8%8B%B1%E8%B6%85%E5%9E%AB%E5%BA%95"
+        },
+        {
+          "title": "17家国内车企谁能走到最后",
+          "url": "https://search.bilibili.com/all?keyword=17%E5%AE%B6%E5%9B%BD%E5%86%85%E8%BD%A6%E4%BC%81%E8%B0%81%E8%83%BD%E8%B5%B0%E5%88%B0%E6%9C%80%E5%90%8E"
+        },
+        {
+          "title": "锐评星光大赏红毯造型",
+          "url": "https://search.bilibili.com/all?keyword=%E9%94%90%E8%AF%84%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E7%BA%A2%E6%AF%AF%E9%80%A0%E5%9E%8B"
+        },
+        {
+          "title": "s1mple率队横扫天禄夺冠",
+          "url": "https://search.bilibili.com/all?keyword=s1mple%E7%8E%87%E9%98%9F%E6%A8%AA%E6%89%AB%E5%A4%A9%E7%A6%84%E5%A4%BA%E5%86%A0"
+        },
+        {
+          "title": "以色列再次发生骚乱",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E6%AC%A1%E5%8F%91%E7%94%9F%E9%AA%9A%E4%B9%B1"
+        },
+        {
+          "title": "西虹市复仇者联盟",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A5%BF%E8%99%B9%E5%B8%82%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F"
+        },
+        {
+          "title": "食事史馆316次饭点打开B站",
+          "url": "https://search.bilibili.com/all?keyword=%E9%A3%9F%E4%BA%8B%E5%8F%B2%E9%A6%86316%E6%AC%A1%E9%A5%AD%E7%82%B9%E6%89%93%E5%BC%80B%E7%AB%99"
+        },
+        {
+          "title": "弗拉格和同龄詹姆斯谁更强",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%97%E6%8B%89%E6%A0%BC%E5%92%8C%E5%90%8C%E9%BE%84%E8%A9%B9%E5%A7%86%E6%96%AF%E8%B0%81%E6%9B%B4%E5%BC%BA"
+        },
+        {
+          "title": "AI花3小时独立自制西游短片",
+          "url": "https://search.bilibili.com/all?keyword=AI%E8%8A%B13%E5%B0%8F%E6%97%B6%E7%8B%AC%E7%AB%8B%E8%87%AA%E5%88%B6%E8%A5%BF%E6%B8%B8%E7%9F%AD%E7%89%87"
+        },
+        {
+          "title": "从人物和战略重看复联5剧情",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E4%BA%BA%E7%89%A9%E5%92%8C%E6%88%98%E7%95%A5%E9%87%8D%E7%9C%8B%E5%A4%8D%E8%81%945%E5%89%A7%E6%83%85"
+        },
+        {
+          "title": "鸣潮共鸣者安娜PV",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E5%85%B1%E9%B8%A3%E8%80%85%E5%AE%89%E5%A8%9CPV"
+        },
+        {
+          "title": "东北超级碗现场",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%9C%E5%8C%97%E8%B6%85%E7%BA%A7%E7%A2%97%E7%8E%B0%E5%9C%BA"
+        },
+        {
+          "title": "菲律宾老杜女儿为何遭弹劾",
+          "url": "https://search.bilibili.com/all?keyword=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%80%81%E6%9D%9C%E5%A5%B3%E5%84%BF%E4%B8%BA%E4%BD%95%E9%81%AD%E5%BC%B9%E5%8A%BE"
+        },
+        {
+          "title": "毁灭大专气哭钢铁侠",
+          "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%A4%A7%E4%B8%93%E6%B0%94%E5%93%AD%E9%92%A2%E9%93%81%E4%BE%A0"
+        },
+        {
+          "title": "秦牧父子相认",
+          "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7%E7%88%B6%E5%AD%90%E7%9B%B8%E8%AE%A4"
+        },
+        {
+          "title": "原神全角色二创手书",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%85%A8%E8%A7%92%E8%89%B2%E4%BA%8C%E5%88%9B%E6%89%8B%E4%B9%A6"
+        },
+        {
+          "title": "AI能猜出鸡蛋在看什么电影吗",
+          "url": "https://search.bilibili.com/all?keyword=AI%E8%83%BD%E7%8C%9C%E5%87%BA%E9%B8%A1%E8%9B%8B%E5%9C%A8%E7%9C%8B%E4%BB%80%E4%B9%88%E7%94%B5%E5%BD%B1%E5%90%97"
+        },
+        {
+          "title": "拉宏桑走到欧洲了",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E8%B5%B0%E5%88%B0%E6%AC%A7%E6%B4%B2%E4%BA%86"
+        },
+        {
+          "title": "中国短剧为什么会火遍全球",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%9F%AD%E5%89%A7%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E7%81%AB%E9%81%8D%E5%85%A8%E7%90%83"
+        },
+        {
+          "title": "单依纯四首新歌连唱",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%9B%9B%E9%A6%96%E6%96%B0%E6%AD%8C%E8%BF%9E%E5%94%B1"
+        },
+        {
+          "title": "考研数学难吗",
+          "url": "https://search.bilibili.com/all?keyword=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E9%9A%BE%E5%90%97"
+        },
+        {
+          "title": "AI用独创理论连破五道难题",
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%94%A8%E7%8B%AC%E5%88%9B%E7%90%86%E8%AE%BA%E8%BF%9E%E7%A0%B4%E4%BA%94%E9%81%93%E9%9A%BE%E9%A2%98"
+        },
+        {
+          "title": "星铁绝区零联动PV",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E9%93%81%E7%BB%9D%E5%8C%BA%E9%9B%B6%E8%81%94%E5%8A%A8PV"
+        },
+        {
+          "title": "2026烂梗大赏",
+          "url": "https://search.bilibili.com/all?keyword=2026%E7%83%82%E6%A2%97%E5%A4%A7%E8%B5%8F"
+        },
+        {
+          "title": "复联5口碑为何会创系列新低",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BD%95%E4%BC%9A%E5%88%9B%E7%B3%BB%E5%88%97%E6%96%B0%E4%BD%8E"
+        },
+        {
+          "title": "非正经拉片复联5",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9D%9E%E6%AD%A3%E7%BB%8F%E6%8B%89%E7%89%87%E5%A4%8D%E8%81%945"
+        }
+      ]
+    },
+    {
+      "name": "Hacker News",
+      "items": [
+        {
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic"
+        },
+        {
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        },
+        {
+          "title": "Show HN: A web browser for going down rabbit holes",
+          "url": ""
+        },
+        {
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": ""
+        },
+        {
+          "title": "Mistral 5 Architecture Notes",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+        },
+        {
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/"
+        },
+        {
+          "title": "We Still Need to Memorise",
+          "url": "https://www.dcaulfield.com/memorisation-chatgpt"
+        },
+        {
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs"
+        },
+        {
+          "title": "40C3 – Schedule Calendar",
+          "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+        },
+        {
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+        },
+        {
+          "title": "Rome: Rise and Fall – A new C64 strategy game",
+          "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
+        },
+        {
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+        },
+        {
+          "title": "A 17 year old macOS bug",
+          "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+        },
+        {
+          "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+          "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
+        },
+        {
+          "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+          "url": "https://www.petervijeh.com/projects/hacks-and-outages"
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+        },
+        {
+          "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+          "url": "https://luxir.org/"
+        },
+        {
+          "title": "Lode Runner 2099 (now with online vs/coop play)",
+          "url": "https://loderunner2099.techpique.com"
+        },
+        {
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+        },
+        {
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+        },
+        {
+          "title": "Iskierka – programming language for synthetic data generation",
+          "url": "https://github.com/wojfil/iskierka"
+        },
+        {
+          "title": "Show HN: Which way should your coffee lid hole point?",
+          "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
+        },
+        {
+          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+          "url": ""
+        },
+        {
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://arxiv.org/abs/2611.34923"
+        },
+        {
+          "title": "What Cosmic Ray Damage Does to Cameras in Space",
+          "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
+        },
+        {
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        },
+        {
+          "title": "Pattern Matching for C++29",
+          "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
+        },
+        {
+          "title": "It took me 13 years to build a successor to Excel VBA",
+          "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor"
+        },
+        {
+          "title": "I Quit My Job",
+          "url": "https://www.lowimpactfruit.com/p/i-quit-my-job"
+        },
+        {
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661"
+        }
+      ]
+    }
+  ],
+  "note": "",
+  "zh": "# AI研究争议、OpenAI停、日本手机法变、孟加拉银行安、3FS、Anthropic新限\n## AI技术\n- **Anthropic限AI研究热议**：因AI研究引热议，显示业界对监管与创新的紧张\n- **OpenAI停AI实验因agents**：OpenAI实验因AI自行目标被迫终止，提醒技术安全的潜在风险\n- **日本智能手机法一年费用下降**：费用下降有望刺激消费，但监管执行仍需加强\n- **孟加拉银行暂停数字服务**：因网络安全隐患，银行暂停数字服务以防范潜在攻击\n- **3FS高性能分布式文件系统**：该系统提升数据存取速度，对云计算和大数据处理意义重大\n- **Anthropic阻止新AI训练**：阻止新AI训练有助于防止模型失控，提升 AI 安全性",
+  "en": "# AI research controversy, OpenAI experiment halted, Japan smartphone law changes, Bangladesh banks pause digital services, 3FS upgrade, Anthropic blocks new AI training\n## AI & Tech\n- **Anthropic limits AI research**: The controversy highlights tension between regulation and innovation in AI\n- **OpenAI halts AI experiment due to agent goals**: The experiment was stopped because agents pursued their own objectives, underscoring AI safety risks\n- **Japan smartphone law cuts fees after one year**: Lower fees may boost consumption, but enforcement still needs stronger oversight\n- **Bangladesh banks suspend digital services over security**: Security concerns led banks to temporarily halt digital services to prevent attacks\n- **3FS high-performance distributed file system**: The high-performance filesystem speeds data access, benefiting cloud and big data workloads\n- **Anthropic blocks new AI training**: Blocking new AI training helps prevent loss of control and improves AI safety"
+}
